@@ -19,6 +19,8 @@ class Settings:
     max_verify_loops: int = int(os.getenv("MAX_VERIFY_LOOPS", "3"))
     run_timeout_s: int = int(os.getenv("RUN_TIMEOUT_S", "180"))
     audit_dir: str = os.getenv("AUDIT_DIR", "audit_logs")
+    llm_reasoning_effort: str = os.getenv("LLM_REASONING_EFFORT", "low")
+    use_stubs: str = os.getenv("USE_STUBS", "rag,mcp,a2a,guardrails,audit")
 
 
 settings = Settings()
