@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-09",
+  "incident_id": "INC-09",
+  "service": "reporting-service",
+  "version": "2.2.0",
+  "severity": "SEV2",
+  "title": "reporting-service p99 latency > 5000 ms",
+  "description": "Reports are not loading and dashboard updates are hanging.",
+  "metric": "latency_p99_ms",
+  "threshold": 5000,
+  "observed": 28000,
+  "fired_at": "2026-12-30T07:15:00Z",
+  "labels": {
+    "env": "production"
+  }
+}

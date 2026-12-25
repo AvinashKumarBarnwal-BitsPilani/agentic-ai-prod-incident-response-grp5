@@ -35,16 +35,16 @@ flowchart LR
 | Member | Student ID |
 |---|---|
 | Avinash | 2025paml613 |
-| Subhra | 2025paml620 |
+| Shubhra | 2025paml620 |
 | Kartik | 2025paml541 |
 | Abijith | 2025paml617 |
 
 | Role | Responsibility | Assigned to |
 |---|---|---|
-| **M1** | Agent workflow, orchestration, integration & evaluation | _TBD_ |
-| **M2** | Agentic RAG & knowledge base | _TBD_ |
-| **M3** | MCP servers, A2A database specialist & telemetry data | _TBD_ |
-| **M4** | Guardrails, security & audit log | _TBD_ |
+| **M1** | Agent workflow, orchestration, integration & evaluation | Shubhra |
+| **M2** | Agentic RAG & knowledge base | Abijith |
+| **M3** | MCP servers, A2A database specialist & telemetry data | Avinash |
+| **M4** | Guardrails, security & audit log | Kartik |
 
 **Tech stack:** Python 3.11+, LangGraph, Groq API (`langchain-groq`), sentence-transformers + ChromaDB, Pydantic v2, MCP Python SDK, A2A Python SDK, SQLite, pytest.
 **Shared interfaces** every role builds against: [Roadmap §4](Production_Incident_Response_Roadmap.md#4-shared-interfaces-contracts-all-four-must-agree-by-sat-26-dec).
@@ -82,7 +82,7 @@ cp .env.example .env                                # add your own GROQ_API_KEY,
 
 ## Contributing
 
-- Each member works on their own branch named `<studentID>_<Name>` (e.g. `2025paml613_Avinash`, `2025paml620_Subhra`).
+- Each member works on their own branch named `<studentID>_<Name>` (e.g. `2025paml613_Avinash`, `2025paml620_Shubhra`).
 - Merge into `main` **only through a Pull Request with one peer approval**. No direct pushes to `main`.
 - Any change to tool calls, prompts or log handling also needs review from M4 (guardrails owner).
 - `tests/security/` (including the prompt-injection test) must pass before merging.

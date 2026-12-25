@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-03",
+  "incident_id": "INC-03",
+  "service": "auth-service",
+  "version": "1.8.2",
+  "severity": "SEV1",
+  "title": "auth-service error rate > 5%",
+  "description": "Users cannot sign in. Calls to auth-service from other services are failing.",
+  "metric": "error_rate",
+  "threshold": 5,
+  "observed": 92.0,
+  "fired_at": "2026-12-30T00:05:00Z",
+  "labels": {
+    "env": "production"
+  }
+}
