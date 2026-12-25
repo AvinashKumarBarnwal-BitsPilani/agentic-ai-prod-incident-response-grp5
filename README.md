@@ -69,7 +69,7 @@ docs/             architecture, demo, viva notes
 
 ## Getting started
 
-> Full setup and run instructions will be added once the repo skeleton lands (26 Dec).
+> The workflow runs end to end. The RAG, MCP, A2A, guardrail and audit parts are still stand-ins with made-up data.
 > Get a free Groq API key first: see [Roadmap §3.1](Production_Incident_Response_Roadmap.md#31-groq-api-key-setup-every-member).
 
 ```bash
@@ -77,8 +77,21 @@ git clone https://github.com/AvinashKumarBarnwal-BitsPilani/agentic-ai-prod-inci
 cd agentic-ai-prod-incident-response-grp5
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+pip install -e . --no-deps                          # makes `python -m incident_agent` work
 cp .env.example .env                                # add your own GROQ_API_KEY, never commit .env
 ```
+
+Run these from the project folder:
+
+```bash
+python -m incident_agent run --incident INC-01      # asks you to approve the fix
+python eval/run_eval.py                             # runs and scores all 10 incidents
+pytest                                              # no API key needed
+```
+
+To approve a fix, answer `y` and enter the name of a listed approver, such as `Priya Sharma`.
+
+**Switching to a real component:** `USE_STUBS` in `.env` lists the parts that still use a stand-in (`rag,mcp,a2a,guardrails,audit`). When yours is ready, remove its name to test it with the workflow.
 
 ## Contributing
 

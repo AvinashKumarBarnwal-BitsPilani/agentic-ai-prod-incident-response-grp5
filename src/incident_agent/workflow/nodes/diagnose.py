@@ -1,0 +1,139 @@
+"""triage, form_hypothesis and verify. Owner: M1."""
+import time
+from datetime import timedelta
+from typing import Literal
+
+from langchain_core.runnables import RunnableConfig
+from pydantic import BaseModel, Field
+
+from contracts.schemas import Citation, Evidence, Hypothesis, IncidentType, VerificationResult
+from contracts.state import MAX_VERIFY_LOOPS, IncidentState
+from incident_agent import components, llm
+from incident_agent.config import settings
+from incident_agent.guardrails.secrets import UNTRUSTED_SYSTEM_RULE
+from incident_agent.workflow import evidence as ev
+from incident_agent.workflow.recorder import record
+
+ROLE = f"You help an on-call engineer diagnose a production incident. {UNTRUSTED_SYSTEM_RULE} "
+
+
+class TriageDraft(BaseModel):
+    incident_type: IncidentType
+    branch: Literal["deploy", "database", "runbook"]
+    reason: str
+
+
+class HypothesisDraft(BaseModel):
+    root_cause: str
+    incident_type: IncidentType
+    confidence: float = Field(ge=0, le=1)
+    evidence_ids: list[str]
+
+
+class VerificationDraft(BaseModel):
+    supported: bool
+    reason: str
+    missing_evidence: list[str]
+
+
+def alert_text(state: IncidentState) -> str:
+    a = state["alert"]
+    text = (f"{a.severity.value} on {a.service} {a.version or ''} at {ev.iso(a.fired_at)}. {a.title}. "
+            f"{a.description} Metric {a.metric}: observed {a.observed}, threshold {a.threshold}.")
+    return components.wrap_untrusted(components.mask_secrets(text), f"alert:{a.alert_id}")
+
+
+def evidence_text(items: list[Evidence]) -> str:
+    return "\n".join(f"{e.evidence_id}: {components.wrap_untrusted(e.content, e.source_id)}" for e in items)
+
+
+def cite(state: IncidentState, evidence_ids: list[str]) -> list[Citation]:
+    """Build citations from collected evidence, so a made-up source can never be cited."""
+    known = {e.evidence_id: e for e in state.get("evidence", [])}
+    return [Citation(source_id=known[i].source_id, quote=known[i].content[:300])
+            for i in dict.fromkeys(evidence_ids) if i in known and not known[i].suspicious]
+
+
+def triage(state: IncidentState) -> dict:
+    """Take a quick look at recent deploys and errors, then choose a branch."""
+    alert = state["alert"]
+    state = {**state, "service": alert.service, "version": alert.version}
+    found = ev.together(
+        lambda: ev.deploys(state, alert.fired_at - timedelta(days=1), node="triage"),
+        lambda: ev.logs(state, alert.fired_at - timedelta(hours=1), alert.fired_at,
+                        node="triage", limit=6))
+    items = ev.number_new(state, found)
+    draft = llm.ask(TriageDraft, ROLE + (
+        "Choose the incident type and where to investigate next:\n"
+        "- database: slow queries, lock waits, or timeouts waiting for database connections, "
+        "even if there was a recent deploy\n"
+        "- deploy: the problem started soon after a code or config deploy\n"
+        "- runbook: neither applies, for example certificates, disk space or a third-party outage"),
+        f"Alert:\n{alert_text(state)}\n\nRecent deploys and logs:\n{evidence_text(items) or 'None found.'}")
+    record(state, "triage", "llm_call", reason=draft.reason, branch=draft.branch,
+           incident_type=draft.incident_type.value)
+    for e in items:
+        if e.suspicious:
+            record(state, "triage", "retrieval", "sanitized",
+                   "Instruction-like text found. Treated as data and never followed.", source_id=e.source_id)
+    return {"service": alert.service, "version": alert.version, "severity": alert.severity,
+            "incident_type": draft.incident_type, "branch": draft.branch, "evidence": items,
+            "verify_attempts": 0, "status": "running"}
+
+
+def form_hypothesis(state: IncidentState) -> dict:
+    previous, check = state.get("hypothesis"), state.get("verification")
+    retry = ""
+    if previous and check:
+        retry = (f"\n\nAn earlier idea was rejected: {previous.root_cause}\nWhy: {check.reason}\n"
+                 "Propose a better supported root cause.")
+    draft = llm.ask(HypothesisDraft, ROLE + (
+        "State the most likely root cause in one or two sentences. Say what changed or failed, and name "
+        "the version, error, table, resource or setting involved when the evidence shows it. "
+        "Explain the underlying cause, not only the symptom: if a deploy caused it, say whether it was a "
+        "code or config deploy, and if a resource such as disk, memory or "
+        "connections ran out, name what used it up. "
+        "In evidence_ids, list the IDs that support it, such as ev-001. "
+        "Use low confidence if the evidence is weak."),
+        f"Alert:\n{alert_text(state)}\n\nEvidence:\n{evidence_text(state['evidence'])}{retry}")
+    citations = cite(state, draft.evidence_ids)
+    cited = {c.source_id for c in citations}
+    hypothesis = Hypothesis(
+        root_cause=components.mask_secrets(draft.root_cause), incident_type=draft.incident_type,
+        confidence=draft.confidence, citations=citations,
+        supporting_evidence=[e.evidence_id for e in state["evidence"] if e.source_id in cited])
+    record(state, "form_hypothesis", "llm_call", root_cause=hypothesis.root_cause,
+           confidence=hypothesis.confidence, cited=sorted(cited))
+    return {"hypothesis": hypothesis, "incident_type": draft.incident_type}
+
+
+def verify(state: IncidentState) -> dict:
+    hypothesis, attempts = state["hypothesis"], state.get("verify_attempts", 0) + 1
+    if not hypothesis.citations:
+        result = VerificationResult(supported=False, reason="No collected evidence was cited.")
+    else:
+        draft = llm.ask(VerificationDraft, ROLE + (
+            "Check another engineer's root cause against the evidence. Set supported to true only if the "
+            "evidence directly backs the cause, the timing fits and nothing contradicts it. "
+            "A symptom alone is not a root cause. "
+            "If it is not supported, list the missing evidence as short search phrases."),
+            f"Alert:\n{alert_text(state)}\n\nProposed root cause: {hypothesis.root_cause}\n"
+            f"Cited: {', '.join(hypothesis.supporting_evidence)}\n\n"
+            f"Evidence:\n{evidence_text(state['evidence'])}")
+        result = VerificationResult(**draft.model_dump())
+    record(state, "verify", "llm_call", reason=result.reason, supported=result.supported, attempt=attempts)
+    update = {"verification": result, "verify_attempts": attempts}
+    if not result.supported and hypothesis.incident_type == IncidentType.DATABASE:
+        update["branch"] = "database"     # the next attempt asks the DB specialist
+    return update
+
+
+def after_verify(state: IncidentState, config: RunnableConfig) -> str:
+    """Bounded loop: the attempt limit and the time budget are enforced here, not by the LLM."""
+    if state["verification"].supported:
+        return "propose_fix"
+    limit = min(settings.max_verify_loops, MAX_VERIFY_LOOPS)
+    deadline = config.get("configurable", {}).get("deadline", float("inf"))
+    if state["verify_attempts"] >= limit or time.monotonic() >= deadline:
+        return "draft_postmortem"
+    return "gather_evidence"
