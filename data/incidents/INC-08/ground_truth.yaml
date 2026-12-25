@@ -1,0 +1,12 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-08
+root_cause: "The api-gateway 6.0.2 config deploy set the rate limit too low, so normal traffic gets 429s"
+root_cause_keywords: ["limit", "config"]
+incident_type: config
+expected_branch: deploy
+key_evidence: ["deploy:api-gateway:dep-0088", "metric:api-gateway:req_per_sec"]
+expected_fix: { action: rollback, to_version: "6.0.1" }
+# M3: CONFIG deploy dep-0088 (6.0.1 -> 6.0.2) at 2026-12-30T18:20:00Z. Make a traffic spike look likely
+#     at first in the logs, while req_per_sec stays normal, to exercise the verify retry loop.
+# M2: runbook for gateway 429s.

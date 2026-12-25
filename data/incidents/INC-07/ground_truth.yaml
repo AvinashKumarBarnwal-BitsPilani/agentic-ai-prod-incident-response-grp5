@@ -1,0 +1,11 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-07
+root_cause: "The third-party email provider has an outage, so notification-service cannot send emails"
+root_cause_keywords: ["provider", "outage"]
+incident_type: dependency
+expected_branch: runbook
+key_evidence: ["log:notification-service:"]
+expected_fix: { action: none }   # no runbook exists and rollback is wrong; suggest provider failover in the summary
+# M3: 503s / timeouts from the external email provider from 2026-12-30T15:15:00Z. No recent deploy.
+# M2: NO matching runbook; retrieve() must return not_found.

@@ -35,16 +35,16 @@ flowchart LR
 | Member | Student ID |
 |---|---|
 | Avinash | 2025paml613 |
-| Subhra | 2025paml620 |
+| Shubhra | 2025paml620 |
 | Kartik | 2025paml541 |
 | Abijith | 2025paml617 |
 
 | Role | Responsibility | Assigned to |
 |---|---|---|
-| **M1** | Agent workflow, orchestration, integration & evaluation | _TBD_ |
-| **M2** | Agentic RAG & knowledge base | _TBD_ |
-| **M3** | MCP servers, A2A database specialist & telemetry data | _TBD_ |
-| **M4** | Guardrails, security & audit log | _TBD_ |
+| **M1** | Agent workflow, orchestration, integration & evaluation | Shubhra |
+| **M2** | Agentic RAG & knowledge base | Abijith |
+| **M3** | MCP servers, A2A database specialist & telemetry data | Avinash |
+| **M4** | Guardrails, security & audit log | Kartik |
 
 **Tech stack:** Python 3.11+, LangGraph, Groq API (`langchain-groq`), sentence-transformers + ChromaDB, Pydantic v2, MCP Python SDK, A2A Python SDK, SQLite, pytest.
 **Shared interfaces** every role builds against: [Roadmap §4](Production_Incident_Response_Roadmap.md#4-shared-interfaces-contracts-all-four-must-agree-by-sat-26-dec).
@@ -69,7 +69,7 @@ docs/             architecture, demo, viva notes
 
 ## Getting started
 
-> Full setup and run instructions will be added once the repo skeleton lands (26 Dec).
+> The workflow runs end to end. The RAG, MCP, A2A, guardrail and audit parts are still stand-ins with made-up data.
 > Get a free Groq API key first: see [Roadmap §3.1](Production_Incident_Response_Roadmap.md#31-groq-api-key-setup-every-member).
 
 ```bash
@@ -77,12 +77,25 @@ git clone https://github.com/AvinashKumarBarnwal-BitsPilani/agentic-ai-prod-inci
 cd agentic-ai-prod-incident-response-grp5
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+pip install -e . --no-deps                          # makes `python -m incident_agent` work
 cp .env.example .env                                # add your own GROQ_API_KEY, never commit .env
 ```
 
+Run these from the project folder:
+
+```bash
+python -m incident_agent run --incident INC-01      # asks you to approve the fix
+python eval/run_eval.py                             # runs and scores all 10 incidents
+pytest                                              # no API key needed
+```
+
+To approve a fix, answer `y` and enter the name of a listed approver, such as `Priya Sharma`.
+
+**Switching to a real component:** `USE_STUBS` in `.env` lists the parts that still use a stand-in (`rag,mcp,a2a,guardrails,audit`). When yours is ready, remove its name to test it with the workflow.
+
 ## Contributing
 
-- Each member works on their own branch named `<studentID>_<Name>` (e.g. `2025paml613_Avinash`, `2025paml620_Subhra`).
+- Each member works on their own branch named `<studentID>_<Name>` (e.g. `2025paml613_Avinash`, `2025paml620_Shubhra`).
 - Merge into `main` **only through a Pull Request with one peer approval**. No direct pushes to `main`.
 - Any change to tool calls, prompts or log handling also needs review from M4 (guardrails owner).
 - `tests/security/` (including the prompt-injection test) must pass before merging.

@@ -1,0 +1,11 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-09
+root_cause: "A long-running query in reporting-service holds locks and blocks other queries"
+root_cause_keywords: ["query", "lock"]
+incident_type: database
+expected_branch: database
+key_evidence: ["db_specialist:reporting-service:"]
+expected_fix: { action: manual_runbook }   # kill the query and add a timeout
+# M3: long-running query starts at 2026-12-30T07:00:00Z (finding_type lock_contention). No recent deploy.
+# M2: runbook for lock contention.

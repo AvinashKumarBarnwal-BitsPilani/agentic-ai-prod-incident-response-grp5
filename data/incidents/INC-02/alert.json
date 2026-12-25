@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-02",
+  "incident_id": "INC-02",
+  "service": "payments-service",
+  "version": "5.1.0",
+  "severity": "SEV1",
+  "title": "payments-service p99 latency > 1000 ms",
+  "description": "Requests to /pay are very slow. p99 latency has been above threshold for 10 minutes.",
+  "metric": "latency_p99_ms",
+  "threshold": 1000,
+  "observed": 4200,
+  "fired_at": "2026-12-30T03:20:00Z",
+  "labels": {
+    "env": "production"
+  }
+}
