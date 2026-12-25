@@ -1,0 +1,20 @@
+# Pin exact versions once everyone has a working install (26 Dec).
+# Core
+pydantic>=2.7
+python-dotenv
+pyyaml
+# Agent workflow + LLM (Groq)
+langgraph
+langchain-core
+langchain-groq
+# Agentic RAG
+chromadb
+sentence-transformers
+# MCP (must support protocol revision 2026-07-28)
+mcp
+# A2A (must support A2A 1.0)
+a2a-sdk
+httpx
+uvicorn
+# Tests
+pytest

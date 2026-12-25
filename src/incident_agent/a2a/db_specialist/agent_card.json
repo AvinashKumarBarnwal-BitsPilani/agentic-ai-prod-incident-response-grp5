@@ -1,0 +1,18 @@
+{
+  "name": "DB Specialist Agent",
+  "description": "Investigates slow queries, lock contention and connection-pool exhaustion for a service and returns findings with evidence.",
+  "url": "http://localhost:9001/",
+  "version": "1.0.0",
+  "protocolVersion": "1.0",
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "defaultInputModes": ["application/json"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {
+      "id": "investigate_slow_queries",
+      "name": "Investigate slow queries",
+      "description": "Analyse the slow-query log and query plans for a service in a time window.",
+      "tags": ["database", "performance", "sql"]
+    }
+  ]
+}

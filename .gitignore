@@ -1,0 +1,18 @@
+# secrets
+.env
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+# runtime artefacts
+.chroma/
+audit_logs/
+data/db/deploy_state.json
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
