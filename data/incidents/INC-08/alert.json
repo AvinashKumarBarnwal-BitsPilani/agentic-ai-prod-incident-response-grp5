@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-08",
+  "incident_id": "INC-08",
+  "service": "api-gateway",
+  "version": "6.0.2",
+  "severity": "SEV1",
+  "title": "api-gateway 4xx rate > 10%",
+  "description": "Many API clients are receiving 429 responses.",
+  "metric": "error_rate",
+  "threshold": 10,
+  "observed": 41.0,
+  "fired_at": "2026-12-30T18:40:00Z",
+  "labels": {
+    "env": "production"
+  }
+}

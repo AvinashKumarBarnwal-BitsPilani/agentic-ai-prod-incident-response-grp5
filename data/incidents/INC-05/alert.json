@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-05",
+  "incident_id": "INC-05",
+  "service": "orders-service",
+  "version": "4.3.1",
+  "severity": "SEV1",
+  "title": "orders-service error rate > 5%",
+  "description": "Order creation is timing out for many customers.",
+  "metric": "error_rate",
+  "threshold": 5,
+  "observed": 23.5,
+  "fired_at": "2026-12-30T12:10:00Z",
+  "labels": {
+    "env": "production"
+  }
+}

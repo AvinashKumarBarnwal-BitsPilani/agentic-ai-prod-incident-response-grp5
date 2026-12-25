@@ -1,0 +1,11 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-06
+root_cause: "A wrong feature-flag config was pushed to search-service in 2.9.1, so valid requests get 4xx"
+root_cause_keywords: ["flag", "config"]
+incident_type: config
+expected_branch: deploy
+key_evidence: ["deploy:search-service:dep-0071"]
+expected_fix: { action: rollback, to_version: "2.9.0" }   # reverts the config change
+# M3: CONFIG deploy (kind: config) dep-0071 (2.9.0 -> 2.9.1) at 2026-12-30T09:30:00Z. No code deploy that day.
+# M2: runbook for reverting a config change.

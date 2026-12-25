@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-04",
+  "incident_id": "INC-04",
+  "service": "inventory-service",
+  "version": "3.2.0",
+  "severity": "SEV2",
+  "title": "inventory-service restarts > 3 in 1 hour",
+  "description": "Pods are restarting repeatedly and stock lookups fail intermittently.",
+  "metric": "restarts",
+  "threshold": 3,
+  "observed": 9,
+  "fired_at": "2026-12-30T04:30:00Z",
+  "labels": {
+    "env": "production"
+  }
+}

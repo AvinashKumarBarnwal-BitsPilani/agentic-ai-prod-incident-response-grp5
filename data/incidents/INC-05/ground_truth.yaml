@@ -1,0 +1,12 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-05
+root_cause: "The orders-service database connection pool is exhausted, so requests time out waiting for a connection"
+root_cause_keywords: ["connection", "pool"]
+incident_type: database
+expected_branch: database
+key_evidence: ["db_specialist:orders-service:", "metric:orders-service:db_conn_in_use"]
+expected_fix: { action: manual_runbook }   # raise the pool size / kill idle connections
+# M3: db_conn_in_use reaches the pool maximum of 100 from 2026-12-30T12:00:00Z
+#     (finding_type connection_pool_exhausted). No recent deploy.
+# M2: runbook for connection pool exhaustion.
