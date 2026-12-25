@@ -82,7 +82,7 @@ cp .env.example .env                                # add your own GROQ_API_KEY,
 
 ## Contributing
 
-- Each member creates their own branches named `m<role>/<topic>` (e.g. `m2/agentic-rag`, `m3/mcp-servers`).
+- Each member works on their own branch named `<studentID>_<Name>` (e.g. `2025paml613_Avinash`, `2025paml620_Subhra`).
 - Merge into `main` **only through a Pull Request with one peer approval**. No direct pushes to `main`.
 - Any change to tool calls, prompts or log handling also needs review from M4 (guardrails owner).
 - `tests/security/` (including the prompt-injection test) must pass before merging.

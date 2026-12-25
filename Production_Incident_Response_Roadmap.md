@@ -753,25 +753,33 @@ Each incident needs data from **three roles** to line up: alert + ground truth (
 
 ### Branch naming
 
-`m<role>/<topic>`, for example:
+Each member works on **one personal branch** named `<studentID>_<Name>`:
 
-| Role | Example branches |
+| Member | Branch |
 |---|---|
-| M1 | `m1/repo-skeleton`, `m1/workflow`, `m1/eval` |
-| M2 | `m2/knowledge-base`, `m2/agentic-rag` |
-| M3 | `m3/telemetry-data`, `m3/mcp-servers`, `m3/a2a-db-agent` |
-| M4 | `m4/guardrails`, `m4/audit-log`, `m4/security-tests` |
+| Avinash | `2025paml613_Avinash` |
+| Subhra | `2025paml620_Subhra` |
+| Kartik | `2025paml541_Kartik` |
+| Abijith | `2025paml617_Abijith` |
 
-Each member creates their own branches from the latest `main`. Keep branches short-lived (1–2 days) and focused. **Direct pushes to `main` are blocked**.
+If you need a separate branch for parallel work, add a suffix with an underscore, e.g. `2025paml620_Subhra_ingest`. **Don't use a `/` after your branch name**: Git can't have both `X` and `X/topic` branches.
+
+Create your branch from the latest `main`. **Direct pushes to `main` are blocked**, so everything reaches `main` through a Pull Request.
 
 ### Flow
 ```bash
-git checkout main && git pull
-git checkout -b m2/agentic-rag
+# one-time setup
+git clone https://github.com/AvinashKumarBarnwal-BitsPilani/agentic-ai-prod-incident-response-grp5.git
+cd agentic-ai-prod-incident-response-grp5
+git checkout -b 2025paml620_Subhra            # your own branch
+git push -u origin 2025paml620_Subhra
+
+# daily loop
+git fetch origin && git merge origin/main     # pick up teammates' merged work first
 # ... work, commit small and often ...
-git fetch origin && git rebase origin/main      # stay current, resolve conflicts locally
-git push -u origin m2/agentic-rag
-# open a Pull Request into main on GitHub → request your reviewer
+git push                                      # push to your branch
+# open a Pull Request: base = main, compare = your branch → request your reviewer
+# after it is merged, run `git fetch origin && git merge origin/main` again and keep working
 ```
 
 ### Peer review ring (each PR needs **1 approval** before merge)
