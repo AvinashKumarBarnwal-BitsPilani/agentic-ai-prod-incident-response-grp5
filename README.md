@@ -32,12 +32,22 @@ flowchart LR
 
 ## Team
 
-| Member | Student ID | Responsibility |
+| Member | Student ID |
+|---|---|
+| Avinash | 2025paml613 |
+| Subhra | 2025paml620 |
+| Kartik | 2025paml541 |
+| Abijith | 2025paml617 |
+
+| Role | Responsibility | Assigned to |
 |---|---|---|
-| Avinash | 2025paml613 | Agent workflow, orchestration, integration & evaluation (lead) |
-| Subhra | 2025paml620 | Agentic RAG & knowledge base |
-| Kartik | 2025paml541 | MCP servers, A2A database specialist & telemetry data |
-| Abijith | 2025paml617 | Guardrails, security & audit log |
+| **M1** | Agent workflow, orchestration, integration & evaluation | _TBD_ |
+| **M2** | Agentic RAG & knowledge base | _TBD_ |
+| **M3** | MCP servers, A2A database specialist & telemetry data | _TBD_ |
+| **M4** | Guardrails, security & audit log | _TBD_ |
+
+**Tech stack:** Python 3.11+, LangGraph, Groq API (`langchain-groq`), sentence-transformers + ChromaDB, Pydantic v2, MCP Python SDK, A2A Python SDK, SQLite, pytest.
+**Shared interfaces** every role builds against: [Roadmap §4](Production_Incident_Response_Roadmap.md#4-shared-interfaces-contracts-all-four-must-agree-by-sat-26-dec).
 
 ## Repository layout (planned)
 
@@ -59,21 +69,22 @@ docs/             architecture, demo, viva notes
 
 ## Getting started
 
-> Setup and run instructions will be added once the skeleton lands (milestone M1, 26 Dec).
+> Full setup and run instructions will be added once the repo skeleton lands (26 Dec).
+> Get a free Groq API key first: see [Roadmap §3.1](Production_Incident_Response_Roadmap.md#31-groq-api-key-setup-every-member).
 
 ```bash
 git clone https://github.com/AvinashKumarBarnwal-BitsPilani/agentic-ai-prod-incident-response-grp5.git
 cd agentic-ai-prod-incident-response-grp5
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env                                # add your LLM API key, never commit .env
+cp .env.example .env                                # add your own GROQ_API_KEY, never commit .env
 ```
 
 ## Contributing
 
-- Each member works on their own branch (`avinash/workflow`, `subhra/agentic-rag`, `kartik/mcp-a2a`, `abijith/guardrails`).
+- Each member creates their own branches named `m<role>/<topic>` (e.g. `m2/agentic-rag`, `m3/mcp-servers`).
 - Merge into `main` **only through a Pull Request with one peer approval**. No direct pushes to `main`.
-- Any change to tool calls, prompts or log handling also needs review from the guardrails owner.
+- Any change to tool calls, prompts or log handling also needs review from M4 (guardrails owner).
 - `tests/security/` (including the prompt-injection test) must pass before merging.
 
 Full details: [Roadmap §10: Git workflow & peer review](Production_Incident_Response_Roadmap.md#10-git-workflow--peer-review).
