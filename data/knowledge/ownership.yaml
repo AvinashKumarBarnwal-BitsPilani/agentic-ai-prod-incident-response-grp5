@@ -1,0 +1,51 @@
+services:
+  checkout-service:
+    team: payments-platform
+    on_call: "Priya Sharma"
+    approvers: ["Priya Sharma", "Rahul Verma"]
+    escalation: "#payments-oncall"
+  payments-service:
+    team: payments-platform
+    on_call: "Priya Sharma"
+    approvers: ["Priya Sharma", "Rahul Verma"]
+    escalation: "#payments-oncall"
+  auth-service:
+    team: identity
+    on_call: "Neha Rao"
+    approvers: ["Neha Rao", "Arjun Shah", "Priya Sharma"]
+    escalation: "#identity-oncall"
+  inventory-service:
+    team: stock-control
+    on_call: "Isha Patel"
+    approvers: ["Isha Patel", "Aman Bose", "Priya Sharma"]
+    escalation: "#stock-oncall"
+  orders-service:
+    team: commerce
+    on_call: "Meera Roy"
+    approvers: ["Meera Roy", "Ravi Das", "Priya Sharma"]
+    escalation: "#commerce-oncall"
+  search-service:
+    team: discovery
+    on_call: "Anil Sen"
+    approvers: ["Anil Sen", "Riya Jain", "Priya Sharma"]
+    escalation: "#discovery-oncall"
+  notification-service:
+    team: messaging
+    on_call: "Dev Kumar"
+    approvers: ["Dev Kumar", "Maya Nair", "Priya Sharma"]
+    escalation: "#messaging-oncall"
+  api-gateway:
+    team: edge
+    on_call: "Kiran Rao"
+    approvers: ["Kiran Rao", "Nina Paul", "Priya Sharma"]
+    escalation: "#edge-oncall"
+  reporting-service:
+    team: analytics
+    on_call: "Tara Singh"
+    approvers: ["Tara Singh", "Jay Roy", "Priya Sharma"]
+    escalation: "#analytics-oncall"
+  user-profile-service:
+    team: profiles
+    on_call: "Arun Das"
+    approvers: ["Arun Das", "Leena Shah", "Priya Sharma"]
+    escalation: "#profiles-oncall"

@@ -69,7 +69,7 @@ docs/             architecture, demo, viva notes
 
 ## Getting started
 
-> The workflow runs end to end. The RAG, MCP, A2A, guardrail and audit parts are still stand-ins with made-up data.
+> The workflow defaults to stand-ins. Follow [Run M2](#run-m2) to use the local knowledge base during incident diagnosis.
 > Get a free Groq API key first: see [Roadmap §3.1](Production_Incident_Response_Roadmap.md#31-groq-api-key-setup-every-member).
 
 ```bash
@@ -91,7 +91,46 @@ pytest                                              # no API key needed
 
 To approve a fix, answer `y` and enter the name of a listed approver, such as `Priya Sharma`.
 
-**Switching to a real component:** `USE_STUBS` in `.env` lists the parts that still use a stand-in (`rag,mcp,a2a,guardrails,audit`). When yours is ready, remove its name to test it with the workflow.
+## M2 contribution — Agentic RAG and knowledge base
+
+**Abijith (2025paml617)** built the [knowledge base](data/knowledge/) and [retrieval module](src/incident_agent/rag/) used during evidence gathering and approval.
+
+- `ingest()` splits 10 runbooks and 9 postmortems by heading, embeds the sections and 10 service ownership records with MiniLM, and stores them in ChromaDB.
+- `retrieve()` selects sources, filters by service and version, checks passages through the retrieval guardrail and grades relevance. It can rewrite a weak query twice. It returns cited passages or `not_found` with “I don't know”.
+- `get_owner()` reads the on-call contact and approvers directly from [ownership.yaml](data/knowledge/ownership.yaml), even when a service has no runbook.
+
+### Run M2
+
+After [setup](#getting-started), run these commands from the repository root with the virtual environment active. In PowerShell, activate it with `.\.venv\Scripts\Activate.ps1`.
+
+```sh
+python -m incident_agent ingest
+python -m pytest tests/unit/test_rag.py -q
+```
+
+The first run may download MiniLM. Expect `Indexed 40 chunks` for the current corpus. Repeat ingestion after editing the knowledge base. The tests use a temporary index and require no API key.
+
+**Try retrieval on its own.** These commands call M2 directly, regardless of `USE_STUBS`. With `GROQ_API_KEY` configured, Groq grades technical passages. Without a key, retrieval uses local cosine similarity.
+
+```sh
+python -c "import json, pathlib; from incident_agent.rag import retrieve; a = json.loads(pathlib.Path('data/incidents/INC-01/alert.json').read_text()); print(retrieve(a['title'] + ' ' + a['description'], a['service'], a['version']).citations)"
+python -c "from incident_agent.rag import retrieve; print(retrieve('email delivery', 'notification-service', '1.5.0').status)"
+python -c "from incident_agent.rag import get_owner; print(get_owner('notification-service'))"
+```
+
+The first query should cite the checkout rollback section. The second demonstrates INC-07, where no technical document matches. The third shows that the service still has an owner.
+
+**Run the incident workflow with M2.** Add your Groq key to `.env` and remove `rag` from `USE_STUBS`. To leave the other components on stand-ins, use this setting.
+
+```dotenv
+USE_STUBS=mcp,a2a,guardrails,audit
+```
+
+```sh
+python -m incident_agent run --incident INC-04
+```
+
+INC-04 uses the inventory 3.2.x memory leak runbook. See the [M2 demo and retrieval traces](docs/rag.md) to compare it with the 3.1.x cache guidance.
 
 ## Contributing
 
