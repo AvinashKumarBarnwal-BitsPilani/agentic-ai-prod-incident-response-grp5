@@ -69,7 +69,7 @@ docs/             architecture, demo, viva notes
 
 ## Getting started
 
-> The workflow runs end to end. The RAG, MCP, A2A, guardrail and audit parts are still stand-ins with made-up data.
+> The workflow defaults to stand-ins. To enable [M2 retrieval](docs/rag.md), run `python -m incident_agent ingest` and set `USE_STUBS=mcp,a2a,guardrails,audit` in `.env`.
 > Get a free Groq API key first: see [Roadmap §3.1](Production_Incident_Response_Roadmap.md#31-groq-api-key-setup-every-member).
 
 ```bash

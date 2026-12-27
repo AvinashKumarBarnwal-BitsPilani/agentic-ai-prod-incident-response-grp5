@@ -8,7 +8,7 @@ langgraph
 langchain-core
 langchain-groq
 # Agentic RAG
-chromadb
+chromadb>=1.5.9
 sentence-transformers
 # MCP (must support protocol revision 2026-07-28)
 mcp
