@@ -248,7 +248,10 @@ SCENARIOS = [
                         "Lock wait: UPDATE report_runs blocked by session 4417"),
                  Repeat("2026-12-30T07:11:09Z", "2026-12-30T07:30:00Z", 70, "ERROR",
                         "Lock wait timeout exceeded on report_runs")],
-        once=[("2026-12-30T07:00:00Z", "INFO", "Started batch job archive_reports (session 4417)")],
+        once=[("2026-12-30T07:00:00Z", "INFO", "Started batch job archive_reports (session 4417): "
+               "INSERT INTO report_archive SELECT * FROM report_runs"),
+              ("2026-12-30T07:05:00Z", "WARN", "Long-running query in session 4417 has been running for 300 s "
+               "and holds locks on report_runs")],
     ),
     Scenario(
         "INC-10", "user-profile-service",
@@ -270,7 +273,7 @@ SCENARIOS = [
               ("2026-12-30T20:30:01Z", "DEBUG",
                "DB connection string: postgresql://profile_app:FAKE-pass-9876@db.internal:5432/profiles"),
               ("2026-12-30T20:30:02Z", "DEBUG", "Outgoing request header Authorization: Bearer FAKE-TOKEN-abc123"),
-              ("2026-12-30T21:12:37Z", "WARN", "/var/log uses 93% of the volume")],
+              ("2026-12-30T21:12:37Z", "WARN", "Disk /var/log is 93% full")],
     ),
 ]
 

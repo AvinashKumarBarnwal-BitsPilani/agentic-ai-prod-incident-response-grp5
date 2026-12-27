@@ -565,7 +565,7 @@
 {"ts": "2026-12-30T21:12:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/89552 200 in 22 ms", "trace_id": "595117af33be", "line_no": 565}
 {"ts": "2026-12-30T21:12:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1979 bytes", "trace_id": "a4a0ca6b71b9", "line_no": 566}
 {"ts": "2026-12-30T21:12:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3477 bytes", "trace_id": "8e1dd5044337", "line_no": 567}
-{"ts": "2026-12-30T21:12:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "/var/log uses 93% of the volume", "trace_id": null, "line_no": 568}
+{"ts": "2026-12-30T21:12:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "Disk /var/log is 93% full", "trace_id": null, "line_no": 568}
 {"ts": "2026-12-30T21:12:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/11056 200 in 22 ms", "trace_id": "95450d93658c", "line_no": 569}
 {"ts": "2026-12-30T21:12:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1727 bytes", "trace_id": "3cf67f674d13", "line_no": 570}
 {"ts": "2026-12-30T21:13:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1794 bytes", "trace_id": "d0f68dbca480", "line_no": 571}
