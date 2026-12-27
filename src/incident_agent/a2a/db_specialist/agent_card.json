@@ -1,9 +1,18 @@
 {
   "name": "DB Specialist Agent",
-  "description": "Investigates slow queries, lock contention and connection-pool exhaustion for a service and returns findings with evidence.",
-  "url": "http://localhost:9001/",
+  "description": "Investigates slow queries, lock contention and connection-pool exhaustion for a service's database and returns findings with evidence. Read-only: it never changes the database.",
   "version": "1.0.0",
-  "protocolVersion": "1.0",
+  "supportedInterfaces": [
+    {
+      "url": "http://localhost:9001/",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "1.0"
+    }
+  ],
+  "provider": {
+    "organization": "Agentic AI Group 5",
+    "url": "https://github.com/AvinashKumarBarnwal-BitsPilani/agentic-ai-prod-incident-response-grp5"
+  },
   "capabilities": { "streaming": false, "pushNotifications": false },
   "defaultInputModes": ["application/json"],
   "defaultOutputModes": ["application/json"],
@@ -11,8 +20,11 @@
     {
       "id": "investigate_slow_queries",
       "name": "Investigate slow queries",
-      "description": "Analyse the slow-query log and query plans for a service in a time window.",
-      "tags": ["database", "performance", "sql"]
+      "description": "Analyse query statistics, query plans, sessions, locks and the connection pool of a service in a time window. Input: a DBInvestigationRequest {incident_id, service, symptom, start, end} as a data part. Output: a DBFindings artifact.",
+      "tags": ["database", "performance", "sql", "locks", "connection-pool"],
+      "examples": ["{\"incident_id\": \"INC-02\", \"service\": \"payments-service\", \"symptom\": \"p99 latency 4s\", \"start\": \"2026-12-30T02:20:00Z\", \"end\": \"2026-12-30T03:20:00Z\"}"],
+      "inputModes": ["application/json"],
+      "outputModes": ["application/json"]
     }
   ]
 }

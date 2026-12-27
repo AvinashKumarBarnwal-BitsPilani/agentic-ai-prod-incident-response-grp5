@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0063",
+    "service": "inventory-service",
+    "version": "3.2.0",
+    "previous_version": "3.1.4",
+    "kind": "code",
+    "deployed_at": "2026-12-29T22:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "In-memory stock cache"
+  },
+  {
+    "deploy_id": "dep-0033",
+    "service": "inventory-service",
+    "version": "3.1.4",
+    "previous_version": "3.1.3",
+    "kind": "code",
+    "deployed_at": "2026-12-18T08:30:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Fix stock reservation race"
+  },
+  {
+    "deploy_id": "dep-0026",
+    "service": "inventory-service",
+    "version": "3.1.3",
+    "previous_version": "3.1.2",
+    "kind": "code",
+    "deployed_at": "2026-12-10T08:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Bulk stock import endpoint"
+  }
+]

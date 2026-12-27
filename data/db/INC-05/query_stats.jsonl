@@ -1,0 +1,228 @@
+{"ts": "2026-12-30T06:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 905, "mean_ms": 11.7, "max_ms": 20.0, "rows": 905}
+{"ts": "2026-12-30T06:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1502, "mean_ms": 3.9, "max_ms": 9.8, "rows": 9012}
+{"ts": "2026-12-30T06:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 399, "mean_ms": 3.5, "max_ms": 6.8, "rows": 399}
+{"ts": "2026-12-30T06:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 904, "mean_ms": 11.1, "max_ms": 20.3, "rows": 904}
+{"ts": "2026-12-30T06:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1637, "mean_ms": 3.9, "max_ms": 9.1, "rows": 9822}
+{"ts": "2026-12-30T06:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 389, "mean_ms": 3.3, "max_ms": 6.8, "rows": 389}
+{"ts": "2026-12-30T06:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 913, "mean_ms": 11.8, "max_ms": 29.6, "rows": 913}
+{"ts": "2026-12-30T06:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1700, "mean_ms": 3.8, "max_ms": 7.5, "rows": 10200}
+{"ts": "2026-12-30T06:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 339, "mean_ms": 2.8, "max_ms": 5.3, "rows": 339}
+{"ts": "2026-12-30T06:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 932, "mean_ms": 12.3, "max_ms": 31.4, "rows": 932}
+{"ts": "2026-12-30T06:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1590, "mean_ms": 4.2, "max_ms": 8.8, "rows": 9540}
+{"ts": "2026-12-30T06:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 401, "mean_ms": 2.9, "max_ms": 6.9, "rows": 401}
+{"ts": "2026-12-30T06:30:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 875, "mean_ms": 12.6, "max_ms": 23.9, "rows": 875}
+{"ts": "2026-12-30T06:30:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1919, "mean_ms": 3.8, "max_ms": 9.4, "rows": 11514}
+{"ts": "2026-12-30T06:30:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 399, "mean_ms": 2.9, "max_ms": 5.3, "rows": 399}
+{"ts": "2026-12-30T06:35:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 834, "mean_ms": 13.1, "max_ms": 21.7, "rows": 834}
+{"ts": "2026-12-30T06:35:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1753, "mean_ms": 4.0, "max_ms": 10.0, "rows": 10518}
+{"ts": "2026-12-30T06:35:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 443, "mean_ms": 3.3, "max_ms": 8.4, "rows": 443}
+{"ts": "2026-12-30T06:40:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 915, "mean_ms": 12.9, "max_ms": 28.2, "rows": 915}
+{"ts": "2026-12-30T06:40:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1643, "mean_ms": 3.9, "max_ms": 7.4, "rows": 9858}
+{"ts": "2026-12-30T06:40:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 407, "mean_ms": 3.1, "max_ms": 7.9, "rows": 407}
+{"ts": "2026-12-30T06:45:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 914, "mean_ms": 10.8, "max_ms": 24.5, "rows": 914}
+{"ts": "2026-12-30T06:45:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1709, "mean_ms": 4.4, "max_ms": 8.2, "rows": 10254}
+{"ts": "2026-12-30T06:45:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 399, "mean_ms": 2.7, "max_ms": 5.8, "rows": 399}
+{"ts": "2026-12-30T06:50:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 924, "mean_ms": 11.8, "max_ms": 29.2, "rows": 924}
+{"ts": "2026-12-30T06:50:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1626, "mean_ms": 4.5, "max_ms": 8.7, "rows": 9756}
+{"ts": "2026-12-30T06:50:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 403, "mean_ms": 2.7, "max_ms": 5.5, "rows": 403}
+{"ts": "2026-12-30T06:55:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 816, "mean_ms": 11.3, "max_ms": 26.8, "rows": 816}
+{"ts": "2026-12-30T06:55:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1538, "mean_ms": 3.6, "max_ms": 8.3, "rows": 9228}
+{"ts": "2026-12-30T06:55:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 409, "mean_ms": 3.1, "max_ms": 8.0, "rows": 409}
+{"ts": "2026-12-30T07:00:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 900, "mean_ms": 12.5, "max_ms": 29.7, "rows": 900}
+{"ts": "2026-12-30T07:00:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1527, "mean_ms": 4.0, "max_ms": 8.2, "rows": 9162}
+{"ts": "2026-12-30T07:00:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 427, "mean_ms": 3.0, "max_ms": 6.9, "rows": 427}
+{"ts": "2026-12-30T07:05:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 1018, "mean_ms": 13.8, "max_ms": 26.0, "rows": 1018}
+{"ts": "2026-12-30T07:05:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1557, "mean_ms": 4.4, "max_ms": 8.3, "rows": 9342}
+{"ts": "2026-12-30T07:05:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 378, "mean_ms": 3.6, "max_ms": 7.1, "rows": 378}
+{"ts": "2026-12-30T07:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 900, "mean_ms": 12.2, "max_ms": 19.6, "rows": 900}
+{"ts": "2026-12-30T07:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1673, "mean_ms": 3.7, "max_ms": 7.6, "rows": 10038}
+{"ts": "2026-12-30T07:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 422, "mean_ms": 2.9, "max_ms": 5.7, "rows": 422}
+{"ts": "2026-12-30T07:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 965, "mean_ms": 10.6, "max_ms": 20.8, "rows": 965}
+{"ts": "2026-12-30T07:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1656, "mean_ms": 4.6, "max_ms": 9.4, "rows": 9936}
+{"ts": "2026-12-30T07:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 351, "mean_ms": 3.2, "max_ms": 5.2, "rows": 351}
+{"ts": "2026-12-30T07:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 1023, "mean_ms": 12.4, "max_ms": 26.7, "rows": 1023}
+{"ts": "2026-12-30T07:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1668, "mean_ms": 4.2, "max_ms": 8.3, "rows": 10008}
+{"ts": "2026-12-30T07:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 415, "mean_ms": 2.7, "max_ms": 7.0, "rows": 415}
+{"ts": "2026-12-30T07:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 889, "mean_ms": 12.8, "max_ms": 32.2, "rows": 889}
+{"ts": "2026-12-30T07:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1498, "mean_ms": 3.4, "max_ms": 8.6, "rows": 8988}
+{"ts": "2026-12-30T07:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 395, "mean_ms": 3.0, "max_ms": 5.8, "rows": 395}
+{"ts": "2026-12-30T07:30:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 885, "mean_ms": 13.0, "max_ms": 31.9, "rows": 885}
+{"ts": "2026-12-30T07:30:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1604, "mean_ms": 4.4, "max_ms": 8.9, "rows": 9624}
+{"ts": "2026-12-30T07:30:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 387, "mean_ms": 3.5, "max_ms": 7.3, "rows": 387}
+{"ts": "2026-12-30T07:35:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 890, "mean_ms": 11.8, "max_ms": 25.0, "rows": 890}
+{"ts": "2026-12-30T07:35:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1639, "mean_ms": 4.0, "max_ms": 9.6, "rows": 9834}
+{"ts": "2026-12-30T07:35:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 400, "mean_ms": 3.3, "max_ms": 7.3, "rows": 400}
+{"ts": "2026-12-30T07:40:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 1029, "mean_ms": 11.0, "max_ms": 20.2, "rows": 1029}
+{"ts": "2026-12-30T07:40:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1588, "mean_ms": 3.5, "max_ms": 7.2, "rows": 9528}
+{"ts": "2026-12-30T07:40:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 403, "mean_ms": 3.0, "max_ms": 7.3, "rows": 403}
+{"ts": "2026-12-30T07:45:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 917, "mean_ms": 11.8, "max_ms": 29.6, "rows": 917}
+{"ts": "2026-12-30T07:45:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1579, "mean_ms": 4.4, "max_ms": 8.5, "rows": 9474}
+{"ts": "2026-12-30T07:45:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 397, "mean_ms": 2.5, "max_ms": 4.8, "rows": 397}
+{"ts": "2026-12-30T07:50:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 960, "mean_ms": 11.0, "max_ms": 27.5, "rows": 960}
+{"ts": "2026-12-30T07:50:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1522, "mean_ms": 4.2, "max_ms": 9.6, "rows": 9132}
+{"ts": "2026-12-30T07:50:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 380, "mean_ms": 2.8, "max_ms": 6.7, "rows": 380}
+{"ts": "2026-12-30T07:55:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 780, "mean_ms": 12.3, "max_ms": 20.5, "rows": 780}
+{"ts": "2026-12-30T07:55:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1547, "mean_ms": 3.7, "max_ms": 8.5, "rows": 9282}
+{"ts": "2026-12-30T07:55:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 406, "mean_ms": 2.6, "max_ms": 4.4, "rows": 406}
+{"ts": "2026-12-30T08:00:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 966, "mean_ms": 12.3, "max_ms": 22.3, "rows": 966}
+{"ts": "2026-12-30T08:00:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1642, "mean_ms": 4.0, "max_ms": 10.1, "rows": 9852}
+{"ts": "2026-12-30T08:00:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 418, "mean_ms": 3.5, "max_ms": 5.6, "rows": 418}
+{"ts": "2026-12-30T08:05:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 962, "mean_ms": 12.3, "max_ms": 30.0, "rows": 962}
+{"ts": "2026-12-30T08:05:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1511, "mean_ms": 4.2, "max_ms": 6.9, "rows": 9066}
+{"ts": "2026-12-30T08:05:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 384, "mean_ms": 3.2, "max_ms": 7.2, "rows": 384}
+{"ts": "2026-12-30T08:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 932, "mean_ms": 10.0, "max_ms": 23.7, "rows": 932}
+{"ts": "2026-12-30T08:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1518, "mean_ms": 3.8, "max_ms": 7.5, "rows": 9108}
+{"ts": "2026-12-30T08:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 370, "mean_ms": 2.7, "max_ms": 6.1, "rows": 370}
+{"ts": "2026-12-30T08:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 940, "mean_ms": 12.3, "max_ms": 27.4, "rows": 940}
+{"ts": "2026-12-30T08:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1345, "mean_ms": 4.3, "max_ms": 11.1, "rows": 8070}
+{"ts": "2026-12-30T08:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 427, "mean_ms": 3.3, "max_ms": 7.3, "rows": 427}
+{"ts": "2026-12-30T08:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 960, "mean_ms": 10.1, "max_ms": 21.0, "rows": 960}
+{"ts": "2026-12-30T08:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1631, "mean_ms": 4.0, "max_ms": 6.9, "rows": 9786}
+{"ts": "2026-12-30T08:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 435, "mean_ms": 2.7, "max_ms": 5.5, "rows": 435}
+{"ts": "2026-12-30T08:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 938, "mean_ms": 12.3, "max_ms": 26.0, "rows": 938}
+{"ts": "2026-12-30T08:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1441, "mean_ms": 3.3, "max_ms": 7.4, "rows": 8646}
+{"ts": "2026-12-30T08:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 441, "mean_ms": 3.3, "max_ms": 8.4, "rows": 441}
+{"ts": "2026-12-30T08:30:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 973, "mean_ms": 13.3, "max_ms": 22.3, "rows": 973}
+{"ts": "2026-12-30T08:30:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1488, "mean_ms": 3.8, "max_ms": 7.7, "rows": 8928}
+{"ts": "2026-12-30T08:30:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 394, "mean_ms": 2.8, "max_ms": 5.4, "rows": 394}
+{"ts": "2026-12-30T08:35:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 905, "mean_ms": 11.9, "max_ms": 20.8, "rows": 905}
+{"ts": "2026-12-30T08:35:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1758, "mean_ms": 3.5, "max_ms": 7.4, "rows": 10548}
+{"ts": "2026-12-30T08:35:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 374, "mean_ms": 2.7, "max_ms": 6.1, "rows": 374}
+{"ts": "2026-12-30T08:40:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 948, "mean_ms": 11.9, "max_ms": 30.2, "rows": 948}
+{"ts": "2026-12-30T08:40:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1589, "mean_ms": 4.6, "max_ms": 8.5, "rows": 9534}
+{"ts": "2026-12-30T08:40:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 422, "mean_ms": 3.1, "max_ms": 7.3, "rows": 422}
+{"ts": "2026-12-30T08:45:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 866, "mean_ms": 13.1, "max_ms": 26.2, "rows": 866}
+{"ts": "2026-12-30T08:45:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1501, "mean_ms": 3.5, "max_ms": 8.4, "rows": 9006}
+{"ts": "2026-12-30T08:45:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 368, "mean_ms": 2.6, "max_ms": 5.1, "rows": 368}
+{"ts": "2026-12-30T08:50:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 955, "mean_ms": 11.7, "max_ms": 20.6, "rows": 955}
+{"ts": "2026-12-30T08:50:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1631, "mean_ms": 4.5, "max_ms": 8.5, "rows": 9786}
+{"ts": "2026-12-30T08:50:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 406, "mean_ms": 2.9, "max_ms": 7.1, "rows": 406}
+{"ts": "2026-12-30T08:55:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 880, "mean_ms": 10.9, "max_ms": 25.8, "rows": 880}
+{"ts": "2026-12-30T08:55:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1614, "mean_ms": 3.7, "max_ms": 6.8, "rows": 9684}
+{"ts": "2026-12-30T08:55:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 367, "mean_ms": 2.8, "max_ms": 7.2, "rows": 367}
+{"ts": "2026-12-30T09:00:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 977, "mean_ms": 12.0, "max_ms": 26.0, "rows": 977}
+{"ts": "2026-12-30T09:00:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1598, "mean_ms": 3.8, "max_ms": 7.5, "rows": 9588}
+{"ts": "2026-12-30T09:00:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 467, "mean_ms": 3.3, "max_ms": 5.5, "rows": 467}
+{"ts": "2026-12-30T09:05:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 992, "mean_ms": 12.0, "max_ms": 24.5, "rows": 992}
+{"ts": "2026-12-30T09:05:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1554, "mean_ms": 3.8, "max_ms": 6.4, "rows": 9324}
+{"ts": "2026-12-30T09:05:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 424, "mean_ms": 2.9, "max_ms": 4.7, "rows": 424}
+{"ts": "2026-12-30T09:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 900, "mean_ms": 11.9, "max_ms": 21.4, "rows": 900}
+{"ts": "2026-12-30T09:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1743, "mean_ms": 4.2, "max_ms": 9.3, "rows": 10458}
+{"ts": "2026-12-30T09:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 377, "mean_ms": 2.6, "max_ms": 6.5, "rows": 377}
+{"ts": "2026-12-30T09:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 974, "mean_ms": 12.4, "max_ms": 22.8, "rows": 974}
+{"ts": "2026-12-30T09:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1519, "mean_ms": 4.5, "max_ms": 9.5, "rows": 9114}
+{"ts": "2026-12-30T09:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 405, "mean_ms": 2.6, "max_ms": 4.8, "rows": 405}
+{"ts": "2026-12-30T09:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 935, "mean_ms": 9.5, "max_ms": 19.9, "rows": 935}
+{"ts": "2026-12-30T09:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1532, "mean_ms": 4.0, "max_ms": 9.2, "rows": 9192}
+{"ts": "2026-12-30T09:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 395, "mean_ms": 3.0, "max_ms": 6.5, "rows": 395}
+{"ts": "2026-12-30T09:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 975, "mean_ms": 12.1, "max_ms": 26.9, "rows": 975}
+{"ts": "2026-12-30T09:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1569, "mean_ms": 4.8, "max_ms": 12.3, "rows": 9414}
+{"ts": "2026-12-30T09:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 361, "mean_ms": 2.7, "max_ms": 5.1, "rows": 361}
+{"ts": "2026-12-30T09:30:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 924, "mean_ms": 11.1, "max_ms": 24.7, "rows": 924}
+{"ts": "2026-12-30T09:30:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1620, "mean_ms": 3.7, "max_ms": 9.0, "rows": 9720}
+{"ts": "2026-12-30T09:30:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 434, "mean_ms": 3.3, "max_ms": 7.7, "rows": 434}
+{"ts": "2026-12-30T09:35:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 916, "mean_ms": 10.8, "max_ms": 20.1, "rows": 916}
+{"ts": "2026-12-30T09:35:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1505, "mean_ms": 3.4, "max_ms": 7.9, "rows": 9030}
+{"ts": "2026-12-30T09:35:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 415, "mean_ms": 2.8, "max_ms": 4.9, "rows": 415}
+{"ts": "2026-12-30T09:40:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 951, "mean_ms": 13.2, "max_ms": 22.9, "rows": 951}
+{"ts": "2026-12-30T09:40:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1475, "mean_ms": 4.6, "max_ms": 8.2, "rows": 8850}
+{"ts": "2026-12-30T09:40:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 403, "mean_ms": 2.7, "max_ms": 6.7, "rows": 403}
+{"ts": "2026-12-30T09:45:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 952, "mean_ms": 13.3, "max_ms": 31.7, "rows": 952}
+{"ts": "2026-12-30T09:45:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1632, "mean_ms": 4.0, "max_ms": 9.6, "rows": 9792}
+{"ts": "2026-12-30T09:45:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 410, "mean_ms": 3.2, "max_ms": 7.3, "rows": 410}
+{"ts": "2026-12-30T09:50:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 901, "mean_ms": 11.3, "max_ms": 27.8, "rows": 901}
+{"ts": "2026-12-30T09:50:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1524, "mean_ms": 3.5, "max_ms": 7.1, "rows": 9144}
+{"ts": "2026-12-30T09:50:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 384, "mean_ms": 2.9, "max_ms": 5.2, "rows": 384}
+{"ts": "2026-12-30T09:55:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 1002, "mean_ms": 14.2, "max_ms": 30.6, "rows": 1002}
+{"ts": "2026-12-30T09:55:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1421, "mean_ms": 3.9, "max_ms": 8.7, "rows": 8526}
+{"ts": "2026-12-30T09:55:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 396, "mean_ms": 2.4, "max_ms": 4.6, "rows": 396}
+{"ts": "2026-12-30T10:00:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 887, "mean_ms": 13.6, "max_ms": 33.5, "rows": 887}
+{"ts": "2026-12-30T10:00:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1663, "mean_ms": 4.2, "max_ms": 7.6, "rows": 9978}
+{"ts": "2026-12-30T10:00:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 408, "mean_ms": 2.9, "max_ms": 6.2, "rows": 408}
+{"ts": "2026-12-30T10:05:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 959, "mean_ms": 12.3, "max_ms": 22.8, "rows": 959}
+{"ts": "2026-12-30T10:05:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1643, "mean_ms": 3.7, "max_ms": 6.6, "rows": 9858}
+{"ts": "2026-12-30T10:05:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 422, "mean_ms": 2.4, "max_ms": 6.2, "rows": 422}
+{"ts": "2026-12-30T10:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 952, "mean_ms": 10.9, "max_ms": 26.6, "rows": 952}
+{"ts": "2026-12-30T10:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1776, "mean_ms": 4.0, "max_ms": 8.4, "rows": 10656}
+{"ts": "2026-12-30T10:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 420, "mean_ms": 2.8, "max_ms": 6.1, "rows": 420}
+{"ts": "2026-12-30T10:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 985, "mean_ms": 12.8, "max_ms": 26.0, "rows": 985}
+{"ts": "2026-12-30T10:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1606, "mean_ms": 3.9, "max_ms": 8.5, "rows": 9636}
+{"ts": "2026-12-30T10:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 427, "mean_ms": 3.0, "max_ms": 6.3, "rows": 427}
+{"ts": "2026-12-30T10:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 934, "mean_ms": 13.2, "max_ms": 27.3, "rows": 934}
+{"ts": "2026-12-30T10:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1643, "mean_ms": 3.8, "max_ms": 8.4, "rows": 9858}
+{"ts": "2026-12-30T10:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 349, "mean_ms": 2.8, "max_ms": 4.9, "rows": 349}
+{"ts": "2026-12-30T10:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 912, "mean_ms": 10.9, "max_ms": 27.9, "rows": 912}
+{"ts": "2026-12-30T10:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1611, "mean_ms": 3.7, "max_ms": 7.9, "rows": 9666}
+{"ts": "2026-12-30T10:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 377, "mean_ms": 3.2, "max_ms": 6.9, "rows": 377}
+{"ts": "2026-12-30T10:30:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 948, "mean_ms": 12.4, "max_ms": 24.6, "rows": 948}
+{"ts": "2026-12-30T10:30:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1645, "mean_ms": 3.9, "max_ms": 7.2, "rows": 9870}
+{"ts": "2026-12-30T10:30:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 408, "mean_ms": 3.3, "max_ms": 8.6, "rows": 408}
+{"ts": "2026-12-30T10:35:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 979, "mean_ms": 13.0, "max_ms": 23.7, "rows": 979}
+{"ts": "2026-12-30T10:35:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1646, "mean_ms": 4.4, "max_ms": 11.0, "rows": 9876}
+{"ts": "2026-12-30T10:35:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 420, "mean_ms": 2.9, "max_ms": 7.4, "rows": 420}
+{"ts": "2026-12-30T10:40:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 934, "mean_ms": 11.7, "max_ms": 25.7, "rows": 934}
+{"ts": "2026-12-30T10:40:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1607, "mean_ms": 3.8, "max_ms": 8.2, "rows": 9642}
+{"ts": "2026-12-30T10:40:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 451, "mean_ms": 3.2, "max_ms": 7.6, "rows": 451}
+{"ts": "2026-12-30T10:45:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 889, "mean_ms": 13.1, "max_ms": 33.4, "rows": 889}
+{"ts": "2026-12-30T10:45:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1722, "mean_ms": 4.0, "max_ms": 6.5, "rows": 10332}
+{"ts": "2026-12-30T10:45:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 411, "mean_ms": 3.5, "max_ms": 9.0, "rows": 411}
+{"ts": "2026-12-30T10:50:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 935, "mean_ms": 12.9, "max_ms": 21.6, "rows": 935}
+{"ts": "2026-12-30T10:50:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1705, "mean_ms": 4.2, "max_ms": 9.1, "rows": 10230}
+{"ts": "2026-12-30T10:50:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 407, "mean_ms": 3.2, "max_ms": 6.2, "rows": 407}
+{"ts": "2026-12-30T10:55:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 886, "mean_ms": 11.9, "max_ms": 23.4, "rows": 886}
+{"ts": "2026-12-30T10:55:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1592, "mean_ms": 3.6, "max_ms": 7.5, "rows": 9552}
+{"ts": "2026-12-30T10:55:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 380, "mean_ms": 2.8, "max_ms": 5.9, "rows": 380}
+{"ts": "2026-12-30T11:00:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 903, "mean_ms": 11.1, "max_ms": 23.9, "rows": 903}
+{"ts": "2026-12-30T11:00:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1667, "mean_ms": 3.7, "max_ms": 8.8, "rows": 10002}
+{"ts": "2026-12-30T11:00:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 362, "mean_ms": 2.9, "max_ms": 7.6, "rows": 362}
+{"ts": "2026-12-30T11:05:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 938, "mean_ms": 12.0, "max_ms": 23.3, "rows": 938}
+{"ts": "2026-12-30T11:05:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1684, "mean_ms": 3.9, "max_ms": 8.9, "rows": 10104}
+{"ts": "2026-12-30T11:05:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 465, "mean_ms": 3.1, "max_ms": 6.5, "rows": 465}
+{"ts": "2026-12-30T11:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 1043, "mean_ms": 12.6, "max_ms": 27.0, "rows": 1043}
+{"ts": "2026-12-30T11:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1672, "mean_ms": 4.2, "max_ms": 8.7, "rows": 10032}
+{"ts": "2026-12-30T11:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 371, "mean_ms": 2.8, "max_ms": 5.7, "rows": 371}
+{"ts": "2026-12-30T11:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 1017, "mean_ms": 10.8, "max_ms": 27.3, "rows": 1017}
+{"ts": "2026-12-30T11:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1566, "mean_ms": 4.2, "max_ms": 10.3, "rows": 9396}
+{"ts": "2026-12-30T11:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 408, "mean_ms": 2.9, "max_ms": 5.1, "rows": 408}
+{"ts": "2026-12-30T11:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 881, "mean_ms": 14.5, "max_ms": 32.4, "rows": 881}
+{"ts": "2026-12-30T11:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1513, "mean_ms": 4.1, "max_ms": 8.0, "rows": 9078}
+{"ts": "2026-12-30T11:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 405, "mean_ms": 3.1, "max_ms": 7.7, "rows": 405}
+{"ts": "2026-12-30T11:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 906, "mean_ms": 11.8, "max_ms": 29.4, "rows": 906}
+{"ts": "2026-12-30T11:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1560, "mean_ms": 4.1, "max_ms": 10.4, "rows": 9360}
+{"ts": "2026-12-30T11:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 394, "mean_ms": 3.2, "max_ms": 6.0, "rows": 394}
+{"ts": "2026-12-30T11:30:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 834, "mean_ms": 13.4, "max_ms": 26.5, "rows": 834}
+{"ts": "2026-12-30T11:30:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1654, "mean_ms": 3.7, "max_ms": 6.5, "rows": 9924}
+{"ts": "2026-12-30T11:30:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 425, "mean_ms": 3.4, "max_ms": 8.3, "rows": 425}
+{"ts": "2026-12-30T11:35:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 927, "mean_ms": 13.5, "max_ms": 23.7, "rows": 927}
+{"ts": "2026-12-30T11:35:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1672, "mean_ms": 3.7, "max_ms": 6.4, "rows": 10032}
+{"ts": "2026-12-30T11:35:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 389, "mean_ms": 2.8, "max_ms": 5.0, "rows": 389}
+{"ts": "2026-12-30T11:40:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 923, "mean_ms": 14.6, "max_ms": 37.4, "rows": 923}
+{"ts": "2026-12-30T11:40:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1688, "mean_ms": 4.0, "max_ms": 9.3, "rows": 10128}
+{"ts": "2026-12-30T11:40:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 399, "mean_ms": 3.3, "max_ms": 8.5, "rows": 399}
+{"ts": "2026-12-30T11:45:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 900, "mean_ms": 13.0, "max_ms": 30.4, "rows": 900}
+{"ts": "2026-12-30T11:45:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1590, "mean_ms": 4.1, "max_ms": 6.8, "rows": 9540}
+{"ts": "2026-12-30T11:45:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 374, "mean_ms": 2.7, "max_ms": 5.5, "rows": 374}
+{"ts": "2026-12-30T11:50:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 957, "mean_ms": 11.6, "max_ms": 29.2, "rows": 957}
+{"ts": "2026-12-30T11:50:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1754, "mean_ms": 3.9, "max_ms": 6.9, "rows": 10524}
+{"ts": "2026-12-30T11:50:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 388, "mean_ms": 3.1, "max_ms": 6.3, "rows": 388}
+{"ts": "2026-12-30T11:55:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 913, "mean_ms": 13.6, "max_ms": 23.6, "rows": 913}
+{"ts": "2026-12-30T11:55:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1466, "mean_ms": 4.5, "max_ms": 8.5, "rows": 8796}
+{"ts": "2026-12-30T11:55:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 466, "mean_ms": 3.1, "max_ms": 7.3, "rows": 466}
+{"ts": "2026-12-30T12:00:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 891, "mean_ms": 12.3, "max_ms": 21.4, "rows": 891}
+{"ts": "2026-12-30T12:00:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1617, "mean_ms": 4.1, "max_ms": 9.2, "rows": 9702}
+{"ts": "2026-12-30T12:00:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 439, "mean_ms": 3.2, "max_ms": 8.3, "rows": 439}
+{"ts": "2026-12-30T12:05:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 949, "mean_ms": 10.8, "max_ms": 26.0, "rows": 949}
+{"ts": "2026-12-30T12:05:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1601, "mean_ms": 4.0, "max_ms": 10.1, "rows": 9606}
+{"ts": "2026-12-30T12:05:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 403, "mean_ms": 3.2, "max_ms": 5.7, "rows": 403}
+{"ts": "2026-12-30T12:10:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 954, "mean_ms": 11.0, "max_ms": 26.8, "rows": 954}
+{"ts": "2026-12-30T12:10:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1607, "mean_ms": 4.0, "max_ms": 8.7, "rows": 9642}
+{"ts": "2026-12-30T12:10:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 390, "mean_ms": 3.2, "max_ms": 5.6, "rows": 390}
+{"ts": "2026-12-30T12:15:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 900, "mean_ms": 13.9, "max_ms": 26.7, "rows": 900}
+{"ts": "2026-12-30T12:15:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1567, "mean_ms": 4.0, "max_ms": 6.6, "rows": 9402}
+{"ts": "2026-12-30T12:15:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 409, "mean_ms": 3.3, "max_ms": 6.3, "rows": 409}
+{"ts": "2026-12-30T12:20:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 986, "mean_ms": 12.6, "max_ms": 24.3, "rows": 986}
+{"ts": "2026-12-30T12:20:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1785, "mean_ms": 4.4, "max_ms": 11.2, "rows": 10710}
+{"ts": "2026-12-30T12:20:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 397, "mean_ms": 3.0, "max_ms": 5.4, "rows": 397}
+{"ts": "2026-12-30T12:25:00Z", "service": "orders-service", "query_id": "q-31", "query": "UPDATE orders SET status = ? WHERE id = ?", "calls": 806, "mean_ms": 10.6, "max_ms": 21.9, "rows": 806}
+{"ts": "2026-12-30T12:25:00Z", "service": "orders-service", "query_id": "q-33", "query": "SELECT * FROM orders WHERE customer_id = ?", "calls": 1589, "mean_ms": 4.1, "max_ms": 8.2, "rows": 9534}
+{"ts": "2026-12-30T12:25:00Z", "service": "orders-service", "query_id": "q-36", "query": "INSERT INTO invoices (order_id, sent_at) VALUES (?, ?)", "calls": 415, "mean_ms": 2.6, "max_ms": 5.9, "rows": 415}

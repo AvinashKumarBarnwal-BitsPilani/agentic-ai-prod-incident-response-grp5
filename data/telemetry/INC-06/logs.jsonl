@@ -1,0 +1,787 @@
+{"ts": "2026-12-29T21:45:00Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 44 ms", "trace_id": "15304d834f2c", "line_no": 1}
+{"ts": "2026-12-29T21:45:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ef433a2cce0e", "line_no": 2}
+{"ts": "2026-12-29T21:46:50Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "fdc218c13ef0", "line_no": 3}
+{"ts": "2026-12-29T21:49:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "488f230ec2ee", "line_no": 4}
+{"ts": "2026-12-29T21:51:18Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 128 ms", "trace_id": "0174d9e6fad6", "line_no": 5}
+{"ts": "2026-12-29T21:53:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "629cdc662bdb", "line_no": 6}
+{"ts": "2026-12-29T21:55:12Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e749e9188368", "line_no": 7}
+{"ts": "2026-12-29T21:57:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 148 ms", "trace_id": "6d179b966412", "line_no": 8}
+{"ts": "2026-12-29T21:57:21Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Metrics flushed: 218 series", "trace_id": null, "line_no": 9}
+{"ts": "2026-12-29T21:59:35Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5d6338e8c1b8", "line_no": 10}
+{"ts": "2026-12-29T22:01:29Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d18cadf4454b", "line_no": 11}
+{"ts": "2026-12-29T22:02:42Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "2d22840c97bb", "line_no": 12}
+{"ts": "2026-12-29T22:03:45Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 108 ms", "trace_id": "01c1682dff72", "line_no": 13}
+{"ts": "2026-12-29T22:04:29Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 108 ms", "trace_id": "2a71e9aa453f", "line_no": 14}
+{"ts": "2026-12-29T22:05:21Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 137 ms", "trace_id": "bc95c6ea0ab3", "line_no": 15}
+{"ts": "2026-12-29T22:06:27Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f602abb9c766", "line_no": 16}
+{"ts": "2026-12-29T22:07:35Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 127 ms", "trace_id": "2615cf72d196", "line_no": 17}
+{"ts": "2026-12-29T22:09:32Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 134 ms", "trace_id": "11481bc20774", "line_no": 18}
+{"ts": "2026-12-29T22:10:23Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 30 ms", "trace_id": "f39eb1035dac", "line_no": 19}
+{"ts": "2026-12-29T22:12:28Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "910a8e180f47", "line_no": 20}
+{"ts": "2026-12-29T22:13:31Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d4c86be3bfa4", "line_no": 21}
+{"ts": "2026-12-29T22:14:47Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 124 ms", "trace_id": "6003bf13afd0", "line_no": 22}
+{"ts": "2026-12-29T22:17:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3c8989b90da6", "line_no": 23}
+{"ts": "2026-12-29T22:19:03Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3314a50bb2ec", "line_no": 24}
+{"ts": "2026-12-29T22:20:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "bab49dad170a", "line_no": 25}
+{"ts": "2026-12-29T22:22:21Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 67 ms", "trace_id": "39007b48aaae", "line_no": 26}
+{"ts": "2026-12-29T22:24:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ac312fdef263", "line_no": 27}
+{"ts": "2026-12-29T22:26:01Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 103 ms", "trace_id": "4425b310619c", "line_no": 28}
+{"ts": "2026-12-29T22:27:28Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 47 ms", "trace_id": "7976b4706396", "line_no": 29}
+{"ts": "2026-12-29T22:28:21Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3098a3fa2287", "line_no": 30}
+{"ts": "2026-12-29T22:29:37Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b8859bb55c25", "line_no": 31}
+{"ts": "2026-12-29T22:31:18Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 99 ms", "trace_id": "319470fd50a6", "line_no": 32}
+{"ts": "2026-12-29T22:32:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 75 ms", "trace_id": "3839c2840583", "line_no": 33}
+{"ts": "2026-12-29T22:34:55Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 63 ms", "trace_id": "a5ab0eca888b", "line_no": 34}
+{"ts": "2026-12-29T22:36:41Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f0f5371beb1c", "line_no": 35}
+{"ts": "2026-12-29T22:38:02Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 118 ms", "trace_id": "5b9e0f8b83e8", "line_no": 36}
+{"ts": "2026-12-29T22:39:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 59 ms", "trace_id": "523e1202a5e8", "line_no": 37}
+{"ts": "2026-12-29T22:40:49Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "15a4f64f7f05", "line_no": 38}
+{"ts": "2026-12-29T22:42:53Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 70 ms", "trace_id": "4b1b1d513228", "line_no": 39}
+{"ts": "2026-12-29T22:43:51Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6be096418a0c", "line_no": 40}
+{"ts": "2026-12-29T22:45:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 56 ms", "trace_id": "8b30a239b1f5", "line_no": 41}
+{"ts": "2026-12-29T22:47:55Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 62 ms", "trace_id": "551bb41b8e3e", "line_no": 42}
+{"ts": "2026-12-29T22:48:49Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "feb4c9314414", "line_no": 43}
+{"ts": "2026-12-29T22:48:59Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "GC pause of 306 ms", "trace_id": null, "line_no": 44}
+{"ts": "2026-12-29T22:50:59Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b4e5e31572ae", "line_no": 45}
+{"ts": "2026-12-29T22:51:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 37 ms", "trace_id": "26d04e61a29f", "line_no": 46}
+{"ts": "2026-12-29T22:53:22Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "977b86db2ea1", "line_no": 47}
+{"ts": "2026-12-29T22:55:38Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 115 ms", "trace_id": "bbe3e3594a35", "line_no": 48}
+{"ts": "2026-12-29T22:57:21Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 145 ms", "trace_id": "cb900273104a", "line_no": 49}
+{"ts": "2026-12-29T22:59:01Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 91 ms", "trace_id": "4a66b8638cab", "line_no": 50}
+{"ts": "2026-12-29T23:00:49Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4db9979f952d", "line_no": 51}
+{"ts": "2026-12-29T23:03:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "acdd01afe25e", "line_no": 52}
+{"ts": "2026-12-29T23:04:31Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6e238a936f73", "line_no": 53}
+{"ts": "2026-12-29T23:05:16Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 48 ms", "trace_id": "7727e80469b9", "line_no": 54}
+{"ts": "2026-12-29T23:06:29Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 36 ms", "trace_id": "353dab32258e", "line_no": 55}
+{"ts": "2026-12-29T23:08:36Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d40c3a663c3b", "line_no": 56}
+{"ts": "2026-12-29T23:09:25Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4989154d2923", "line_no": 57}
+{"ts": "2026-12-29T23:10:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 50 ms", "trace_id": "4d8ffde72ac3", "line_no": 58}
+{"ts": "2026-12-29T23:12:54Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4365bcf54fef", "line_no": 59}
+{"ts": "2026-12-29T23:14:30Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 57 ms", "trace_id": "a03878c85fa2", "line_no": 60}
+{"ts": "2026-12-29T23:16:45Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 93 ms", "trace_id": "c578f6c14339", "line_no": 61}
+{"ts": "2026-12-29T23:18:27Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 112 ms", "trace_id": "f32a55d43d30", "line_no": 62}
+{"ts": "2026-12-29T23:20:25Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 122 ms", "trace_id": "8d57ea155a10", "line_no": 63}
+{"ts": "2026-12-29T23:21:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9a84fe58e310", "line_no": 64}
+{"ts": "2026-12-29T23:22:19Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 59 ms", "trace_id": "d2cdc549f2a0", "line_no": 65}
+{"ts": "2026-12-29T23:23:43Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "acb0257e527f", "line_no": 66}
+{"ts": "2026-12-29T23:26:01Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 92 ms", "trace_id": "dd442de394b7", "line_no": 67}
+{"ts": "2026-12-29T23:27:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6d988bba2534", "line_no": 68}
+{"ts": "2026-12-29T23:28:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3cbfec4e82f3", "line_no": 69}
+{"ts": "2026-12-29T23:30:04Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 42 ms", "trace_id": "9ae3f028d46e", "line_no": 70}
+{"ts": "2026-12-29T23:31:12Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Metrics flushed: 203 series", "trace_id": null, "line_no": 71}
+{"ts": "2026-12-29T23:31:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 150 ms", "trace_id": "94c861bb34b4", "line_no": 72}
+{"ts": "2026-12-29T23:33:55Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 110 ms", "trace_id": "2a8688875de7", "line_no": 73}
+{"ts": "2026-12-29T23:35:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "371c578c2c1b", "line_no": 74}
+{"ts": "2026-12-29T23:37:21Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4bd09a35751b", "line_no": 75}
+{"ts": "2026-12-29T23:38:10Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 67 ms", "trace_id": "9a14118500c9", "line_no": 76}
+{"ts": "2026-12-29T23:39:54Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 100 ms", "trace_id": "b8242f7f2e1a", "line_no": 77}
+{"ts": "2026-12-29T23:41:54Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 135 ms", "trace_id": "0ac6c92683ce", "line_no": 78}
+{"ts": "2026-12-29T23:43:58Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 43 ms", "trace_id": "b3c5a89d4255", "line_no": 79}
+{"ts": "2026-12-29T23:45:15Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f3518be609a8", "line_no": 80}
+{"ts": "2026-12-29T23:47:28Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 38 ms", "trace_id": "a45735f448ce", "line_no": 81}
+{"ts": "2026-12-29T23:49:17Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a7bb0c2b2b5b", "line_no": 82}
+{"ts": "2026-12-29T23:51:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 106 ms", "trace_id": "2cad64d257ca", "line_no": 83}
+{"ts": "2026-12-29T23:53:17Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 69 ms", "trace_id": "cd8e3c61ad00", "line_no": 84}
+{"ts": "2026-12-29T23:54:37Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3bf3697c2acd", "line_no": 85}
+{"ts": "2026-12-29T23:56:01Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 98 ms", "trace_id": "650d27fe0efe", "line_no": 86}
+{"ts": "2026-12-29T23:57:54Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a1d36807eae4", "line_no": 87}
+{"ts": "2026-12-29T23:59:54Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 50 ms", "trace_id": "49a1842ad1ce", "line_no": 88}
+{"ts": "2026-12-30T00:00:44Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 109 ms", "trace_id": "1541f579aaf8", "line_no": 89}
+{"ts": "2026-12-30T00:01:59Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "87daedc4f213", "line_no": 90}
+{"ts": "2026-12-30T00:03:22Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "325f6fb68f9e", "line_no": 91}
+{"ts": "2026-12-30T00:04:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "60c83e4fd9e7", "line_no": 92}
+{"ts": "2026-12-30T00:04:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 79 ms", "trace_id": "3fa8d0fafaa8", "line_no": 93}
+{"ts": "2026-12-30T00:06:08Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 115 ms", "trace_id": "a0e6c79ac1aa", "line_no": 94}
+{"ts": "2026-12-30T00:07:42Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 41 ms", "trace_id": "dfe52376937e", "line_no": 95}
+{"ts": "2026-12-30T00:08:33Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 116 ms", "trace_id": "c98e21c1fa5c", "line_no": 96}
+{"ts": "2026-12-30T00:09:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 126 ms", "trace_id": "7e233d495244", "line_no": 97}
+{"ts": "2026-12-30T00:12:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "2ad973ea11a8", "line_no": 98}
+{"ts": "2026-12-30T00:13:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 143 ms", "trace_id": "d5ccd6d8210c", "line_no": 99}
+{"ts": "2026-12-30T00:14:49Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9eb57e95f548", "line_no": 100}
+{"ts": "2026-12-30T00:16:36Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "2a1f4bf2bac3", "line_no": 101}
+{"ts": "2026-12-30T00:17:58Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "be3acf6db317", "line_no": 102}
+{"ts": "2026-12-30T00:19:53Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9612f7c652e5", "line_no": 103}
+{"ts": "2026-12-30T00:22:00Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d5a67402eced", "line_no": 104}
+{"ts": "2026-12-30T00:23:40Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 120 ms", "trace_id": "59666a058123", "line_no": 105}
+{"ts": "2026-12-30T00:25:46Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 62 ms", "trace_id": "e0f271f366c7", "line_no": 106}
+{"ts": "2026-12-30T00:27:36Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "61f3eb9f9da3", "line_no": 107}
+{"ts": "2026-12-30T00:28:48Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 145 ms", "trace_id": "8dbf7586507b", "line_no": 108}
+{"ts": "2026-12-30T00:31:04Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b4a83eedc57e", "line_no": 109}
+{"ts": "2026-12-30T00:31:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4a85ae045e66", "line_no": 110}
+{"ts": "2026-12-30T00:32:49Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "3ffa3096e21d", "line_no": 111}
+{"ts": "2026-12-30T00:34:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4248e89163ea", "line_no": 112}
+{"ts": "2026-12-30T00:35:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 110 ms", "trace_id": "fd2a97b5c3d6", "line_no": 113}
+{"ts": "2026-12-30T00:36:18Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 129 ms", "trace_id": "5f4daf7c784a", "line_no": 114}
+{"ts": "2026-12-30T00:36:32Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "GC pause of 203 ms", "trace_id": null, "line_no": 115}
+{"ts": "2026-12-30T00:38:23Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 98 ms", "trace_id": "ca5421651814", "line_no": 116}
+{"ts": "2026-12-30T00:40:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6962b7e85131", "line_no": 117}
+{"ts": "2026-12-30T00:42:11Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 88 ms", "trace_id": "76d0d5906e3a", "line_no": 118}
+{"ts": "2026-12-30T00:43:54Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "055256821ee0", "line_no": 119}
+{"ts": "2026-12-30T00:46:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "30558ca10460", "line_no": 120}
+{"ts": "2026-12-30T00:48:26Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6389cd6c1ab2", "line_no": 121}
+{"ts": "2026-12-30T00:50:36Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 73 ms", "trace_id": "2ea66ed16baa", "line_no": 122}
+{"ts": "2026-12-30T00:51:17Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 142 ms", "trace_id": "d0a9c2430b47", "line_no": 123}
+{"ts": "2026-12-30T00:52:47Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "2f021174c46b", "line_no": 124}
+{"ts": "2026-12-30T00:55:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 56 ms", "trace_id": "55538e2b1f0c", "line_no": 125}
+{"ts": "2026-12-30T00:56:24Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "319fbf035f05", "line_no": 126}
+{"ts": "2026-12-30T00:57:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 98 ms", "trace_id": "d31483f49b0f", "line_no": 127}
+{"ts": "2026-12-30T00:59:30Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b5bd28cce2fd", "line_no": 128}
+{"ts": "2026-12-30T01:01:23Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "311723228f3c", "line_no": 129}
+{"ts": "2026-12-30T01:02:36Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 106 ms", "trace_id": "2bab04e09d98", "line_no": 130}
+{"ts": "2026-12-30T01:04:29Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "196f68b39c01", "line_no": 131}
+{"ts": "2026-12-30T01:06:22Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a1dfdb66bc6c", "line_no": 132}
+{"ts": "2026-12-30T01:07:45Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 51 ms", "trace_id": "631bc67a05f5", "line_no": 133}
+{"ts": "2026-12-30T01:08:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 92 ms", "trace_id": "459300aef6af", "line_no": 134}
+{"ts": "2026-12-30T01:10:14Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 139 ms", "trace_id": "7de41d246425", "line_no": 135}
+{"ts": "2026-12-30T01:12:10Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 67 ms", "trace_id": "e72fe8b8f9a5", "line_no": 136}
+{"ts": "2026-12-30T01:12:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 142 ms", "trace_id": "ea194804a980", "line_no": 137}
+{"ts": "2026-12-30T01:13:39Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 82 ms", "trace_id": "20894e9dd58c", "line_no": 138}
+{"ts": "2026-12-30T01:15:58Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6b234d5c48aa", "line_no": 139}
+{"ts": "2026-12-30T01:16:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 137 ms", "trace_id": "3410d3526b47", "line_no": 140}
+{"ts": "2026-12-30T01:18:12Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 69 ms", "trace_id": "2037e2d48dec", "line_no": 141}
+{"ts": "2026-12-30T01:19:00Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 35 ms", "trace_id": "0b43d3d5783a", "line_no": 142}
+{"ts": "2026-12-30T01:20:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4b3c605cbca2", "line_no": 143}
+{"ts": "2026-12-30T01:22:11Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 100 ms", "trace_id": "170605c2b912", "line_no": 144}
+{"ts": "2026-12-30T01:22:52Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0f7748fd7aea", "line_no": 145}
+{"ts": "2026-12-30T01:24:20Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 61 ms", "trace_id": "31886d261b5a", "line_no": 146}
+{"ts": "2026-12-30T01:25:03Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6be2fb60bceb", "line_no": 147}
+{"ts": "2026-12-30T01:26:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 69 ms", "trace_id": "24e6ca468bc8", "line_no": 148}
+{"ts": "2026-12-30T01:27:56Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "af4a329d4d8e", "line_no": 149}
+{"ts": "2026-12-30T01:29:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "1ed7a40ac5cc", "line_no": 150}
+{"ts": "2026-12-30T01:31:52Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f8b8cae4c4c0", "line_no": 151}
+{"ts": "2026-12-30T01:33:55Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 63 ms", "trace_id": "fbbb86879bd6", "line_no": 152}
+{"ts": "2026-12-30T01:34:41Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 90 ms", "trace_id": "a364a4160f75", "line_no": 153}
+{"ts": "2026-12-30T01:35:33Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "238c2c9ef21b", "line_no": 154}
+{"ts": "2026-12-30T01:37:43Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "32dcb5ac2814", "line_no": 155}
+{"ts": "2026-12-30T01:38:49Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 129 ms", "trace_id": "c9844ff07be0", "line_no": 156}
+{"ts": "2026-12-30T01:39:00Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "Slow call to config-service took 683 ms", "trace_id": null, "line_no": 157}
+{"ts": "2026-12-30T01:40:47Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 84 ms", "trace_id": "599d8473878e", "line_no": 158}
+{"ts": "2026-12-30T01:41:43Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "75d0e8887b5c", "line_no": 159}
+{"ts": "2026-12-30T01:43:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e094d095d77f", "line_no": 160}
+{"ts": "2026-12-30T01:44:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 44 ms", "trace_id": "57dc6d6f1c8e", "line_no": 161}
+{"ts": "2026-12-30T01:46:26Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 86 ms", "trace_id": "2954ed509c9e", "line_no": 162}
+{"ts": "2026-12-30T01:47:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 79 ms", "trace_id": "d4a96024c5ab", "line_no": 163}
+{"ts": "2026-12-30T01:48:24Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "29c288ce92c0", "line_no": 164}
+{"ts": "2026-12-30T01:50:32Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 33 ms", "trace_id": "ed8ef2ab1e96", "line_no": 165}
+{"ts": "2026-12-30T01:51:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 79 ms", "trace_id": "ad91a0043470", "line_no": 166}
+{"ts": "2026-12-30T01:54:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 132 ms", "trace_id": "87dfee33235a", "line_no": 167}
+{"ts": "2026-12-30T01:55:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "8ff8909bac1e", "line_no": 168}
+{"ts": "2026-12-30T01:55:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 148 ms", "trace_id": "fd5a0cafd2fa", "line_no": 169}
+{"ts": "2026-12-30T01:58:10Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ce4973d058db", "line_no": 170}
+{"ts": "2026-12-30T01:59:01Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5244e0c8741a", "line_no": 171}
+{"ts": "2026-12-30T02:01:12Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 44 ms", "trace_id": "b498851df21b", "line_no": 172}
+{"ts": "2026-12-30T02:02:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0b79baf788c3", "line_no": 173}
+{"ts": "2026-12-30T02:03:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 68 ms", "trace_id": "419300eb14f5", "line_no": 174}
+{"ts": "2026-12-30T02:05:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "1e704759369d", "line_no": 175}
+{"ts": "2026-12-30T02:06:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "56d9cebb7d4b", "line_no": 176}
+{"ts": "2026-12-30T02:07:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 46 ms", "trace_id": "428c080de8c8", "line_no": 177}
+{"ts": "2026-12-30T02:08:33Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "8c11cedeacb9", "line_no": 178}
+{"ts": "2026-12-30T02:10:40Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 87 ms", "trace_id": "642bd4778055", "line_no": 179}
+{"ts": "2026-12-30T02:12:43Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "82fcb90f1b2e", "line_no": 180}
+{"ts": "2026-12-30T02:14:37Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 181}
+{"ts": "2026-12-30T02:14:46Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "2bec4d230728", "line_no": 182}
+{"ts": "2026-12-30T02:16:59Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 137 ms", "trace_id": "354ee81d8be8", "line_no": 183}
+{"ts": "2026-12-30T02:19:16Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6be8fd6e50c6", "line_no": 184}
+{"ts": "2026-12-30T02:20:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d28d4e756866", "line_no": 185}
+{"ts": "2026-12-30T02:21:26Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 113 ms", "trace_id": "4899c88893a3", "line_no": 186}
+{"ts": "2026-12-30T02:22:39Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5fde081205ad", "line_no": 187}
+{"ts": "2026-12-30T02:24:07Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 149 ms", "trace_id": "0ad967fe5a0c", "line_no": 188}
+{"ts": "2026-12-30T02:26:26Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 80 ms", "trace_id": "c970e5f6e369", "line_no": 189}
+{"ts": "2026-12-30T02:27:27Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 39 ms", "trace_id": "f9e8726bc216", "line_no": 190}
+{"ts": "2026-12-30T02:28:40Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 45 ms", "trace_id": "acb407783c41", "line_no": 191}
+{"ts": "2026-12-30T02:30:22Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 32 ms", "trace_id": "b0040cc76348", "line_no": 192}
+{"ts": "2026-12-30T02:32:26Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 62 ms", "trace_id": "b5cf38ccd02e", "line_no": 193}
+{"ts": "2026-12-30T02:33:40Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 122 ms", "trace_id": "db2bdd4ef604", "line_no": 194}
+{"ts": "2026-12-30T02:35:42Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "df4d67cec887", "line_no": 195}
+{"ts": "2026-12-30T02:37:49Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 93 ms", "trace_id": "f3bf59182479", "line_no": 196}
+{"ts": "2026-12-30T02:38:52Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "8049c5b19a2d", "line_no": 197}
+{"ts": "2026-12-30T02:39:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0a2036e1293e", "line_no": 198}
+{"ts": "2026-12-30T02:41:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 97 ms", "trace_id": "4ebc0d120525", "line_no": 199}
+{"ts": "2026-12-30T02:42:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "118651ad1318", "line_no": 200}
+{"ts": "2026-12-30T02:43:52Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "687c2ffa4fb7", "line_no": 201}
+{"ts": "2026-12-30T02:45:28Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 114 ms", "trace_id": "78c846b794cb", "line_no": 202}
+{"ts": "2026-12-30T02:47:17Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "af071f5e3320", "line_no": 203}
+{"ts": "2026-12-30T02:48:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 41 ms", "trace_id": "3968f2fbd99a", "line_no": 204}
+{"ts": "2026-12-30T02:49:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e1bb72255e76", "line_no": 205}
+{"ts": "2026-12-30T02:51:38Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b713daa9ed12", "line_no": 206}
+{"ts": "2026-12-30T02:52:53Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 134 ms", "trace_id": "772659ea0b0f", "line_no": 207}
+{"ts": "2026-12-30T02:54:28Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "1b04f8a100c1", "line_no": 208}
+{"ts": "2026-12-30T02:56:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 115 ms", "trace_id": "828037f6b0c1", "line_no": 209}
+{"ts": "2026-12-30T02:58:08Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 97 ms", "trace_id": "2ea6befde45f", "line_no": 210}
+{"ts": "2026-12-30T02:59:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "63f29bb0cbec", "line_no": 211}
+{"ts": "2026-12-30T03:00:44Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 77 ms", "trace_id": "4eb86be94333", "line_no": 212}
+{"ts": "2026-12-30T03:01:52Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "060db133ebe3", "line_no": 213}
+{"ts": "2026-12-30T03:02:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 50 ms", "trace_id": "b89302e500fe", "line_no": 214}
+{"ts": "2026-12-30T03:04:29Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Metrics flushed: 220 series", "trace_id": null, "line_no": 215}
+{"ts": "2026-12-30T03:04:54Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "38e2f0ea6eec", "line_no": 216}
+{"ts": "2026-12-30T03:06:03Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 99 ms", "trace_id": "ce3fa52cc490", "line_no": 217}
+{"ts": "2026-12-30T03:08:18Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 31 ms", "trace_id": "60834434fce5", "line_no": 218}
+{"ts": "2026-12-30T03:10:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 78 ms", "trace_id": "37e7affc5bd8", "line_no": 219}
+{"ts": "2026-12-30T03:12:27Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 35 ms", "trace_id": "cca3ac0e1c5a", "line_no": 220}
+{"ts": "2026-12-30T03:14:38Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "316bab5ba878", "line_no": 221}
+{"ts": "2026-12-30T03:15:46Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 123 ms", "trace_id": "11ab27c69ecc", "line_no": 222}
+{"ts": "2026-12-30T03:17:59Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 124 ms", "trace_id": "09efe2108bcc", "line_no": 223}
+{"ts": "2026-12-30T03:18:45Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4e074dc9953d", "line_no": 224}
+{"ts": "2026-12-30T03:20:02Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "88cf5e24536d", "line_no": 225}
+{"ts": "2026-12-30T03:21:16Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "fd4f44a5af37", "line_no": 226}
+{"ts": "2026-12-30T03:22:45Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "7aa122749a00", "line_no": 227}
+{"ts": "2026-12-30T03:24:36Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 38 ms", "trace_id": "f4d42f6de058", "line_no": 228}
+{"ts": "2026-12-30T03:26:24Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 104 ms", "trace_id": "0c791cd3b698", "line_no": 229}
+{"ts": "2026-12-30T03:27:59Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 111 ms", "trace_id": "3d7239b17b97", "line_no": 230}
+{"ts": "2026-12-30T03:29:21Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 104 ms", "trace_id": "f8b42f00f336", "line_no": 231}
+{"ts": "2026-12-30T03:31:10Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "244d28963ffb", "line_no": 232}
+{"ts": "2026-12-30T03:32:49Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 81 ms", "trace_id": "93d67326ee54", "line_no": 233}
+{"ts": "2026-12-30T03:34:40Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "812db74d6581", "line_no": 234}
+{"ts": "2026-12-30T03:36:37Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 116 ms", "trace_id": "2a53653c0a3e", "line_no": 235}
+{"ts": "2026-12-30T03:38:42Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "73b7d9801f0b", "line_no": 236}
+{"ts": "2026-12-30T03:40:33Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 113 ms", "trace_id": "ffdb94604c74", "line_no": 237}
+{"ts": "2026-12-30T03:41:17Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 42 ms", "trace_id": "5d1e6f3322ad", "line_no": 238}
+{"ts": "2026-12-30T03:42:01Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "45d0237a752d", "line_no": 239}
+{"ts": "2026-12-30T03:42:59Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "62cdde11e916", "line_no": 240}
+{"ts": "2026-12-30T03:45:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "604beb726409", "line_no": 241}
+{"ts": "2026-12-30T03:46:22Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 86 ms", "trace_id": "6119deaa54e9", "line_no": 242}
+{"ts": "2026-12-30T03:47:10Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 43 ms", "trace_id": "f3a2fc781837", "line_no": 243}
+{"ts": "2026-12-30T03:49:05Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "29e8453a1686", "line_no": 244}
+{"ts": "2026-12-30T03:49:49Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 77 ms", "trace_id": "6edee3cf4dc8", "line_no": 245}
+{"ts": "2026-12-30T03:51:20Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "fe2f55d196cf", "line_no": 246}
+{"ts": "2026-12-30T03:53:27Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3376ee5d225c", "line_no": 247}
+{"ts": "2026-12-30T03:55:43Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "27dfaccddd56", "line_no": 248}
+{"ts": "2026-12-30T03:56:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 102 ms", "trace_id": "f59bb52e9b7e", "line_no": 249}
+{"ts": "2026-12-30T03:58:19Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "cd7e17aa6e11", "line_no": 250}
+{"ts": "2026-12-30T03:59:58Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "87b22f08a31c", "line_no": 251}
+{"ts": "2026-12-30T04:01:03Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "fe544327782a", "line_no": 252}
+{"ts": "2026-12-30T04:03:14Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e73e2626320e", "line_no": 253}
+{"ts": "2026-12-30T04:05:11Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 35 ms", "trace_id": "e2d214fd8571", "line_no": 254}
+{"ts": "2026-12-30T04:06:20Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5b7f15522fd2", "line_no": 255}
+{"ts": "2026-12-30T04:07:37Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "eba024397a0f", "line_no": 256}
+{"ts": "2026-12-30T04:08:53Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3169c5455182", "line_no": 257}
+{"ts": "2026-12-30T04:10:03Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0d6b819548be", "line_no": 258}
+{"ts": "2026-12-30T04:10:43Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "Slow call to config-service took 621 ms", "trace_id": null, "line_no": 259}
+{"ts": "2026-12-30T04:12:22Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 107 ms", "trace_id": "f1273a1f8f21", "line_no": 260}
+{"ts": "2026-12-30T04:14:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 121 ms", "trace_id": "0542e3b3a6df", "line_no": 261}
+{"ts": "2026-12-30T04:16:00Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 95 ms", "trace_id": "c007cf6b491a", "line_no": 262}
+{"ts": "2026-12-30T04:17:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "cf16e9334773", "line_no": 263}
+{"ts": "2026-12-30T04:18:38Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 31 ms", "trace_id": "813cf5c0301f", "line_no": 264}
+{"ts": "2026-12-30T04:19:38Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 77 ms", "trace_id": "45f764ca8930", "line_no": 265}
+{"ts": "2026-12-30T04:20:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "c36cf79e74e8", "line_no": 266}
+{"ts": "2026-12-30T04:21:39Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "dbc1621c8d36", "line_no": 267}
+{"ts": "2026-12-30T04:22:46Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 144 ms", "trace_id": "a33815f04acc", "line_no": 268}
+{"ts": "2026-12-30T04:24:49Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 112 ms", "trace_id": "eee3f0eee8bc", "line_no": 269}
+{"ts": "2026-12-30T04:26:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "75e89ca2de63", "line_no": 270}
+{"ts": "2026-12-30T04:27:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "98d084d8baf9", "line_no": 271}
+{"ts": "2026-12-30T04:30:07Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 55 ms", "trace_id": "ce97fe23cdcc", "line_no": 272}
+{"ts": "2026-12-30T04:32:03Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 62 ms", "trace_id": "ad6e600809c4", "line_no": 273}
+{"ts": "2026-12-30T04:33:20Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 38 ms", "trace_id": "5e3130ead653", "line_no": 274}
+{"ts": "2026-12-30T04:34:50Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e3b175a16b4e", "line_no": 275}
+{"ts": "2026-12-30T04:35:53Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "20a91d91bb25", "line_no": 276}
+{"ts": "2026-12-30T04:37:13Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 113 ms", "trace_id": "4f27226a6994", "line_no": 277}
+{"ts": "2026-12-30T04:38:13Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 80 ms", "trace_id": "888a42437d74", "line_no": 278}
+{"ts": "2026-12-30T04:39:15Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "60059b3f0973", "line_no": 279}
+{"ts": "2026-12-30T04:40:31Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d3e4071f5cec", "line_no": 280}
+{"ts": "2026-12-30T04:41:35Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a1cec9944052", "line_no": 281}
+{"ts": "2026-12-30T04:43:30Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "93dcd3c6b3c7", "line_no": 282}
+{"ts": "2026-12-30T04:44:41Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 116 ms", "trace_id": "071c12c94b64", "line_no": 283}
+{"ts": "2026-12-30T04:46:48Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 37 ms", "trace_id": "11d48acaab3f", "line_no": 284}
+{"ts": "2026-12-30T04:48:11Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 77 ms", "trace_id": "0dcea2e120b8", "line_no": 285}
+{"ts": "2026-12-30T04:49:03Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b147a8372ac2", "line_no": 286}
+{"ts": "2026-12-30T04:51:06Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 91 ms", "trace_id": "59ce45c7adba", "line_no": 287}
+{"ts": "2026-12-30T04:53:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 102 ms", "trace_id": "51afc8026e5b", "line_no": 288}
+{"ts": "2026-12-30T04:55:13Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 101 ms", "trace_id": "9988fd9feaba", "line_no": 289}
+{"ts": "2026-12-30T04:55:54Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 48 ms", "trace_id": "d984cbe211d3", "line_no": 290}
+{"ts": "2026-12-30T04:57:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 103 ms", "trace_id": "ebe00c824e01", "line_no": 291}
+{"ts": "2026-12-30T04:58:06Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Metrics flushed: 247 series", "trace_id": null, "line_no": 292}
+{"ts": "2026-12-30T04:59:07Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "45caddd0be75", "line_no": 293}
+{"ts": "2026-12-30T04:59:51Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 143 ms", "trace_id": "53256aeaaaaf", "line_no": 294}
+{"ts": "2026-12-30T05:00:45Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d66577cd4f5b", "line_no": 295}
+{"ts": "2026-12-30T05:02:03Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 85 ms", "trace_id": "791a67c8c9ee", "line_no": 296}
+{"ts": "2026-12-30T05:03:03Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 139 ms", "trace_id": "5ff81deede2c", "line_no": 297}
+{"ts": "2026-12-30T05:03:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 138 ms", "trace_id": "33ea5689670f", "line_no": 298}
+{"ts": "2026-12-30T05:05:48Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 86 ms", "trace_id": "0009cce3d21b", "line_no": 299}
+{"ts": "2026-12-30T05:07:04Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 72 ms", "trace_id": "fe8a4fc4335e", "line_no": 300}
+{"ts": "2026-12-30T05:09:07Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 88 ms", "trace_id": "ebebe22b6e3c", "line_no": 301}
+{"ts": "2026-12-30T05:11:05Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a192b8d96e9c", "line_no": 302}
+{"ts": "2026-12-30T05:13:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 119 ms", "trace_id": "62b92c2b3148", "line_no": 303}
+{"ts": "2026-12-30T05:14:23Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "1cf7a94c060a", "line_no": 304}
+{"ts": "2026-12-30T05:15:28Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 38 ms", "trace_id": "13b3b4068147", "line_no": 305}
+{"ts": "2026-12-30T05:16:41Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f17d06b7a50a", "line_no": 306}
+{"ts": "2026-12-30T05:18:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 130 ms", "trace_id": "53a46aef510a", "line_no": 307}
+{"ts": "2026-12-30T05:20:07Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 149 ms", "trace_id": "0fc61e5e44ec", "line_no": 308}
+{"ts": "2026-12-30T05:20:50Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "7ffe2ce2513c", "line_no": 309}
+{"ts": "2026-12-30T05:21:38Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 96 ms", "trace_id": "661bb2ec77a6", "line_no": 310}
+{"ts": "2026-12-30T05:23:28Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f1b25281a49e", "line_no": 311}
+{"ts": "2026-12-30T05:25:03Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 125 ms", "trace_id": "3b6c1a099e28", "line_no": 312}
+{"ts": "2026-12-30T05:26:54Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 132 ms", "trace_id": "0517351fb354", "line_no": 313}
+{"ts": "2026-12-30T05:27:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 90 ms", "trace_id": "bf2b79469ea5", "line_no": 314}
+{"ts": "2026-12-30T05:29:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "58aec3de133f", "line_no": 315}
+{"ts": "2026-12-30T05:30:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 36 ms", "trace_id": "b65788c40a69", "line_no": 316}
+{"ts": "2026-12-30T05:32:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 30 ms", "trace_id": "5f88676e6c4f", "line_no": 317}
+{"ts": "2026-12-30T05:34:56Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "00d2f65ef626", "line_no": 318}
+{"ts": "2026-12-30T05:36:37Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "23604b68e9d3", "line_no": 319}
+{"ts": "2026-12-30T05:37:18Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "72c90a9c2615", "line_no": 320}
+{"ts": "2026-12-30T05:39:30Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 130 ms", "trace_id": "70e0613a775c", "line_no": 321}
+{"ts": "2026-12-30T05:40:30Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "84ae7d163d6e", "line_no": 322}
+{"ts": "2026-12-30T05:41:39Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ec2fd3b68751", "line_no": 323}
+{"ts": "2026-12-30T05:42:53Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "Slow call to config-service took 1088 ms", "trace_id": null, "line_no": 324}
+{"ts": "2026-12-30T05:42:59Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 98 ms", "trace_id": "388d9009b72e", "line_no": 325}
+{"ts": "2026-12-30T05:44:10Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 84 ms", "trace_id": "c8defd9b00fe", "line_no": 326}
+{"ts": "2026-12-30T05:44:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "20a3351e4087", "line_no": 327}
+{"ts": "2026-12-30T05:47:05Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "fbc8848880c9", "line_no": 328}
+{"ts": "2026-12-30T05:48:42Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "efdf4115e4ce", "line_no": 329}
+{"ts": "2026-12-30T05:49:39Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e49ae593443b", "line_no": 330}
+{"ts": "2026-12-30T05:50:54Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 32 ms", "trace_id": "5c481533d2d8", "line_no": 331}
+{"ts": "2026-12-30T05:52:51Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d46f9f420aba", "line_no": 332}
+{"ts": "2026-12-30T05:54:38Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9d895f45edcb", "line_no": 333}
+{"ts": "2026-12-30T05:56:19Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 37 ms", "trace_id": "836eb07a20df", "line_no": 334}
+{"ts": "2026-12-30T05:57:07Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 93 ms", "trace_id": "4e8cbc64ad1f", "line_no": 335}
+{"ts": "2026-12-30T05:59:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 59 ms", "trace_id": "d7d006df4b26", "line_no": 336}
+{"ts": "2026-12-30T06:00:26Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 88 ms", "trace_id": "738dbe154b11", "line_no": 337}
+{"ts": "2026-12-30T06:02:33Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 48 ms", "trace_id": "ca9695b546d3", "line_no": 338}
+{"ts": "2026-12-30T06:04:24Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "21af7e53a1a5", "line_no": 339}
+{"ts": "2026-12-30T06:05:20Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "e778e8d3d412", "line_no": 340}
+{"ts": "2026-12-30T06:07:30Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 99 ms", "trace_id": "e6efc7efdb95", "line_no": 341}
+{"ts": "2026-12-30T06:08:30Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 109 ms", "trace_id": "9d81f0156e70", "line_no": 342}
+{"ts": "2026-12-30T06:09:28Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 69 ms", "trace_id": "909ac6bf3aab", "line_no": 343}
+{"ts": "2026-12-30T06:11:04Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4b3b99faddb3", "line_no": 344}
+{"ts": "2026-12-30T06:12:52Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 53 ms", "trace_id": "eb8a3ae46267", "line_no": 345}
+{"ts": "2026-12-30T06:14:09Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "6faf707d9e5f", "line_no": 346}
+{"ts": "2026-12-30T06:15:54Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "78ff1e809c26", "line_no": 347}
+{"ts": "2026-12-30T06:17:36Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 75 ms", "trace_id": "f59f3f71239f", "line_no": 348}
+{"ts": "2026-12-30T06:19:39Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 69 ms", "trace_id": "43e3bda34673", "line_no": 349}
+{"ts": "2026-12-30T06:21:13Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 108 ms", "trace_id": "46b195be5b4b", "line_no": 350}
+{"ts": "2026-12-30T06:23:11Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "abccff853285", "line_no": 351}
+{"ts": "2026-12-30T06:25:01Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 43 ms", "trace_id": "34c0d729a6e9", "line_no": 352}
+{"ts": "2026-12-30T06:26:17Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 112 ms", "trace_id": "d86ae9ea442b", "line_no": 353}
+{"ts": "2026-12-30T06:28:12Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 41 ms", "trace_id": "e47fae01966d", "line_no": 354}
+{"ts": "2026-12-30T06:30:17Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "07acaf635f13", "line_no": 355}
+{"ts": "2026-12-30T06:32:10Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9e3c741548e9", "line_no": 356}
+{"ts": "2026-12-30T06:33:41Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "85db7e6b7595", "line_no": 357}
+{"ts": "2026-12-30T06:34:51Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 75 ms", "trace_id": "3060ee70b1b3", "line_no": 358}
+{"ts": "2026-12-30T06:36:16Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Metrics flushed: 183 series", "trace_id": null, "line_no": 359}
+{"ts": "2026-12-30T06:36:50Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3b4a5b790943", "line_no": 360}
+{"ts": "2026-12-30T06:38:47Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 149 ms", "trace_id": "1e9a2d0c4b1f", "line_no": 361}
+{"ts": "2026-12-30T06:39:36Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5aadbf2bb413", "line_no": 362}
+{"ts": "2026-12-30T06:41:44Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 143 ms", "trace_id": "a070a8e6234e", "line_no": 363}
+{"ts": "2026-12-30T06:42:58Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "1bd9063df95d", "line_no": 364}
+{"ts": "2026-12-30T06:44:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "4205e789fe89", "line_no": 365}
+{"ts": "2026-12-30T06:46:25Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 130 ms", "trace_id": "e867b05ded4a", "line_no": 366}
+{"ts": "2026-12-30T06:48:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9f8f06187e40", "line_no": 367}
+{"ts": "2026-12-30T06:50:23Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "364b7d666e80", "line_no": 368}
+{"ts": "2026-12-30T06:51:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 145 ms", "trace_id": "8ee3954a2d0d", "line_no": 369}
+{"ts": "2026-12-30T06:53:14Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 113 ms", "trace_id": "4c44209d95f7", "line_no": 370}
+{"ts": "2026-12-30T06:54:11Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 71 ms", "trace_id": "f57570f06714", "line_no": 371}
+{"ts": "2026-12-30T06:55:26Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 84 ms", "trace_id": "f4bf7fcd7171", "line_no": 372}
+{"ts": "2026-12-30T06:57:36Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b41020d1c1e5", "line_no": 373}
+{"ts": "2026-12-30T06:58:26Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "29f4981dbfe1", "line_no": 374}
+{"ts": "2026-12-30T07:00:28Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "875182e4ac8f", "line_no": 375}
+{"ts": "2026-12-30T07:01:22Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 55 ms", "trace_id": "6edcf1efb518", "line_no": 376}
+{"ts": "2026-12-30T07:02:40Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "7b1330e45f18", "line_no": 377}
+{"ts": "2026-12-30T07:04:58Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d364d69427b7", "line_no": 378}
+{"ts": "2026-12-30T07:07:18Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 133 ms", "trace_id": "a425fcaae710", "line_no": 379}
+{"ts": "2026-12-30T07:08:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "bd882fce8022", "line_no": 380}
+{"ts": "2026-12-30T07:09:48Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 35 ms", "trace_id": "01988617bd4c", "line_no": 381}
+{"ts": "2026-12-30T07:12:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 52 ms", "trace_id": "b3f8bf1f5e0c", "line_no": 382}
+{"ts": "2026-12-30T07:13:04Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5c2b1fddfb9b", "line_no": 383}
+{"ts": "2026-12-30T07:14:37Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 117 ms", "trace_id": "01007ee02c82", "line_no": 384}
+{"ts": "2026-12-30T07:16:46Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ac0e18632815", "line_no": 385}
+{"ts": "2026-12-30T07:18:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 140 ms", "trace_id": "688fde21977f", "line_no": 386}
+{"ts": "2026-12-30T07:20:09Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "7ce2a4f4a0b5", "line_no": 387}
+{"ts": "2026-12-30T07:21:09Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f895f21902d6", "line_no": 388}
+{"ts": "2026-12-30T07:22:15Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0e225f1608fb", "line_no": 389}
+{"ts": "2026-12-30T07:23:31Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "275a972de04b", "line_no": 390}
+{"ts": "2026-12-30T07:24:22Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "118af6360230", "line_no": 391}
+{"ts": "2026-12-30T07:26:05Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ff313a9cfa99", "line_no": 392}
+{"ts": "2026-12-30T07:28:15Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "fc927173db2c", "line_no": 393}
+{"ts": "2026-12-30T07:29:35Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "d0abdf448770", "line_no": 394}
+{"ts": "2026-12-30T07:29:41Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "Slow call to config-service took 1387 ms", "trace_id": null, "line_no": 395}
+{"ts": "2026-12-30T07:30:59Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ff523045bfa3", "line_no": 396}
+{"ts": "2026-12-30T07:32:36Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 126 ms", "trace_id": "8d9e8ec6828e", "line_no": 397}
+{"ts": "2026-12-30T07:34:23Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 81 ms", "trace_id": "d6cecbb6e736", "line_no": 398}
+{"ts": "2026-12-30T07:36:18Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 43 ms", "trace_id": "6f41e18a15d6", "line_no": 399}
+{"ts": "2026-12-30T07:37:45Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 83 ms", "trace_id": "db33e12b90f1", "line_no": 400}
+{"ts": "2026-12-30T07:39:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 129 ms", "trace_id": "dfdb3e1cfec7", "line_no": 401}
+{"ts": "2026-12-30T07:40:21Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "656ae9dddb88", "line_no": 402}
+{"ts": "2026-12-30T07:41:27Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b82ea8061db0", "line_no": 403}
+{"ts": "2026-12-30T07:43:44Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ba44305faf1f", "line_no": 404}
+{"ts": "2026-12-30T07:45:41Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 69 ms", "trace_id": "f3c8e6b4e3e0", "line_no": 405}
+{"ts": "2026-12-30T07:46:43Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 47 ms", "trace_id": "59f8ae3cf946", "line_no": 406}
+{"ts": "2026-12-30T07:48:12Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 61 ms", "trace_id": "be708d4b1b48", "line_no": 407}
+{"ts": "2026-12-30T07:50:09Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 59 ms", "trace_id": "f481fd891e27", "line_no": 408}
+{"ts": "2026-12-30T07:52:14Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "c13d0f902559", "line_no": 409}
+{"ts": "2026-12-30T07:53:06Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 59 ms", "trace_id": "727a1fa495d0", "line_no": 410}
+{"ts": "2026-12-30T07:54:36Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 101 ms", "trace_id": "757d7a7bacf8", "line_no": 411}
+{"ts": "2026-12-30T07:56:22Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "8fc5e82f0d13", "line_no": 412}
+{"ts": "2026-12-30T07:57:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "5ac3f117bd63", "line_no": 413}
+{"ts": "2026-12-30T07:59:38Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 83 ms", "trace_id": "a0f5ea189ee3", "line_no": 414}
+{"ts": "2026-12-30T08:00:33Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b99a4fb64b10", "line_no": 415}
+{"ts": "2026-12-30T08:02:34Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "2882b591d793", "line_no": 416}
+{"ts": "2026-12-30T08:04:19Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "dfd8320a0319", "line_no": 417}
+{"ts": "2026-12-30T08:05:27Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 150 ms", "trace_id": "38ea9fb2f630", "line_no": 418}
+{"ts": "2026-12-30T08:07:46Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 87 ms", "trace_id": "423312683fe5", "line_no": 419}
+{"ts": "2026-12-30T08:09:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "2b826cfd169a", "line_no": 420}
+{"ts": "2026-12-30T08:10:45Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "f79fe4206d91", "line_no": 421}
+{"ts": "2026-12-30T08:11:59Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 73 ms", "trace_id": "6b10c39cd773", "line_no": 422}
+{"ts": "2026-12-30T08:14:01Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 136 ms", "trace_id": "3b93fbea945a", "line_no": 423}
+{"ts": "2026-12-30T08:15:40Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 149 ms", "trace_id": "01c6c0a0bbce", "line_no": 424}
+{"ts": "2026-12-30T08:17:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 103 ms", "trace_id": "edb24630363a", "line_no": 425}
+{"ts": "2026-12-30T08:19:25Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 107 ms", "trace_id": "10e32901752a", "line_no": 426}
+{"ts": "2026-12-30T08:20:51Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "04e73b08835e", "line_no": 427}
+{"ts": "2026-12-30T08:22:19Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a983af9e7ee2", "line_no": 428}
+{"ts": "2026-12-30T08:23:15Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 53 ms", "trace_id": "307a24b4f22e", "line_no": 429}
+{"ts": "2026-12-30T08:24:46Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 135 ms", "trace_id": "8f35ec763677", "line_no": 430}
+{"ts": "2026-12-30T08:26:04Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 99 ms", "trace_id": "38bcb0ef6d62", "line_no": 431}
+{"ts": "2026-12-30T08:27:26Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "52e7cdbf1218", "line_no": 432}
+{"ts": "2026-12-30T08:28:27Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 146 ms", "trace_id": "8a47ca3ccb12", "line_no": 433}
+{"ts": "2026-12-30T08:29:35Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 141 ms", "trace_id": "684abe54efc6", "line_no": 434}
+{"ts": "2026-12-30T08:31:06Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "85c30ba095cb", "line_no": 435}
+{"ts": "2026-12-30T08:32:16Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 148 ms", "trace_id": "451aa9ffac9c", "line_no": 436}
+{"ts": "2026-12-30T08:33:55Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 146 ms", "trace_id": "493ac6af8571", "line_no": 437}
+{"ts": "2026-12-30T08:35:25Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "c54a4bf35ffb", "line_no": 438}
+{"ts": "2026-12-30T08:36:55Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "30e620f6d8d4", "line_no": 439}
+{"ts": "2026-12-30T08:38:45Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9395b2900a61", "line_no": 440}
+{"ts": "2026-12-30T08:39:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 441}
+{"ts": "2026-12-30T08:40:16Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "393121db20ea", "line_no": 442}
+{"ts": "2026-12-30T08:42:34Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 146 ms", "trace_id": "f1d85e1bee61", "line_no": 443}
+{"ts": "2026-12-30T08:43:38Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b3d87338423a", "line_no": 444}
+{"ts": "2026-12-30T08:44:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 145 ms", "trace_id": "1ffb0c3ce7ad", "line_no": 445}
+{"ts": "2026-12-30T08:46:46Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "78ab16f5eefd", "line_no": 446}
+{"ts": "2026-12-30T08:47:37Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0c00b82534cc", "line_no": 447}
+{"ts": "2026-12-30T08:48:48Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 42 ms", "trace_id": "e2f0421dafe3", "line_no": 448}
+{"ts": "2026-12-30T08:49:59Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "c8dec2d81ae2", "line_no": 449}
+{"ts": "2026-12-30T08:51:03Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "8d87110191bb", "line_no": 450}
+{"ts": "2026-12-30T08:52:51Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "b11b14c8e200", "line_no": 451}
+{"ts": "2026-12-30T08:55:04Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "efebda3e9d8c", "line_no": 452}
+{"ts": "2026-12-30T08:57:22Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "0af087428165", "line_no": 453}
+{"ts": "2026-12-30T08:59:05Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 48 ms", "trace_id": "e6f4715e268b", "line_no": 454}
+{"ts": "2026-12-30T09:00:08Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "c2d0a163c46c", "line_no": 455}
+{"ts": "2026-12-30T09:01:51Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ffdfe0328ed4", "line_no": 456}
+{"ts": "2026-12-30T09:02:58Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "23781908c39b", "line_no": 457}
+{"ts": "2026-12-30T09:04:21Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "7dac61e28cc9", "line_no": 458}
+{"ts": "2026-12-30T09:05:56Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 145 ms", "trace_id": "1d26e6bdb28e", "line_no": 459}
+{"ts": "2026-12-30T09:08:14Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "45ad481f7c35", "line_no": 460}
+{"ts": "2026-12-30T09:09:21Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "7bb21e9ab6a3", "line_no": 461}
+{"ts": "2026-12-30T09:10:57Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 89 ms", "trace_id": "c4ec06c6dbac", "line_no": 462}
+{"ts": "2026-12-30T09:12:22Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 144 ms", "trace_id": "db3ca895608f", "line_no": 463}
+{"ts": "2026-12-30T09:13:13Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ec72dd80ec65", "line_no": 464}
+{"ts": "2026-12-30T09:14:08Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 36 ms", "trace_id": "49e2d7bbfd3b", "line_no": 465}
+{"ts": "2026-12-30T09:16:27Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "de6ed14910e6", "line_no": 466}
+{"ts": "2026-12-30T09:18:07Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 103 ms", "trace_id": "1641666a8f03", "line_no": 467}
+{"ts": "2026-12-30T09:18:50Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 89 ms", "trace_id": "3d239f5314af", "line_no": 468}
+{"ts": "2026-12-30T09:20:37Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ba33096ebd57", "line_no": 469}
+{"ts": "2026-12-30T09:21:57Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3ac7073f0163", "line_no": 470}
+{"ts": "2026-12-30T09:23:55Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 34 ms", "trace_id": "c835a036d52a", "line_no": 471}
+{"ts": "2026-12-30T09:24:37Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 63 ms", "trace_id": "f1a90af0655f", "line_no": 472}
+{"ts": "2026-12-30T09:26:53Z", "service": "search-service", "version": "2.9.0", "level": "INFO", "message": "GET /search 200 in 59 ms", "trace_id": "29ec1061998b", "line_no": 473}
+{"ts": "2026-12-30T09:28:32Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3b17683e7665", "line_no": 474}
+{"ts": "2026-12-30T09:29:18Z", "service": "search-service", "version": "2.9.0", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9565f30d39de", "line_no": 475}
+{"ts": "2026-12-30T09:30:20Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "Config 2.9.1 loaded", "trace_id": null, "line_no": 476}
+{"ts": "2026-12-30T09:30:22Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "00eb17f6bbf1", "line_no": 477}
+{"ts": "2026-12-30T09:31:12Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "Feature flag strict_query_validation=on loaded from config 2.9.1", "trace_id": null, "line_no": 478}
+{"ts": "2026-12-30T09:31:20Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f7ce57bdce6c", "line_no": 479}
+{"ts": "2026-12-30T09:31:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "23f7d4a4ddd3", "line_no": 480}
+{"ts": "2026-12-30T09:31:33Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5803cb07e23b", "line_no": 481}
+{"ts": "2026-12-30T09:31:37Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c204e0d4df0d", "line_no": 482}
+{"ts": "2026-12-30T09:31:45Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "23a586c35bc0", "line_no": 483}
+{"ts": "2026-12-30T09:31:51Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "924818c60cc5", "line_no": 484}
+{"ts": "2026-12-30T09:31:59Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "025a31495b08", "line_no": 485}
+{"ts": "2026-12-30T09:32:03Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "23923d29ce6e", "line_no": 486}
+{"ts": "2026-12-30T09:32:04Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fe89941f692a", "line_no": 487}
+{"ts": "2026-12-30T09:32:10Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "9e1e03786be3", "line_no": 488}
+{"ts": "2026-12-30T09:32:14Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0fb18262343f", "line_no": 489}
+{"ts": "2026-12-30T09:32:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "cd12d6e1fd7a", "line_no": 490}
+{"ts": "2026-12-30T09:32:23Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "26b41a145884", "line_no": 491}
+{"ts": "2026-12-30T09:32:31Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "76922501eda6", "line_no": 492}
+{"ts": "2026-12-30T09:32:35Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0d5cac8f42ba", "line_no": 493}
+{"ts": "2026-12-30T09:32:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "83ed09e6c347", "line_no": 494}
+{"ts": "2026-12-30T09:32:45Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a197062963da", "line_no": 495}
+{"ts": "2026-12-30T09:32:49Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a856661a2e71", "line_no": 496}
+{"ts": "2026-12-30T09:32:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fbb7dc49a999", "line_no": 497}
+{"ts": "2026-12-30T09:32:59Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7bd4745655c1", "line_no": 498}
+{"ts": "2026-12-30T09:33:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a993b4ad2cfe", "line_no": 499}
+{"ts": "2026-12-30T09:33:12Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f9d970da2252", "line_no": 500}
+{"ts": "2026-12-30T09:33:14Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 147 ms", "trace_id": "7e619a1f6969", "line_no": 501}
+{"ts": "2026-12-30T09:33:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "767a16a81ece", "line_no": 502}
+{"ts": "2026-12-30T09:33:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5c6653a56358", "line_no": 503}
+{"ts": "2026-12-30T09:33:28Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "27f4503a4b92", "line_no": 504}
+{"ts": "2026-12-30T09:33:36Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6655d9b5d874", "line_no": 505}
+{"ts": "2026-12-30T09:33:40Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4552a6ead968", "line_no": 506}
+{"ts": "2026-12-30T09:33:48Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e08c68869f08", "line_no": 507}
+{"ts": "2026-12-30T09:33:51Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "44aa53e1eec4", "line_no": 508}
+{"ts": "2026-12-30T09:33:59Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "48d03bdc6cac", "line_no": 509}
+{"ts": "2026-12-30T09:34:02Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e652d922ef8b", "line_no": 510}
+{"ts": "2026-12-30T09:34:10Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "329f5b494e1a", "line_no": 511}
+{"ts": "2026-12-30T09:34:16Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "b6a2dec13342", "line_no": 512}
+{"ts": "2026-12-30T09:34:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6f100f868dde", "line_no": 513}
+{"ts": "2026-12-30T09:34:28Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "88fc7a9dc02e", "line_no": 514}
+{"ts": "2026-12-30T09:34:32Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8547a2f593c1", "line_no": 515}
+{"ts": "2026-12-30T09:34:37Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fe6dbe188aac", "line_no": 516}
+{"ts": "2026-12-30T09:34:41Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7dfe69325bc6", "line_no": 517}
+{"ts": "2026-12-30T09:34:49Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3ad406b9a1da", "line_no": 518}
+{"ts": "2026-12-30T09:34:54Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 519}
+{"ts": "2026-12-30T09:34:57Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1e8848638bc2", "line_no": 520}
+{"ts": "2026-12-30T09:35:02Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "494a5c68b943", "line_no": 521}
+{"ts": "2026-12-30T09:35:09Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3ec1a0dc5cad", "line_no": 522}
+{"ts": "2026-12-30T09:35:15Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e68ebe55f456", "line_no": 523}
+{"ts": "2026-12-30T09:35:20Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7d96f46f0242", "line_no": 524}
+{"ts": "2026-12-30T09:35:26Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "12d2c1d8805a", "line_no": 525}
+{"ts": "2026-12-30T09:35:27Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7eff24e50635", "line_no": 526}
+{"ts": "2026-12-30T09:35:31Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "96f61df77a26", "line_no": 527}
+{"ts": "2026-12-30T09:35:36Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "118605899cd4", "line_no": 528}
+{"ts": "2026-12-30T09:35:43Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "faca42f2387f", "line_no": 529}
+{"ts": "2026-12-30T09:35:49Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "95435164a970", "line_no": 530}
+{"ts": "2026-12-30T09:35:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f3fb471ec7cf", "line_no": 531}
+{"ts": "2026-12-30T09:35:57Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c1cbd54e26fd", "line_no": 532}
+{"ts": "2026-12-30T09:36:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7857a6fdbd11", "line_no": 533}
+{"ts": "2026-12-30T09:36:12Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "894a9bb960f1", "line_no": 534}
+{"ts": "2026-12-30T09:36:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8399c5029fb3", "line_no": 535}
+{"ts": "2026-12-30T09:36:25Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "74f0e42aa99b", "line_no": 536}
+{"ts": "2026-12-30T09:36:33Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "21a2e2db57fb", "line_no": 537}
+{"ts": "2026-12-30T09:36:41Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "2538493e890f", "line_no": 538}
+{"ts": "2026-12-30T09:36:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "df2373ab17d6", "line_no": 539}
+{"ts": "2026-12-30T09:36:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "71e6616e83f0", "line_no": 540}
+{"ts": "2026-12-30T09:36:59Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "54d48731a610", "line_no": 541}
+{"ts": "2026-12-30T09:37:07Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6366336c326f", "line_no": 542}
+{"ts": "2026-12-30T09:37:14Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ff29a8ce0d40", "line_no": 543}
+{"ts": "2026-12-30T09:37:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0295b71aea2d", "line_no": 544}
+{"ts": "2026-12-30T09:37:26Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 141 ms", "trace_id": "b13a19b86438", "line_no": 545}
+{"ts": "2026-12-30T09:37:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f11ec4b00d5c", "line_no": 546}
+{"ts": "2026-12-30T09:37:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "47d67f825109", "line_no": 547}
+{"ts": "2026-12-30T09:37:40Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1d03e52a5a46", "line_no": 548}
+{"ts": "2026-12-30T09:37:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "aa4760f79e56", "line_no": 549}
+{"ts": "2026-12-30T09:37:52Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3198066bb022", "line_no": 550}
+{"ts": "2026-12-30T09:37:58Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ae9bfeb4fb5f", "line_no": 551}
+{"ts": "2026-12-30T09:38:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "158900d7dd5b", "line_no": 552}
+{"ts": "2026-12-30T09:38:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5cf941d2fa31", "line_no": 553}
+{"ts": "2026-12-30T09:38:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "555fc938389a", "line_no": 554}
+{"ts": "2026-12-30T09:38:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "eee62d63eea0", "line_no": 555}
+{"ts": "2026-12-30T09:38:27Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "2a6c540c9a89", "line_no": 556}
+{"ts": "2026-12-30T09:38:30Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5ab3e8becec1", "line_no": 557}
+{"ts": "2026-12-30T09:38:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "77d0f1aa1f43", "line_no": 558}
+{"ts": "2026-12-30T09:38:38Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fa58445c00bc", "line_no": 559}
+{"ts": "2026-12-30T09:38:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5d76bab85e46", "line_no": 560}
+{"ts": "2026-12-30T09:38:54Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6032746d07c6", "line_no": 561}
+{"ts": "2026-12-30T09:39:01Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f1f743cd02ca", "line_no": 562}
+{"ts": "2026-12-30T09:39:08Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7f09ce652031", "line_no": 563}
+{"ts": "2026-12-30T09:39:13Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e5a7fcc68138", "line_no": 564}
+{"ts": "2026-12-30T09:39:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5bfb017c9fee", "line_no": 565}
+{"ts": "2026-12-30T09:39:21Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "a432e4387be5", "line_no": 566}
+{"ts": "2026-12-30T09:39:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8e8cf8b2b063", "line_no": 567}
+{"ts": "2026-12-30T09:39:33Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "cf797de20033", "line_no": 568}
+{"ts": "2026-12-30T09:39:37Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "eaf736e0d0de", "line_no": 569}
+{"ts": "2026-12-30T09:39:43Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e2e24d4d4bf0", "line_no": 570}
+{"ts": "2026-12-30T09:39:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a6b8c02f3eb4", "line_no": 571}
+{"ts": "2026-12-30T09:39:50Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "39cc0c6b66ab", "line_no": 572}
+{"ts": "2026-12-30T09:39:57Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0e67e3077c10", "line_no": 573}
+{"ts": "2026-12-30T09:40:03Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0b626c206bd4", "line_no": 574}
+{"ts": "2026-12-30T09:40:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1b7859065c3b", "line_no": 575}
+{"ts": "2026-12-30T09:40:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "dc9c67608191", "line_no": 576}
+{"ts": "2026-12-30T09:40:22Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "d1d323871203", "line_no": 577}
+{"ts": "2026-12-30T09:40:29Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fbe5b8953cc2", "line_no": 578}
+{"ts": "2026-12-30T09:40:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "bad4dbabbc9c", "line_no": 579}
+{"ts": "2026-12-30T09:40:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "2fa708bb0294", "line_no": 580}
+{"ts": "2026-12-30T09:40:44Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5b3b8c076d8a", "line_no": 581}
+{"ts": "2026-12-30T09:40:51Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5b1f9eddeec9", "line_no": 582}
+{"ts": "2026-12-30T09:40:58Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "dc4e4ff15f33", "line_no": 583}
+{"ts": "2026-12-30T09:40:59Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "8341ed9344d0", "line_no": 584}
+{"ts": "2026-12-30T09:41:03Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8162c6936d62", "line_no": 585}
+{"ts": "2026-12-30T09:41:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0335c155c48b", "line_no": 586}
+{"ts": "2026-12-30T09:41:16Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a57725e7dcf5", "line_no": 587}
+{"ts": "2026-12-30T09:41:22Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "59c9fedd621d", "line_no": 588}
+{"ts": "2026-12-30T09:41:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "acda25e3b40a", "line_no": 589}
+{"ts": "2026-12-30T09:41:32Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8211fcb4e101", "line_no": 590}
+{"ts": "2026-12-30T09:41:38Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5ea552153e4c", "line_no": 591}
+{"ts": "2026-12-30T09:41:43Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "651c5b31ff6e", "line_no": 592}
+{"ts": "2026-12-30T09:41:45Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "3ffd9217bfa3", "line_no": 593}
+{"ts": "2026-12-30T09:41:50Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f625c21565b5", "line_no": 594}
+{"ts": "2026-12-30T09:41:57Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "42fd632fee37", "line_no": 595}
+{"ts": "2026-12-30T09:42:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a4af2a3ed453", "line_no": 596}
+{"ts": "2026-12-30T09:42:12Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6eded0bb99d9", "line_no": 597}
+{"ts": "2026-12-30T09:42:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6ae6cd66c9bd", "line_no": 598}
+{"ts": "2026-12-30T09:42:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c10cb3af7f00", "line_no": 599}
+{"ts": "2026-12-30T09:42:31Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3c311f4e4914", "line_no": 600}
+{"ts": "2026-12-30T09:42:36Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "368e0fc8a35d", "line_no": 601}
+{"ts": "2026-12-30T09:42:44Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "09e477ee1df2", "line_no": 602}
+{"ts": "2026-12-30T09:42:52Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "658466d5c55d", "line_no": 603}
+{"ts": "2026-12-30T09:42:58Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "529b98daa864", "line_no": 604}
+{"ts": "2026-12-30T09:43:03Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "56ee82c9c674", "line_no": 605}
+{"ts": "2026-12-30T09:43:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "04285eb04c27", "line_no": 606}
+{"ts": "2026-12-30T09:43:12Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "d4405619458e", "line_no": 607}
+{"ts": "2026-12-30T09:43:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "9dbcee79fa86", "line_no": 608}
+{"ts": "2026-12-30T09:43:24Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1c00299bc1a2", "line_no": 609}
+{"ts": "2026-12-30T09:43:29Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "53d14cf9a41d", "line_no": 610}
+{"ts": "2026-12-30T09:43:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3d04ae69f529", "line_no": 611}
+{"ts": "2026-12-30T09:43:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "9f9610331a86", "line_no": 612}
+{"ts": "2026-12-30T09:43:44Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5d63f1c5bb65", "line_no": 613}
+{"ts": "2026-12-30T09:43:51Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fa94de0572c6", "line_no": 614}
+{"ts": "2026-12-30T09:43:59Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0098feff89cc", "line_no": 615}
+{"ts": "2026-12-30T09:44:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "76dd098276db", "line_no": 616}
+{"ts": "2026-12-30T09:44:14Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "9f34a71fefaa", "line_no": 617}
+{"ts": "2026-12-30T09:44:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c32e5a2fb9f0", "line_no": 618}
+{"ts": "2026-12-30T09:44:27Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "12d29146ae8c", "line_no": 619}
+{"ts": "2026-12-30T09:44:35Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "abeeb5f8f495", "line_no": 620}
+{"ts": "2026-12-30T09:44:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "01cecd0a0eee", "line_no": 621}
+{"ts": "2026-12-30T09:44:44Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6cc6290b9fe6", "line_no": 622}
+{"ts": "2026-12-30T09:44:49Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5babbf787ae1", "line_no": 623}
+{"ts": "2026-12-30T09:44:55Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c5b048fb7aeb", "line_no": 624}
+{"ts": "2026-12-30T09:45:01Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1c807ffc6870", "line_no": 625}
+{"ts": "2026-12-30T09:45:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ff2a3d9a2054", "line_no": 626}
+{"ts": "2026-12-30T09:45:13Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5a64e31ec165", "line_no": 627}
+{"ts": "2026-12-30T09:45:14Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 43 ms", "trace_id": "ba7356f2e03d", "line_no": 628}
+{"ts": "2026-12-30T09:45:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "80d0d1b8822a", "line_no": 629}
+{"ts": "2026-12-30T09:45:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "61468c67cf79", "line_no": 630}
+{"ts": "2026-12-30T09:45:31Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "39436c068830", "line_no": 631}
+{"ts": "2026-12-30T09:45:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3387f65b558d", "line_no": 632}
+{"ts": "2026-12-30T09:45:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4b341190bc7b", "line_no": 633}
+{"ts": "2026-12-30T09:45:54Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0b049b38ad19", "line_no": 634}
+{"ts": "2026-12-30T09:46:02Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "accede924b1f", "line_no": 635}
+{"ts": "2026-12-30T09:46:09Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "b7e483c246d1", "line_no": 636}
+{"ts": "2026-12-30T09:46:12Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "c36e5bf0c04b", "line_no": 637}
+{"ts": "2026-12-30T09:46:15Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "257dd1478dce", "line_no": 638}
+{"ts": "2026-12-30T09:46:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "93312e1a27a3", "line_no": 639}
+{"ts": "2026-12-30T09:46:27Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "573bf72e42c8", "line_no": 640}
+{"ts": "2026-12-30T09:46:35Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "2c58497f7067", "line_no": 641}
+{"ts": "2026-12-30T09:46:40Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "add7b3049f3a", "line_no": 642}
+{"ts": "2026-12-30T09:46:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "55172ef9da44", "line_no": 643}
+{"ts": "2026-12-30T09:46:52Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "333b996b003e", "line_no": 644}
+{"ts": "2026-12-30T09:46:57Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e64a22226470", "line_no": 645}
+{"ts": "2026-12-30T09:47:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "08270c60fb03", "line_no": 646}
+{"ts": "2026-12-30T09:47:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5db756f3289f", "line_no": 647}
+{"ts": "2026-12-30T09:47:15Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "91894de6f5e6", "line_no": 648}
+{"ts": "2026-12-30T09:47:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5949951db85f", "line_no": 649}
+{"ts": "2026-12-30T09:47:24Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "44073188161e", "line_no": 650}
+{"ts": "2026-12-30T09:47:30Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1ea9280f3275", "line_no": 651}
+{"ts": "2026-12-30T09:47:38Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "066761f08459", "line_no": 652}
+{"ts": "2026-12-30T09:47:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "36bf3b2fbc59", "line_no": 653}
+{"ts": "2026-12-30T09:47:52Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "ed81cf94e327", "line_no": 654}
+{"ts": "2026-12-30T09:47:54Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6b4c6c5af386", "line_no": 655}
+{"ts": "2026-12-30T09:47:58Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "b2c604f866e9", "line_no": 656}
+{"ts": "2026-12-30T09:48:03Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0c885833eef9", "line_no": 657}
+{"ts": "2026-12-30T09:48:08Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "bbbc29efc35a", "line_no": 658}
+{"ts": "2026-12-30T09:48:13Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "dd28539d2418", "line_no": 659}
+{"ts": "2026-12-30T09:48:20Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "00c9fc5ee611", "line_no": 660}
+{"ts": "2026-12-30T09:48:24Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "dd44c08837ba", "line_no": 661}
+{"ts": "2026-12-30T09:48:29Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "507d113922fc", "line_no": 662}
+{"ts": "2026-12-30T09:48:35Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "9be2db1fc16c", "line_no": 663}
+{"ts": "2026-12-30T09:48:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "86af96597db9", "line_no": 664}
+{"ts": "2026-12-30T09:48:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f4aa4371360e", "line_no": 665}
+{"ts": "2026-12-30T09:48:54Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e1c5112d19da", "line_no": 666}
+{"ts": "2026-12-30T09:48:59Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e3eb239c4642", "line_no": 667}
+{"ts": "2026-12-30T09:49:04Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "02350ae13871", "line_no": 668}
+{"ts": "2026-12-30T09:49:08Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "677f97a0775d", "line_no": 669}
+{"ts": "2026-12-30T09:49:14Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "215271e849dc", "line_no": 670}
+{"ts": "2026-12-30T09:49:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e83ebc8ed1e7", "line_no": 671}
+{"ts": "2026-12-30T09:49:24Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7e82fe626c0e", "line_no": 672}
+{"ts": "2026-12-30T09:49:29Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "560c4dc9cac7", "line_no": 673}
+{"ts": "2026-12-30T09:49:33Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3b0cd4378afb", "line_no": 674}
+{"ts": "2026-12-30T09:49:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "dc11285747ed", "line_no": 675}
+{"ts": "2026-12-30T09:49:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "45f610cf689f", "line_no": 676}
+{"ts": "2026-12-30T09:49:50Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "365d45591f28", "line_no": 677}
+{"ts": "2026-12-30T09:49:52Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "9ef087b4ec8a", "line_no": 678}
+{"ts": "2026-12-30T09:49:55Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3603c9d47d5f", "line_no": 679}
+{"ts": "2026-12-30T09:50:00Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "79e21fce39c6", "line_no": 680}
+{"ts": "2026-12-30T09:50:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "cdd1ffb61300", "line_no": 681}
+{"ts": "2026-12-30T09:50:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c2e30455b9ac", "line_no": 682}
+{"ts": "2026-12-30T09:50:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ab226203c11d", "line_no": 683}
+{"ts": "2026-12-30T09:50:27Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "b0b7de04d65c", "line_no": 684}
+{"ts": "2026-12-30T09:50:30Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a486fe6655d1", "line_no": 685}
+{"ts": "2026-12-30T09:50:39Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "495f2792b909", "line_no": 686}
+{"ts": "2026-12-30T09:50:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7c4add1017bc", "line_no": 687}
+{"ts": "2026-12-30T09:50:54Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "821d6b15f9a2", "line_no": 688}
+{"ts": "2026-12-30T09:50:58Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4c1e188ab803", "line_no": 689}
+{"ts": "2026-12-30T09:51:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "91dac443d493", "line_no": 690}
+{"ts": "2026-12-30T09:51:10Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "2d80fccf433c", "line_no": 691}
+{"ts": "2026-12-30T09:51:14Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e13925135f24", "line_no": 692}
+{"ts": "2026-12-30T09:51:22Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "75c99ccf7478", "line_no": 693}
+{"ts": "2026-12-30T09:51:27Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "62016f695c8a", "line_no": 694}
+{"ts": "2026-12-30T09:51:35Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8ee1f786e613", "line_no": 695}
+{"ts": "2026-12-30T09:51:38Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 68 ms", "trace_id": "3090ad4a55d2", "line_no": 696}
+{"ts": "2026-12-30T09:51:42Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8b8dd96eb2a6", "line_no": 697}
+{"ts": "2026-12-30T09:51:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fdec1651286d", "line_no": 698}
+{"ts": "2026-12-30T09:51:55Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4980a3bdc736", "line_no": 699}
+{"ts": "2026-12-30T09:52:00Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "5f44b6c4b718", "line_no": 700}
+{"ts": "2026-12-30T09:52:07Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "90e85283510b", "line_no": 701}
+{"ts": "2026-12-30T09:52:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1ebe6421995e", "line_no": 702}
+{"ts": "2026-12-30T09:52:17Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "354379c48063", "line_no": 703}
+{"ts": "2026-12-30T09:52:22Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 143 ms", "trace_id": "9680d3d03e4d", "line_no": 704}
+{"ts": "2026-12-30T09:52:23Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "adea7bf743f2", "line_no": 705}
+{"ts": "2026-12-30T09:52:29Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "001e097788cd", "line_no": 706}
+{"ts": "2026-12-30T09:52:33Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7c3e9a1b9df8", "line_no": 707}
+{"ts": "2026-12-30T09:52:38Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e614f7301d00", "line_no": 708}
+{"ts": "2026-12-30T09:52:43Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "80a4e535b646", "line_no": 709}
+{"ts": "2026-12-30T09:52:49Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8c86d885dc67", "line_no": 710}
+{"ts": "2026-12-30T09:52:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ba187ef529cc", "line_no": 711}
+{"ts": "2026-12-30T09:53:00Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4831bb602bab", "line_no": 712}
+{"ts": "2026-12-30T09:53:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "96492969ceb5", "line_no": 713}
+{"ts": "2026-12-30T09:53:10Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "80b2fdc1475c", "line_no": 714}
+{"ts": "2026-12-30T09:53:18Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6722acf2a5e9", "line_no": 715}
+{"ts": "2026-12-30T09:53:25Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c8e3d392d880", "line_no": 716}
+{"ts": "2026-12-30T09:53:30Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a4fe77535592", "line_no": 717}
+{"ts": "2026-12-30T09:53:36Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ad6ef4843dd7", "line_no": 718}
+{"ts": "2026-12-30T09:53:37Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "02a0355fd90d", "line_no": 719}
+{"ts": "2026-12-30T09:53:44Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7a6828ce8afe", "line_no": 720}
+{"ts": "2026-12-30T09:53:52Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "717731c06bcd", "line_no": 721}
+{"ts": "2026-12-30T09:54:00Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "b1f8ae752b43", "line_no": 722}
+{"ts": "2026-12-30T09:54:08Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6eb3801c7e4e", "line_no": 723}
+{"ts": "2026-12-30T09:54:14Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "30841ae1d79a", "line_no": 724}
+{"ts": "2026-12-30T09:54:20Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6742c74b4ab0", "line_no": 725}
+{"ts": "2026-12-30T09:54:26Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e486b308564e", "line_no": 726}
+{"ts": "2026-12-30T09:54:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "809ef376d599", "line_no": 727}
+{"ts": "2026-12-30T09:54:40Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e1959d172111", "line_no": 728}
+{"ts": "2026-12-30T09:54:48Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "462032463d77", "line_no": 729}
+{"ts": "2026-12-30T09:54:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "b1e401cd6604", "line_no": 730}
+{"ts": "2026-12-30T09:54:58Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "392fdd05a638", "line_no": 731}
+{"ts": "2026-12-30T09:55:02Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "823a554c2da0", "line_no": 732}
+{"ts": "2026-12-30T09:55:08Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a93b95398b5b", "line_no": 733}
+{"ts": "2026-12-30T09:55:15Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0ef6c9ec96b4", "line_no": 734}
+{"ts": "2026-12-30T09:55:22Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3f5e8aafa1ac", "line_no": 735}
+{"ts": "2026-12-30T09:55:28Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4c5c59ce5879", "line_no": 736}
+{"ts": "2026-12-30T09:55:29Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 94 ms", "trace_id": "3eaf834fb143", "line_no": 737}
+{"ts": "2026-12-30T09:55:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "f50cde004f70", "line_no": 738}
+{"ts": "2026-12-30T09:55:42Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e2996b9f5bea", "line_no": 739}
+{"ts": "2026-12-30T09:55:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "82ec55efb99b", "line_no": 740}
+{"ts": "2026-12-30T09:55:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "08bfd91a9e91", "line_no": 741}
+{"ts": "2026-12-30T09:56:00Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3823d51f7640", "line_no": 742}
+{"ts": "2026-12-30T09:56:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "54beca1ee02a", "line_no": 743}
+{"ts": "2026-12-30T09:56:10Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "403e837c8f57", "line_no": 744}
+{"ts": "2026-12-30T09:56:15Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ffa21c67614b", "line_no": 745}
+{"ts": "2026-12-30T09:56:19Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a163514c697e", "line_no": 746}
+{"ts": "2026-12-30T09:56:25Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "64add8fa18c7", "line_no": 747}
+{"ts": "2026-12-30T09:56:31Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6a0c0c9a3a0c", "line_no": 748}
+{"ts": "2026-12-30T09:56:37Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "13844377c40d", "line_no": 749}
+{"ts": "2026-12-30T09:56:43Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "84c7bd822dcb", "line_no": 750}
+{"ts": "2026-12-30T09:56:45Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "72e78e4e4cb0", "line_no": 751}
+{"ts": "2026-12-30T09:56:53Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "250e422f6bfc", "line_no": 752}
+{"ts": "2026-12-30T09:57:01Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "4d83ed11ee32", "line_no": 753}
+{"ts": "2026-12-30T09:57:08Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3f0bf746cdf7", "line_no": 754}
+{"ts": "2026-12-30T09:57:16Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7a65022095ec", "line_no": 755}
+{"ts": "2026-12-30T09:57:23Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "883c811303dd", "line_no": 756}
+{"ts": "2026-12-30T09:57:28Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ab2230dab4fc", "line_no": 757}
+{"ts": "2026-12-30T09:57:34Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "92911c084896", "line_no": 758}
+{"ts": "2026-12-30T09:57:38Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "79a1f12f9245", "line_no": 759}
+{"ts": "2026-12-30T09:57:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "bdb36d4880dd", "line_no": 760}
+{"ts": "2026-12-30T09:57:51Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "314846d89ef1", "line_no": 761}
+{"ts": "2026-12-30T09:57:55Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "a8a7d7276d22", "line_no": 762}
+{"ts": "2026-12-30T09:58:02Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "05e371b53862", "line_no": 763}
+{"ts": "2026-12-30T09:58:05Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "dfcb7c571c08", "line_no": 764}
+{"ts": "2026-12-30T09:58:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "7b7f6dfc3df3", "line_no": 765}
+{"ts": "2026-12-30T09:58:12Z", "service": "search-service", "version": "2.9.1", "level": "WARN", "message": "400 Bad Request: empty query string", "trace_id": "38c2305c282d", "line_no": 766}
+{"ts": "2026-12-30T09:58:17Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "fa27fc3d5160", "line_no": 767}
+{"ts": "2026-12-30T09:58:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "edd5e2f1e613", "line_no": 768}
+{"ts": "2026-12-30T09:58:29Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ddfec4297db2", "line_no": 769}
+{"ts": "2026-12-30T09:58:37Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c721bf689172", "line_no": 770}
+{"ts": "2026-12-30T09:58:42Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "cc7f69127924", "line_no": 771}
+{"ts": "2026-12-30T09:58:47Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "df7718fe4504", "line_no": 772}
+{"ts": "2026-12-30T09:58:51Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "6b329453b32a", "line_no": 773}
+{"ts": "2026-12-30T09:58:56Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "04cee1b43612", "line_no": 774}
+{"ts": "2026-12-30T09:59:02Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "0c5298144584", "line_no": 775}
+{"ts": "2026-12-30T09:59:06Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "e74c7d78620a", "line_no": 776}
+{"ts": "2026-12-30T09:59:11Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "c17924622ab3", "line_no": 777}
+{"ts": "2026-12-30T09:59:17Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "9a9ad014811e", "line_no": 778}
+{"ts": "2026-12-30T09:59:21Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "09f8a9ea590c", "line_no": 779}
+{"ts": "2026-12-30T09:59:23Z", "service": "search-service", "version": "2.9.1", "level": "INFO", "message": "GET /search 200 in 121 ms", "trace_id": "4505fa0d999a", "line_no": 780}
+{"ts": "2026-12-30T09:59:28Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "44c716d817a2", "line_no": 781}
+{"ts": "2026-12-30T09:59:33Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "ebddaabfadfb", "line_no": 782}
+{"ts": "2026-12-30T09:59:37Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "88fcf0055150", "line_no": 783}
+{"ts": "2026-12-30T09:59:41Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "d13f277d36bf", "line_no": 784}
+{"ts": "2026-12-30T09:59:46Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "1292baafa2f8", "line_no": 785}
+{"ts": "2026-12-30T09:59:54Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "8456e1fd8223", "line_no": 786}
+{"ts": "2026-12-30T09:59:57Z", "service": "search-service", "version": "2.9.1", "level": "ERROR", "message": "400 Bad Request: query rejected by strict_query_validation", "trace_id": "3949be3a33db", "line_no": 787}

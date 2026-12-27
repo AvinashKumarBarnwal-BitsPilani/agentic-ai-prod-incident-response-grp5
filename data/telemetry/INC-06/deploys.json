@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0071",
+    "service": "search-service",
+    "version": "2.9.1",
+    "previous_version": "2.9.0",
+    "kind": "config",
+    "deployed_at": "2026-12-30T09:30:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Update feature flags for query validation"
+  },
+  {
+    "deploy_id": "dep-0038",
+    "service": "search-service",
+    "version": "2.9.0",
+    "previous_version": "2.8.5",
+    "kind": "code",
+    "deployed_at": "2026-12-23T15:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Query parser improvements"
+  },
+  {
+    "deploy_id": "dep-0028",
+    "service": "search-service",
+    "version": "2.8.5",
+    "previous_version": "2.8.4",
+    "kind": "code",
+    "deployed_at": "2026-12-11T16:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Synonym support"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0037",
+    "service": "notification-service",
+    "version": "1.5.0",
+    "previous_version": "1.4.9",
+    "kind": "code",
+    "deployed_at": "2026-12-21T12:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Unsubscribe link tracking"
+  },
+  {
+    "deploy_id": "dep-0029",
+    "service": "notification-service",
+    "version": "1.4.9",
+    "previous_version": "1.4.8",
+    "kind": "code",
+    "deployed_at": "2026-12-12T11:30:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Batch email sending"
+  },
+  {
+    "deploy_id": "dep-0017",
+    "service": "notification-service",
+    "version": "1.4.8",
+    "previous_version": "1.4.7",
+    "kind": "code",
+    "deployed_at": "2026-12-04T11:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "SMS templates"
+  }
+]

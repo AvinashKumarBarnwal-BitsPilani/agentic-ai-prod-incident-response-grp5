@@ -1,0 +1,589 @@
+{"ts": "2026-12-30T00:10:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/77630 200 in 35 ms", "trace_id": "3fcd33c6bd84", "line_no": 1}
+{"ts": "2026-12-30T00:11:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 166 ms", "trace_id": "9377bbbaaaa9", "line_no": 2}
+{"ts": "2026-12-30T00:13:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/90268 200 in 35 ms", "trace_id": "f7ccb14f5044", "line_no": 3}
+{"ts": "2026-12-30T00:15:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "7efc73b6c5c9", "line_no": 4}
+{"ts": "2026-12-30T00:16:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/21649 200 in 35 ms", "trace_id": "386ef8b4c984", "line_no": 5}
+{"ts": "2026-12-30T00:17:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 100 ms", "trace_id": "ef3e59ec5457", "line_no": 6}
+{"ts": "2026-12-30T00:18:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/97077 200 in 35 ms", "trace_id": "91e0ee8b4772", "line_no": 7}
+{"ts": "2026-12-30T00:20:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 107 ms", "trace_id": "bd90fa994254", "line_no": 8}
+{"ts": "2026-12-30T00:21:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 125 ms", "trace_id": "29a2332b9a68", "line_no": 9}
+{"ts": "2026-12-30T00:22:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 130 ms", "trace_id": "89f2175f1b12", "line_no": 10}
+{"ts": "2026-12-30T00:23:34Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/78843 200 in 35 ms", "trace_id": "6aafa57cd5cf", "line_no": 11}
+{"ts": "2026-12-30T00:24:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 106 ms", "trace_id": "fdd8fc73c530", "line_no": 12}
+{"ts": "2026-12-30T00:25:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 102 ms", "trace_id": "10a1c28669d5", "line_no": 13}
+{"ts": "2026-12-30T00:25:53Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/19346 200 in 35 ms", "trace_id": "de5f1b66bd7a", "line_no": 14}
+{"ts": "2026-12-30T00:28:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/79329 200 in 35 ms", "trace_id": "12ecfcc9078f", "line_no": 15}
+{"ts": "2026-12-30T00:30:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 119 ms", "trace_id": "76fcf566b846", "line_no": 16}
+{"ts": "2026-12-30T00:31:08Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 145 ms", "trace_id": "454ffc19462c", "line_no": 17}
+{"ts": "2026-12-30T00:32:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/36442 200 in 35 ms", "trace_id": "554919ded9ce", "line_no": 18}
+{"ts": "2026-12-30T00:34:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 129 ms", "trace_id": "6869f9d95aa4", "line_no": 19}
+{"ts": "2026-12-30T00:36:00Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "GC pause of 222 ms", "trace_id": null, "line_no": 20}
+{"ts": "2026-12-30T00:36:49Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/61485 200 in 35 ms", "trace_id": "c96b67094558", "line_no": 21}
+{"ts": "2026-12-30T00:38:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "3fe0b6869da4", "line_no": 22}
+{"ts": "2026-12-30T00:41:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 63 ms", "trace_id": "f78a4240b908", "line_no": 23}
+{"ts": "2026-12-30T00:42:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 124 ms", "trace_id": "17eaf93816eb", "line_no": 24}
+{"ts": "2026-12-30T00:44:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/84996 200 in 35 ms", "trace_id": "c127ca25f906", "line_no": 25}
+{"ts": "2026-12-30T00:44:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/63577 200 in 35 ms", "trace_id": "da39f0a442cb", "line_no": 26}
+{"ts": "2026-12-30T00:45:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 138 ms", "trace_id": "8aca9fa9986a", "line_no": 27}
+{"ts": "2026-12-30T00:47:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/45536 200 in 35 ms", "trace_id": "3e338b9a5757", "line_no": 28}
+{"ts": "2026-12-30T00:48:22Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/79040 200 in 35 ms", "trace_id": "e49e5b51be6b", "line_no": 29}
+{"ts": "2026-12-30T00:49:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/32498 200 in 35 ms", "trace_id": "e0f1acc53183", "line_no": 30}
+{"ts": "2026-12-30T00:51:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 157 ms", "trace_id": "ea9f5f016ee0", "line_no": 31}
+{"ts": "2026-12-30T00:52:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 92 ms", "trace_id": "d7253ddf1cd4", "line_no": 32}
+{"ts": "2026-12-30T00:54:26Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 83 ms", "trace_id": "ea65f5a39f24", "line_no": 33}
+{"ts": "2026-12-30T00:55:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 153 ms", "trace_id": "c1e96ace89a6", "line_no": 34}
+{"ts": "2026-12-30T00:57:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/69390 200 in 35 ms", "trace_id": "61cb36d119e9", "line_no": 35}
+{"ts": "2026-12-30T00:58:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 113 ms", "trace_id": "03dec9268a59", "line_no": 36}
+{"ts": "2026-12-30T01:00:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 79 ms", "trace_id": "b9f851a8658a", "line_no": 37}
+{"ts": "2026-12-30T01:01:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/67714 200 in 35 ms", "trace_id": "9d20c68b8549", "line_no": 38}
+{"ts": "2026-12-30T01:02:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/31912 200 in 35 ms", "trace_id": "28b6f86bc230", "line_no": 39}
+{"ts": "2026-12-30T01:04:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/16611 200 in 35 ms", "trace_id": "e1c079505afb", "line_no": 40}
+{"ts": "2026-12-30T01:06:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/36001 200 in 35 ms", "trace_id": "2c6abee81623", "line_no": 41}
+{"ts": "2026-12-30T01:07:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 176 ms", "trace_id": "1020b90d4cc9", "line_no": 42}
+{"ts": "2026-12-30T01:08:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 88 ms", "trace_id": "eb99ef375afb", "line_no": 43}
+{"ts": "2026-12-30T01:10:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 119 ms", "trace_id": "d81653e1f789", "line_no": 44}
+{"ts": "2026-12-30T01:12:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/69926 200 in 35 ms", "trace_id": "8b60ce2da447", "line_no": 45}
+{"ts": "2026-12-30T01:13:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/47530 200 in 35 ms", "trace_id": "ede255f9c250", "line_no": 46}
+{"ts": "2026-12-30T01:15:08Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 98 ms", "trace_id": "5d9aac0cc1f9", "line_no": 47}
+{"ts": "2026-12-30T01:16:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/59233 200 in 35 ms", "trace_id": "044eb6ea8f1f", "line_no": 48}
+{"ts": "2026-12-30T01:17:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/35723 200 in 35 ms", "trace_id": "3397c63bbeea", "line_no": 49}
+{"ts": "2026-12-30T01:19:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 112 ms", "trace_id": "328a12b9a05f", "line_no": 50}
+{"ts": "2026-12-30T01:21:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 96 ms", "trace_id": "d2d20df0916c", "line_no": 51}
+{"ts": "2026-12-30T01:23:05Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/26548 200 in 35 ms", "trace_id": "300d6d29b0a2", "line_no": 52}
+{"ts": "2026-12-30T01:25:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 134 ms", "trace_id": "c44e53e46442", "line_no": 53}
+{"ts": "2026-12-30T01:27:27Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/45329 200 in 35 ms", "trace_id": "f680cd27bb20", "line_no": 54}
+{"ts": "2026-12-30T01:28:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/70912 200 in 35 ms", "trace_id": "3e97235f901f", "line_no": 55}
+{"ts": "2026-12-30T01:30:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/69038 200 in 35 ms", "trace_id": "35e70eb7b548", "line_no": 56}
+{"ts": "2026-12-30T01:32:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/87211 200 in 35 ms", "trace_id": "b38a042f1a8a", "line_no": 57}
+{"ts": "2026-12-30T01:32:48Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/93378 200 in 35 ms", "trace_id": "1445cf5d385b", "line_no": 58}
+{"ts": "2026-12-30T01:34:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/12807 200 in 35 ms", "trace_id": "052c21595765", "line_no": 59}
+{"ts": "2026-12-30T01:36:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 104 ms", "trace_id": "6af1f3dfd674", "line_no": 60}
+{"ts": "2026-12-30T01:37:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 150 ms", "trace_id": "84806995d160", "line_no": 61}
+{"ts": "2026-12-30T01:39:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18409 200 in 35 ms", "trace_id": "1392b10b1f5f", "line_no": 62}
+{"ts": "2026-12-30T01:40:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/26298 200 in 35 ms", "trace_id": "0a541302d617", "line_no": 63}
+{"ts": "2026-12-30T01:42:08Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Slow call to config-service took 1269 ms", "trace_id": null, "line_no": 64}
+{"ts": "2026-12-30T01:42:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 91 ms", "trace_id": "9bbb54b76fc2", "line_no": 65}
+{"ts": "2026-12-30T01:43:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/73330 200 in 35 ms", "trace_id": "dd3394138f64", "line_no": 66}
+{"ts": "2026-12-30T01:45:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 90 ms", "trace_id": "322f9fb31cfe", "line_no": 67}
+{"ts": "2026-12-30T01:46:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/76253 200 in 35 ms", "trace_id": "8811d0080f09", "line_no": 68}
+{"ts": "2026-12-30T01:48:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 166 ms", "trace_id": "30dee336eca2", "line_no": 69}
+{"ts": "2026-12-30T01:50:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 100 ms", "trace_id": "60508115babd", "line_no": 70}
+{"ts": "2026-12-30T01:52:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/31888 200 in 35 ms", "trace_id": "5c31cedd5c77", "line_no": 71}
+{"ts": "2026-12-30T01:53:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/67142 200 in 35 ms", "trace_id": "b0068989a62d", "line_no": 72}
+{"ts": "2026-12-30T01:54:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/61110 200 in 35 ms", "trace_id": "939b0b9c2384", "line_no": 73}
+{"ts": "2026-12-30T01:55:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/88862 200 in 35 ms", "trace_id": "74231e95a95c", "line_no": 74}
+{"ts": "2026-12-30T01:56:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18960 200 in 35 ms", "trace_id": "760987a7ecf1", "line_no": 75}
+{"ts": "2026-12-30T01:58:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/10759 200 in 35 ms", "trace_id": "b11b3399a330", "line_no": 76}
+{"ts": "2026-12-30T01:59:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/77759 200 in 35 ms", "trace_id": "50fd0de03cf2", "line_no": 77}
+{"ts": "2026-12-30T02:01:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/67579 200 in 35 ms", "trace_id": "01dd17694e2f", "line_no": 78}
+{"ts": "2026-12-30T02:02:15Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 98 ms", "trace_id": "7749510ddd60", "line_no": 79}
+{"ts": "2026-12-30T02:03:53Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/49663 200 in 35 ms", "trace_id": "82de0b5f1048", "line_no": 80}
+{"ts": "2026-12-30T02:04:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 148 ms", "trace_id": "507f032d3975", "line_no": 81}
+{"ts": "2026-12-30T02:05:48Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 114 ms", "trace_id": "5f56587277c6", "line_no": 82}
+{"ts": "2026-12-30T02:08:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99123 200 in 35 ms", "trace_id": "baaff1f06cbf", "line_no": 83}
+{"ts": "2026-12-30T02:09:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/48301 200 in 35 ms", "trace_id": "7a8353227d46", "line_no": 84}
+{"ts": "2026-12-30T02:10:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/94735 200 in 35 ms", "trace_id": "faa6edce8ee8", "line_no": 85}
+{"ts": "2026-12-30T02:11:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/40814 200 in 35 ms", "trace_id": "d18fc858a6a1", "line_no": 86}
+{"ts": "2026-12-30T02:13:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/47321 200 in 35 ms", "trace_id": "4f4534ef3cd1", "line_no": 87}
+{"ts": "2026-12-30T02:15:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 172 ms", "trace_id": "97d5c460747c", "line_no": 88}
+{"ts": "2026-12-30T02:16:49Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 87 ms", "trace_id": "5e1b811a019e", "line_no": 89}
+{"ts": "2026-12-30T02:18:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/74878 200 in 35 ms", "trace_id": "af26db15e3fc", "line_no": 90}
+{"ts": "2026-12-30T02:19:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 132 ms", "trace_id": "40d616dd91d5", "line_no": 91}
+{"ts": "2026-12-30T02:21:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/53496 200 in 35 ms", "trace_id": "7f7c93251296", "line_no": 92}
+{"ts": "2026-12-30T02:23:33Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 109 ms", "trace_id": "5f8aea7818b6", "line_no": 93}
+{"ts": "2026-12-30T02:24:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/41723 200 in 35 ms", "trace_id": "317b6f5f3159", "line_no": 94}
+{"ts": "2026-12-30T02:26:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/70864 200 in 35 ms", "trace_id": "71afe95d9154", "line_no": 95}
+{"ts": "2026-12-30T02:27:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 79 ms", "trace_id": "047b084bc04e", "line_no": 96}
+{"ts": "2026-12-30T02:28:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 97 ms", "trace_id": "b8368c8cd7da", "line_no": 97}
+{"ts": "2026-12-30T02:30:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 91 ms", "trace_id": "5aaaadccf165", "line_no": 98}
+{"ts": "2026-12-30T02:31:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 99}
+{"ts": "2026-12-30T02:32:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 91 ms", "trace_id": "95dea9e70533", "line_no": 100}
+{"ts": "2026-12-30T02:35:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/15107 200 in 35 ms", "trace_id": "9d7a40348e5f", "line_no": 101}
+{"ts": "2026-12-30T02:36:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/20799 200 in 35 ms", "trace_id": "3fefd59ff89c", "line_no": 102}
+{"ts": "2026-12-30T02:37:27Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/49103 200 in 35 ms", "trace_id": "c4ac252d386d", "line_no": 103}
+{"ts": "2026-12-30T02:39:31Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 104 ms", "trace_id": "be7106df060a", "line_no": 104}
+{"ts": "2026-12-30T02:41:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 91 ms", "trace_id": "ed1a871f39e5", "line_no": 105}
+{"ts": "2026-12-30T02:43:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 161 ms", "trace_id": "640d76b79854", "line_no": 106}
+{"ts": "2026-12-30T02:44:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/30764 200 in 35 ms", "trace_id": "2b8035fe461a", "line_no": 107}
+{"ts": "2026-12-30T02:45:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/57253 200 in 35 ms", "trace_id": "1a0d9a567986", "line_no": 108}
+{"ts": "2026-12-30T02:47:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/84666 200 in 35 ms", "trace_id": "ddfb6af375b2", "line_no": 109}
+{"ts": "2026-12-30T02:49:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 147 ms", "trace_id": "6c9527b78c86", "line_no": 110}
+{"ts": "2026-12-30T02:50:25Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/63747 200 in 35 ms", "trace_id": "01a861c79a1b", "line_no": 111}
+{"ts": "2026-12-30T02:51:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/62568 200 in 35 ms", "trace_id": "b4d876069502", "line_no": 112}
+{"ts": "2026-12-30T02:52:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/44412 200 in 35 ms", "trace_id": "bca33d898057", "line_no": 113}
+{"ts": "2026-12-30T02:53:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/80295 200 in 35 ms", "trace_id": "59859f165bcc", "line_no": 114}
+{"ts": "2026-12-30T02:54:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 135 ms", "trace_id": "d9668084d851", "line_no": 115}
+{"ts": "2026-12-30T02:56:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 150 ms", "trace_id": "aecac9c5bc40", "line_no": 116}
+{"ts": "2026-12-30T02:57:57Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 78 ms", "trace_id": "80840840bb06", "line_no": 117}
+{"ts": "2026-12-30T02:58:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 124 ms", "trace_id": "cb796b19ff6c", "line_no": 118}
+{"ts": "2026-12-30T03:00:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/67669 200 in 35 ms", "trace_id": "e2948a70c3a7", "line_no": 119}
+{"ts": "2026-12-30T03:01:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/12455 200 in 35 ms", "trace_id": "8d906493fd26", "line_no": 120}
+{"ts": "2026-12-30T03:03:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 175 ms", "trace_id": "8f613fb7338a", "line_no": 121}
+{"ts": "2026-12-30T03:05:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 118 ms", "trace_id": "aaef59cfea93", "line_no": 122}
+{"ts": "2026-12-30T03:07:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 158 ms", "trace_id": "d1d7c7fc44db", "line_no": 123}
+{"ts": "2026-12-30T03:08:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "Metrics flushed: 187 series", "trace_id": null, "line_no": 124}
+{"ts": "2026-12-30T03:09:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 64 ms", "trace_id": "d022b97f2581", "line_no": 125}
+{"ts": "2026-12-30T03:10:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 96 ms", "trace_id": "4ba15e0cddc4", "line_no": 126}
+{"ts": "2026-12-30T03:11:27Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 134 ms", "trace_id": "a628ece5a229", "line_no": 127}
+{"ts": "2026-12-30T03:13:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 95 ms", "trace_id": "890f54ac7188", "line_no": 128}
+{"ts": "2026-12-30T03:14:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 171 ms", "trace_id": "23d6a26a3e83", "line_no": 129}
+{"ts": "2026-12-30T03:15:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 162 ms", "trace_id": "b39547deee2a", "line_no": 130}
+{"ts": "2026-12-30T03:17:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 122 ms", "trace_id": "79ad9395cc34", "line_no": 131}
+{"ts": "2026-12-30T03:18:22Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/86493 200 in 35 ms", "trace_id": "55de440335fe", "line_no": 132}
+{"ts": "2026-12-30T03:20:31Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 91 ms", "trace_id": "2d2c40dc6984", "line_no": 133}
+{"ts": "2026-12-30T03:21:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 139 ms", "trace_id": "1bf353f3d964", "line_no": 134}
+{"ts": "2026-12-30T03:23:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/21714 200 in 35 ms", "trace_id": "36ccc3755a28", "line_no": 135}
+{"ts": "2026-12-30T03:25:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 171 ms", "trace_id": "8ae2629cd558", "line_no": 136}
+{"ts": "2026-12-30T03:27:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18671 200 in 35 ms", "trace_id": "f892fc128262", "line_no": 137}
+{"ts": "2026-12-30T03:28:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 141 ms", "trace_id": "cc08f3e2205a", "line_no": 138}
+{"ts": "2026-12-30T03:29:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 97 ms", "trace_id": "9e14a6e0130f", "line_no": 139}
+{"ts": "2026-12-30T03:30:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/55705 200 in 35 ms", "trace_id": "203869a3d3d5", "line_no": 140}
+{"ts": "2026-12-30T03:31:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 90 ms", "trace_id": "0ef037154596", "line_no": 141}
+{"ts": "2026-12-30T03:33:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 179 ms", "trace_id": "65636c17de83", "line_no": 142}
+{"ts": "2026-12-30T03:35:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/87892 200 in 35 ms", "trace_id": "4b1e9256eb66", "line_no": 143}
+{"ts": "2026-12-30T03:36:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/41626 200 in 35 ms", "trace_id": "b2a51fff3de1", "line_no": 144}
+{"ts": "2026-12-30T03:37:20Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "GC pause of 366 ms", "trace_id": null, "line_no": 145}
+{"ts": "2026-12-30T03:37:48Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 169 ms", "trace_id": "c4e21d1d1d1f", "line_no": 146}
+{"ts": "2026-12-30T03:39:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/17509 200 in 35 ms", "trace_id": "8308d87822b1", "line_no": 147}
+{"ts": "2026-12-30T03:40:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/97666 200 in 35 ms", "trace_id": "0e872f7dd3f1", "line_no": 148}
+{"ts": "2026-12-30T03:41:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 134 ms", "trace_id": "af0867159c5f", "line_no": 149}
+{"ts": "2026-12-30T03:43:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/38856 200 in 35 ms", "trace_id": "3f6f55e58be3", "line_no": 150}
+{"ts": "2026-12-30T03:44:15Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/28440 200 in 35 ms", "trace_id": "686d42fa8189", "line_no": 151}
+{"ts": "2026-12-30T03:45:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/63358 200 in 35 ms", "trace_id": "0e3d3bb6497e", "line_no": 152}
+{"ts": "2026-12-30T03:47:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/76241 200 in 35 ms", "trace_id": "55fd9c2e038b", "line_no": 153}
+{"ts": "2026-12-30T03:48:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 64 ms", "trace_id": "86d4966fc7b2", "line_no": 154}
+{"ts": "2026-12-30T03:50:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 171 ms", "trace_id": "ab4992316f67", "line_no": 155}
+{"ts": "2026-12-30T03:51:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/44382 200 in 35 ms", "trace_id": "9c175a1e3666", "line_no": 156}
+{"ts": "2026-12-30T03:53:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/70262 200 in 35 ms", "trace_id": "68bf5dfb0afe", "line_no": 157}
+{"ts": "2026-12-30T03:55:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 64 ms", "trace_id": "4e0eb97635cd", "line_no": 158}
+{"ts": "2026-12-30T03:56:26Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/32051 200 in 35 ms", "trace_id": "c4864bb79e82", "line_no": 159}
+{"ts": "2026-12-30T03:58:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "925dbd2f5862", "line_no": 160}
+{"ts": "2026-12-30T03:59:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 77 ms", "trace_id": "0478876cca81", "line_no": 161}
+{"ts": "2026-12-30T04:00:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 79 ms", "trace_id": "ab1200c23143", "line_no": 162}
+{"ts": "2026-12-30T04:01:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 161 ms", "trace_id": "7139e9f25b48", "line_no": 163}
+{"ts": "2026-12-30T04:02:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/55104 200 in 35 ms", "trace_id": "01b4110b620d", "line_no": 164}
+{"ts": "2026-12-30T04:03:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/95208 200 in 35 ms", "trace_id": "4d95bd409118", "line_no": 165}
+{"ts": "2026-12-30T04:05:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 151 ms", "trace_id": "dd3b40b92cff", "line_no": 166}
+{"ts": "2026-12-30T04:07:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/85375 200 in 35 ms", "trace_id": "bda886e663cd", "line_no": 167}
+{"ts": "2026-12-30T04:09:15Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/77023 200 in 35 ms", "trace_id": "d4b0860c8015", "line_no": 168}
+{"ts": "2026-12-30T04:10:57Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 74 ms", "trace_id": "0d8af64d4816", "line_no": 169}
+{"ts": "2026-12-30T04:12:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 148 ms", "trace_id": "05407d7776b1", "line_no": 170}
+{"ts": "2026-12-30T04:15:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 114 ms", "trace_id": "7e604907d233", "line_no": 171}
+{"ts": "2026-12-30T04:16:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/28721 200 in 35 ms", "trace_id": "f93b7702a47c", "line_no": 172}
+{"ts": "2026-12-30T04:19:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 103 ms", "trace_id": "4931d06bf66d", "line_no": 173}
+{"ts": "2026-12-30T04:20:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 124 ms", "trace_id": "2047fe21fc7e", "line_no": 174}
+{"ts": "2026-12-30T04:21:37Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18698 200 in 35 ms", "trace_id": "71a447461fcd", "line_no": 175}
+{"ts": "2026-12-30T04:22:49Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/71050 200 in 35 ms", "trace_id": "fc0c3fe3b1b4", "line_no": 176}
+{"ts": "2026-12-30T04:23:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/56935 200 in 35 ms", "trace_id": "199e486d4720", "line_no": 177}
+{"ts": "2026-12-30T04:25:25Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/72706 200 in 35 ms", "trace_id": "6aea82b20c6e", "line_no": 178}
+{"ts": "2026-12-30T04:26:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "bfdbd4d75964", "line_no": 179}
+{"ts": "2026-12-30T04:27:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/62588 200 in 35 ms", "trace_id": "033e1fc085dc", "line_no": 180}
+{"ts": "2026-12-30T04:29:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99990 200 in 35 ms", "trace_id": "9b756e1ce05b", "line_no": 181}
+{"ts": "2026-12-30T04:30:14Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 152 ms", "trace_id": "a0fa2a708094", "line_no": 182}
+{"ts": "2026-12-30T04:31:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/44849 200 in 35 ms", "trace_id": "ba01302f9a61", "line_no": 183}
+{"ts": "2026-12-30T04:32:08Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Slow call to config-service took 1222 ms", "trace_id": null, "line_no": 184}
+{"ts": "2026-12-30T04:32:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 96 ms", "trace_id": "5e94935067dd", "line_no": 185}
+{"ts": "2026-12-30T04:33:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 133 ms", "trace_id": "baffdf18de63", "line_no": 186}
+{"ts": "2026-12-30T04:35:19Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 72 ms", "trace_id": "ef3cfbb4b031", "line_no": 187}
+{"ts": "2026-12-30T04:37:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/16029 200 in 35 ms", "trace_id": "311024fa61fd", "line_no": 188}
+{"ts": "2026-12-30T04:38:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/46109 200 in 35 ms", "trace_id": "8f58112332ed", "line_no": 189}
+{"ts": "2026-12-30T04:40:28Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/25847 200 in 35 ms", "trace_id": "a13f225b4843", "line_no": 190}
+{"ts": "2026-12-30T04:42:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 64 ms", "trace_id": "93dedcb2a657", "line_no": 191}
+{"ts": "2026-12-30T04:43:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 103 ms", "trace_id": "561eb3c0c93c", "line_no": 192}
+{"ts": "2026-12-30T04:44:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/98202 200 in 35 ms", "trace_id": "fec615164982", "line_no": 193}
+{"ts": "2026-12-30T04:46:05Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 135 ms", "trace_id": "2248387635ad", "line_no": 194}
+{"ts": "2026-12-30T04:48:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/11650 200 in 35 ms", "trace_id": "a8ab2146937d", "line_no": 195}
+{"ts": "2026-12-30T04:49:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 157 ms", "trace_id": "691d00a2fdfc", "line_no": 196}
+{"ts": "2026-12-30T04:51:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 153 ms", "trace_id": "61680f5f93b4", "line_no": 197}
+{"ts": "2026-12-30T04:54:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/57665 200 in 35 ms", "trace_id": "5514746bf8fc", "line_no": 198}
+{"ts": "2026-12-30T04:55:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/25042 200 in 35 ms", "trace_id": "6fcc347c90aa", "line_no": 199}
+{"ts": "2026-12-30T04:56:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 146 ms", "trace_id": "f0c820ce3c64", "line_no": 200}
+{"ts": "2026-12-30T04:57:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 91 ms", "trace_id": "ed714f88bc00", "line_no": 201}
+{"ts": "2026-12-30T04:58:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/13281 200 in 35 ms", "trace_id": "e20b877b96c3", "line_no": 202}
+{"ts": "2026-12-30T04:59:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/26881 200 in 35 ms", "trace_id": "e26b7f582a0d", "line_no": 203}
+{"ts": "2026-12-30T05:00:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/25581 200 in 35 ms", "trace_id": "6c90518a56a7", "line_no": 204}
+{"ts": "2026-12-30T05:03:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/25279 200 in 35 ms", "trace_id": "4c3f296dd0bb", "line_no": 205}
+{"ts": "2026-12-30T05:04:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 143 ms", "trace_id": "8e2ca59b88b3", "line_no": 206}
+{"ts": "2026-12-30T05:06:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 113 ms", "trace_id": "f59a0838fa85", "line_no": 207}
+{"ts": "2026-12-30T05:08:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96760 200 in 35 ms", "trace_id": "44f8b13ea950", "line_no": 208}
+{"ts": "2026-12-30T05:08:57Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 116 ms", "trace_id": "6f5f10ef64f6", "line_no": 209}
+{"ts": "2026-12-30T05:09:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/56543 200 in 35 ms", "trace_id": "3a565b76e714", "line_no": 210}
+{"ts": "2026-12-30T05:10:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/45092 200 in 35 ms", "trace_id": "a4eab8a06631", "line_no": 211}
+{"ts": "2026-12-30T05:12:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/53073 200 in 35 ms", "trace_id": "ea0e27c13223", "line_no": 212}
+{"ts": "2026-12-30T05:13:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/91648 200 in 35 ms", "trace_id": "bdfacbac1bf2", "line_no": 213}
+{"ts": "2026-12-30T05:15:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 112 ms", "trace_id": "b8614ce6ed92", "line_no": 214}
+{"ts": "2026-12-30T05:17:14Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 161 ms", "trace_id": "a1f8680f65e8", "line_no": 215}
+{"ts": "2026-12-30T05:18:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/78115 200 in 35 ms", "trace_id": "c5c8e14e0f17", "line_no": 216}
+{"ts": "2026-12-30T05:20:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/39295 200 in 35 ms", "trace_id": "8b5a8739513b", "line_no": 217}
+{"ts": "2026-12-30T05:22:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/93333 200 in 35 ms", "trace_id": "7d953777e4cc", "line_no": 218}
+{"ts": "2026-12-30T05:24:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/67808 200 in 35 ms", "trace_id": "4467e2588bae", "line_no": 219}
+{"ts": "2026-12-30T05:26:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 172 ms", "trace_id": "912c920eadd6", "line_no": 220}
+{"ts": "2026-12-30T05:28:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/91817 200 in 35 ms", "trace_id": "eaa1efa246de", "line_no": 221}
+{"ts": "2026-12-30T05:29:37Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/44315 200 in 35 ms", "trace_id": "33eedd0b2c28", "line_no": 222}
+{"ts": "2026-12-30T05:30:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/32157 200 in 35 ms", "trace_id": "2177e3b77a15", "line_no": 223}
+{"ts": "2026-12-30T05:32:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/73004 200 in 35 ms", "trace_id": "643a78eea87a", "line_no": 224}
+{"ts": "2026-12-30T05:32:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/10340 200 in 35 ms", "trace_id": "dc95abeb97ee", "line_no": 225}
+{"ts": "2026-12-30T05:34:38Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "GC pause of 291 ms", "trace_id": null, "line_no": 226}
+{"ts": "2026-12-30T05:34:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 80 ms", "trace_id": "658b588b7e84", "line_no": 227}
+{"ts": "2026-12-30T05:35:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96511 200 in 35 ms", "trace_id": "be6ce244adaf", "line_no": 228}
+{"ts": "2026-12-30T05:37:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/95313 200 in 35 ms", "trace_id": "7bccfd8021a1", "line_no": 229}
+{"ts": "2026-12-30T05:39:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/66418 200 in 35 ms", "trace_id": "51240862d472", "line_no": 230}
+{"ts": "2026-12-30T05:40:53Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/48988 200 in 35 ms", "trace_id": "e745b72affd7", "line_no": 231}
+{"ts": "2026-12-30T05:42:27Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 93 ms", "trace_id": "05f63ab325c5", "line_no": 232}
+{"ts": "2026-12-30T05:43:53Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 114 ms", "trace_id": "1f0b2050287c", "line_no": 233}
+{"ts": "2026-12-30T05:44:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 125 ms", "trace_id": "dc850f65aff2", "line_no": 234}
+{"ts": "2026-12-30T05:46:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/77225 200 in 35 ms", "trace_id": "ad85e4411859", "line_no": 235}
+{"ts": "2026-12-30T05:47:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 177 ms", "trace_id": "07311f114e4e", "line_no": 236}
+{"ts": "2026-12-30T05:48:49Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/98521 200 in 35 ms", "trace_id": "8760219e25d3", "line_no": 237}
+{"ts": "2026-12-30T05:49:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/37909 200 in 35 ms", "trace_id": "48a2c3930163", "line_no": 238}
+{"ts": "2026-12-30T05:50:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/56583 200 in 35 ms", "trace_id": "503a0127a507", "line_no": 239}
+{"ts": "2026-12-30T05:52:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 68 ms", "trace_id": "8b7951f1012d", "line_no": 240}
+{"ts": "2026-12-30T05:53:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/75287 200 in 35 ms", "trace_id": "dca7bba024ca", "line_no": 241}
+{"ts": "2026-12-30T05:56:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 172 ms", "trace_id": "4f90c5006cc0", "line_no": 242}
+{"ts": "2026-12-30T05:58:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/67839 200 in 35 ms", "trace_id": "0f41e11921f9", "line_no": 243}
+{"ts": "2026-12-30T06:00:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/81799 200 in 35 ms", "trace_id": "122ce8e0f728", "line_no": 244}
+{"ts": "2026-12-30T06:01:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 78 ms", "trace_id": "535da083bb7a", "line_no": 245}
+{"ts": "2026-12-30T06:03:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 65 ms", "trace_id": "40c75c3addde", "line_no": 246}
+{"ts": "2026-12-30T06:04:57Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/30013 200 in 35 ms", "trace_id": "e7089f9f5e78", "line_no": 247}
+{"ts": "2026-12-30T06:05:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/19319 200 in 35 ms", "trace_id": "8cb6ae8dcad2", "line_no": 248}
+{"ts": "2026-12-30T06:08:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 178 ms", "trace_id": "c8944b8a48a0", "line_no": 249}
+{"ts": "2026-12-30T06:09:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 127 ms", "trace_id": "871db3bb2269", "line_no": 250}
+{"ts": "2026-12-30T06:11:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 75 ms", "trace_id": "0c6044d432cf", "line_no": 251}
+{"ts": "2026-12-30T06:12:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 107 ms", "trace_id": "cd294b977caa", "line_no": 252}
+{"ts": "2026-12-30T06:14:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 68 ms", "trace_id": "ea27d7604cf8", "line_no": 253}
+{"ts": "2026-12-30T06:15:05Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/73990 200 in 35 ms", "trace_id": "c89fa9e85e27", "line_no": 254}
+{"ts": "2026-12-30T06:17:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/54573 200 in 35 ms", "trace_id": "7f791f9b7c73", "line_no": 255}
+{"ts": "2026-12-30T06:19:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/56254 200 in 35 ms", "trace_id": "c37a3dcc4a0b", "line_no": 256}
+{"ts": "2026-12-30T06:20:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 111 ms", "trace_id": "370358fbdc62", "line_no": 257}
+{"ts": "2026-12-30T06:22:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 71 ms", "trace_id": "91621f128a5d", "line_no": 258}
+{"ts": "2026-12-30T06:22:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 111 ms", "trace_id": "0f3397412342", "line_no": 259}
+{"ts": "2026-12-30T06:23:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/61367 200 in 35 ms", "trace_id": "7499cc614d6c", "line_no": 260}
+{"ts": "2026-12-30T06:24:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 116 ms", "trace_id": "5b7be9df19b9", "line_no": 261}
+{"ts": "2026-12-30T06:26:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 173 ms", "trace_id": "675dfacc3f5d", "line_no": 262}
+{"ts": "2026-12-30T06:27:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 144 ms", "trace_id": "38e070ad78b5", "line_no": 263}
+{"ts": "2026-12-30T06:28:08Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/74110 200 in 35 ms", "trace_id": "82dc8856277e", "line_no": 264}
+{"ts": "2026-12-30T06:29:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 113 ms", "trace_id": "9201be99a401", "line_no": 265}
+{"ts": "2026-12-30T06:31:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 122 ms", "trace_id": "3c2fadfc0f6a", "line_no": 266}
+{"ts": "2026-12-30T06:32:52Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Slow call to config-service took 1157 ms", "trace_id": null, "line_no": 267}
+{"ts": "2026-12-30T06:33:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99039 200 in 35 ms", "trace_id": "0766ffbc8a78", "line_no": 268}
+{"ts": "2026-12-30T06:34:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/94423 200 in 35 ms", "trace_id": "91fef673a86b", "line_no": 269}
+{"ts": "2026-12-30T06:36:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 114 ms", "trace_id": "d63eefdc1e44", "line_no": 270}
+{"ts": "2026-12-30T06:37:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/29661 200 in 35 ms", "trace_id": "fd201e97dbce", "line_no": 271}
+{"ts": "2026-12-30T06:39:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/14387 200 in 35 ms", "trace_id": "2d9d15cd2d9c", "line_no": 272}
+{"ts": "2026-12-30T06:41:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 113 ms", "trace_id": "a3703d25a1e3", "line_no": 273}
+{"ts": "2026-12-30T06:43:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 85 ms", "trace_id": "147b725c6a2f", "line_no": 274}
+{"ts": "2026-12-30T06:44:31Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18959 200 in 35 ms", "trace_id": "ba0aa416e917", "line_no": 275}
+{"ts": "2026-12-30T06:46:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/26844 200 in 35 ms", "trace_id": "8c008ef07320", "line_no": 276}
+{"ts": "2026-12-30T06:48:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 63 ms", "trace_id": "33f3da03090b", "line_no": 277}
+{"ts": "2026-12-30T06:51:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/43529 200 in 35 ms", "trace_id": "bb5ea47fc0ef", "line_no": 278}
+{"ts": "2026-12-30T06:52:48Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/71505 200 in 35 ms", "trace_id": "de78dcc8993d", "line_no": 279}
+{"ts": "2026-12-30T06:53:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/86771 200 in 35 ms", "trace_id": "ef39ed2417a5", "line_no": 280}
+{"ts": "2026-12-30T06:54:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/80320 200 in 35 ms", "trace_id": "1764b05db6a7", "line_no": 281}
+{"ts": "2026-12-30T06:56:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/47828 200 in 35 ms", "trace_id": "c88af19d15b0", "line_no": 282}
+{"ts": "2026-12-30T06:58:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 62 ms", "trace_id": "d26849ef1e58", "line_no": 283}
+{"ts": "2026-12-30T06:59:10Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/71476 200 in 35 ms", "trace_id": "f2ebb85108cb", "line_no": 284}
+{"ts": "2026-12-30T06:59:22Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "GC pause of 330 ms", "trace_id": null, "line_no": 285}
+{"ts": "2026-12-30T07:00:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/24435 200 in 35 ms", "trace_id": "f7c33baa1254", "line_no": 286}
+{"ts": "2026-12-30T07:02:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 126 ms", "trace_id": "7648b68a90b5", "line_no": 287}
+{"ts": "2026-12-30T07:02:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/24648 200 in 35 ms", "trace_id": "31894a38b8af", "line_no": 288}
+{"ts": "2026-12-30T07:05:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 155 ms", "trace_id": "1d1e422aa96b", "line_no": 289}
+{"ts": "2026-12-30T07:06:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 60 ms", "trace_id": "c1f4de23d759", "line_no": 290}
+{"ts": "2026-12-30T07:07:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/80082 200 in 35 ms", "trace_id": "3dd9e1aca606", "line_no": 291}
+{"ts": "2026-12-30T07:08:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 177 ms", "trace_id": "a85429e342cd", "line_no": 292}
+{"ts": "2026-12-30T07:09:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 164 ms", "trace_id": "c55f4c9fefc3", "line_no": 293}
+{"ts": "2026-12-30T07:11:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/16791 200 in 35 ms", "trace_id": "ff33861ebd76", "line_no": 294}
+{"ts": "2026-12-30T07:13:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 84 ms", "trace_id": "eb004af5d608", "line_no": 295}
+{"ts": "2026-12-30T07:15:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/87048 200 in 35 ms", "trace_id": "a040e81a986e", "line_no": 296}
+{"ts": "2026-12-30T07:18:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/83826 200 in 35 ms", "trace_id": "06e3bd620047", "line_no": 297}
+{"ts": "2026-12-30T07:19:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 160 ms", "trace_id": "8475470d917a", "line_no": 298}
+{"ts": "2026-12-30T07:21:25Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/31690 200 in 35 ms", "trace_id": "7c74149d51bb", "line_no": 299}
+{"ts": "2026-12-30T07:23:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/25207 200 in 35 ms", "trace_id": "c8a320942936", "line_no": 300}
+{"ts": "2026-12-30T07:25:15Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/70235 200 in 35 ms", "trace_id": "d1cd56d1c220", "line_no": 301}
+{"ts": "2026-12-30T07:27:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 171 ms", "trace_id": "bb8027b79a4c", "line_no": 302}
+{"ts": "2026-12-30T07:29:28Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/98876 200 in 35 ms", "trace_id": "20e3cd12fe4e", "line_no": 303}
+{"ts": "2026-12-30T07:31:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 87 ms", "trace_id": "8d64038e778e", "line_no": 304}
+{"ts": "2026-12-30T07:33:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 120 ms", "trace_id": "290791eac29b", "line_no": 305}
+{"ts": "2026-12-30T07:34:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 93 ms", "trace_id": "8bd26eee9e9a", "line_no": 306}
+{"ts": "2026-12-30T07:36:01Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 124 ms", "trace_id": "82bb5b06aaed", "line_no": 307}
+{"ts": "2026-12-30T07:37:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96222 200 in 35 ms", "trace_id": "535023da096d", "line_no": 308}
+{"ts": "2026-12-30T07:38:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 120 ms", "trace_id": "25c5918c9fdf", "line_no": 309}
+{"ts": "2026-12-30T07:40:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96465 200 in 35 ms", "trace_id": "87fc911940d8", "line_no": 310}
+{"ts": "2026-12-30T07:41:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/35214 200 in 35 ms", "trace_id": "db0e506f667e", "line_no": 311}
+{"ts": "2026-12-30T07:44:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 138 ms", "trace_id": "d2145581ecd6", "line_no": 312}
+{"ts": "2026-12-30T07:45:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/78760 200 in 35 ms", "trace_id": "8621e5b89a78", "line_no": 313}
+{"ts": "2026-12-30T07:47:26Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/63351 200 in 35 ms", "trace_id": "1907c7e3c3c0", "line_no": 314}
+{"ts": "2026-12-30T07:49:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 143 ms", "trace_id": "021a2f45de3d", "line_no": 315}
+{"ts": "2026-12-30T07:50:43Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "GC pause of 253 ms", "trace_id": null, "line_no": 316}
+{"ts": "2026-12-30T07:51:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/95190 200 in 35 ms", "trace_id": "eacbb3420b8b", "line_no": 317}
+{"ts": "2026-12-30T07:52:15Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/16788 200 in 35 ms", "trace_id": "95290af3397f", "line_no": 318}
+{"ts": "2026-12-30T07:52:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 137 ms", "trace_id": "3ba4fa79d526", "line_no": 319}
+{"ts": "2026-12-30T07:53:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 130 ms", "trace_id": "f8c5a93b65fa", "line_no": 320}
+{"ts": "2026-12-30T07:54:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 145 ms", "trace_id": "e70e07e8fd5c", "line_no": 321}
+{"ts": "2026-12-30T07:56:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/79148 200 in 35 ms", "trace_id": "c7330be43b66", "line_no": 322}
+{"ts": "2026-12-30T07:57:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 112 ms", "trace_id": "4c203506e02f", "line_no": 323}
+{"ts": "2026-12-30T07:59:25Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 128 ms", "trace_id": "64c7ee6b798f", "line_no": 324}
+{"ts": "2026-12-30T08:00:27Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/83785 200 in 35 ms", "trace_id": "c6c906098ac3", "line_no": 325}
+{"ts": "2026-12-30T08:02:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/77473 200 in 35 ms", "trace_id": "80adb4f4e7ec", "line_no": 326}
+{"ts": "2026-12-30T08:04:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/88982 200 in 35 ms", "trace_id": "4d0678b15bd6", "line_no": 327}
+{"ts": "2026-12-30T08:06:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/86944 200 in 35 ms", "trace_id": "484304cf25d8", "line_no": 328}
+{"ts": "2026-12-30T08:08:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/20278 200 in 35 ms", "trace_id": "1beb2ebad836", "line_no": 329}
+{"ts": "2026-12-30T08:10:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/44173 200 in 35 ms", "trace_id": "fa7e237b7a9d", "line_no": 330}
+{"ts": "2026-12-30T08:12:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/29611 200 in 35 ms", "trace_id": "4feae02b72f4", "line_no": 331}
+{"ts": "2026-12-30T08:13:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/61053 200 in 35 ms", "trace_id": "1e28d1673c04", "line_no": 332}
+{"ts": "2026-12-30T08:15:19Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 66 ms", "trace_id": "d3cc67195094", "line_no": 333}
+{"ts": "2026-12-30T08:16:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/75486 200 in 35 ms", "trace_id": "a67ae6fd14a7", "line_no": 334}
+{"ts": "2026-12-30T08:17:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 100 ms", "trace_id": "120636660a8e", "line_no": 335}
+{"ts": "2026-12-30T08:19:25Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/11243 200 in 35 ms", "trace_id": "141b83962377", "line_no": 336}
+{"ts": "2026-12-30T08:21:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/48755 200 in 35 ms", "trace_id": "1a4849e68971", "line_no": 337}
+{"ts": "2026-12-30T08:22:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 68 ms", "trace_id": "51639e7b8903", "line_no": 338}
+{"ts": "2026-12-30T08:24:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 79 ms", "trace_id": "e07adc290747", "line_no": 339}
+{"ts": "2026-12-30T08:24:57Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 71 ms", "trace_id": "4f37fdee4802", "line_no": 340}
+{"ts": "2026-12-30T08:26:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 132 ms", "trace_id": "090cfea486fa", "line_no": 341}
+{"ts": "2026-12-30T08:28:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 163 ms", "trace_id": "85863139bb0e", "line_no": 342}
+{"ts": "2026-12-30T08:31:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/44758 200 in 35 ms", "trace_id": "2d22ffacadba", "line_no": 343}
+{"ts": "2026-12-30T08:33:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 136 ms", "trace_id": "b96ce4dd235c", "line_no": 344}
+{"ts": "2026-12-30T08:35:19Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/66946 200 in 35 ms", "trace_id": "035eb5c03231", "line_no": 345}
+{"ts": "2026-12-30T08:36:19Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 147 ms", "trace_id": "f05229a2b373", "line_no": 346}
+{"ts": "2026-12-30T08:37:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/21740 200 in 35 ms", "trace_id": "85ec847a91f5", "line_no": 347}
+{"ts": "2026-12-30T08:39:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/15735 200 in 35 ms", "trace_id": "d3c2b05e02b9", "line_no": 348}
+{"ts": "2026-12-30T08:40:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/35986 200 in 35 ms", "trace_id": "01b7b825809a", "line_no": 349}
+{"ts": "2026-12-30T08:41:37Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 149 ms", "trace_id": "a5eec1c89ac5", "line_no": 350}
+{"ts": "2026-12-30T08:43:26Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/61122 200 in 35 ms", "trace_id": "8c447adc0c54", "line_no": 351}
+{"ts": "2026-12-30T08:45:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 175 ms", "trace_id": "1889e1044a73", "line_no": 352}
+{"ts": "2026-12-30T08:47:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99283 200 in 35 ms", "trace_id": "1eee61df918b", "line_no": 353}
+{"ts": "2026-12-30T08:49:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 114 ms", "trace_id": "4149b794b403", "line_no": 354}
+{"ts": "2026-12-30T08:51:10Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Slow call to config-service took 742 ms", "trace_id": null, "line_no": 355}
+{"ts": "2026-12-30T08:51:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 171 ms", "trace_id": "c35a4f47d938", "line_no": 356}
+{"ts": "2026-12-30T08:54:14Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/51128 200 in 35 ms", "trace_id": "435b04088e1a", "line_no": 357}
+{"ts": "2026-12-30T08:55:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 155 ms", "trace_id": "4fc32ecc85ab", "line_no": 358}
+{"ts": "2026-12-30T08:56:31Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/30181 200 in 35 ms", "trace_id": "718dd29be832", "line_no": 359}
+{"ts": "2026-12-30T08:58:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/10113 200 in 35 ms", "trace_id": "d3d63834a297", "line_no": 360}
+{"ts": "2026-12-30T09:00:49Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/58762 200 in 35 ms", "trace_id": "79a668910d23", "line_no": 361}
+{"ts": "2026-12-30T09:02:33Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/92446 200 in 35 ms", "trace_id": "55d9aba6d3e1", "line_no": 362}
+{"ts": "2026-12-30T09:04:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99881 200 in 35 ms", "trace_id": "b04bc727712b", "line_no": 363}
+{"ts": "2026-12-30T09:05:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18576 200 in 35 ms", "trace_id": "51d1f495266a", "line_no": 364}
+{"ts": "2026-12-30T09:06:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 169 ms", "trace_id": "2351dfbc87d9", "line_no": 365}
+{"ts": "2026-12-30T09:08:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 85 ms", "trace_id": "2e12acf718d4", "line_no": 366}
+{"ts": "2026-12-30T09:09:37Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99607 200 in 35 ms", "trace_id": "00a19eca92bb", "line_no": 367}
+{"ts": "2026-12-30T09:11:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/81211 200 in 35 ms", "trace_id": "559c954b6241", "line_no": 368}
+{"ts": "2026-12-30T09:12:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 130 ms", "trace_id": "66f48c734447", "line_no": 369}
+{"ts": "2026-12-30T09:14:05Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 63 ms", "trace_id": "274919105190", "line_no": 370}
+{"ts": "2026-12-30T09:15:10Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/59043 200 in 35 ms", "trace_id": "f2b0b1fcd33f", "line_no": 371}
+{"ts": "2026-12-30T09:16:49Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 175 ms", "trace_id": "f7d0b501cd8b", "line_no": 372}
+{"ts": "2026-12-30T09:18:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/74849 200 in 35 ms", "trace_id": "3f423a054cac", "line_no": 373}
+{"ts": "2026-12-30T09:20:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/99975 200 in 35 ms", "trace_id": "15ea6d510c87", "line_no": 374}
+{"ts": "2026-12-30T09:21:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/63586 200 in 35 ms", "trace_id": "f633ce86be67", "line_no": 375}
+{"ts": "2026-12-30T09:23:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/35085 200 in 35 ms", "trace_id": "71ebcec6bc0c", "line_no": 376}
+{"ts": "2026-12-30T09:23:55Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/88489 200 in 35 ms", "trace_id": "9eb3eb062957", "line_no": 377}
+{"ts": "2026-12-30T09:25:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 152 ms", "trace_id": "e1f5d934234b", "line_no": 378}
+{"ts": "2026-12-30T09:26:34Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/75881 200 in 35 ms", "trace_id": "00c6cefa50cf", "line_no": 379}
+{"ts": "2026-12-30T09:28:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 140 ms", "trace_id": "7fd880ef9a1f", "line_no": 380}
+{"ts": "2026-12-30T09:29:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/43588 200 in 35 ms", "trace_id": "ef6b3bf5049b", "line_no": 381}
+{"ts": "2026-12-30T09:31:25Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/38973 200 in 35 ms", "trace_id": "3e78809537c4", "line_no": 382}
+{"ts": "2026-12-30T09:32:14Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Slow call to config-service took 1363 ms", "trace_id": null, "line_no": 383}
+{"ts": "2026-12-30T09:33:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 62 ms", "trace_id": "647b6b88f633", "line_no": 384}
+{"ts": "2026-12-30T09:34:37Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96547 200 in 35 ms", "trace_id": "3ae04fe5df2e", "line_no": 385}
+{"ts": "2026-12-30T09:35:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 137 ms", "trace_id": "234c8549e4c1", "line_no": 386}
+{"ts": "2026-12-30T09:36:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 177 ms", "trace_id": "dce872fbdaf0", "line_no": 387}
+{"ts": "2026-12-30T09:37:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/80082 200 in 35 ms", "trace_id": "821f3b078dc1", "line_no": 388}
+{"ts": "2026-12-30T09:39:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 61 ms", "trace_id": "519b9071ffeb", "line_no": 389}
+{"ts": "2026-12-30T09:40:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 133 ms", "trace_id": "aac09460fc14", "line_no": 390}
+{"ts": "2026-12-30T09:42:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 106 ms", "trace_id": "2dc0f34dda1c", "line_no": 391}
+{"ts": "2026-12-30T09:43:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96319 200 in 35 ms", "trace_id": "4fc57bdb1776", "line_no": 392}
+{"ts": "2026-12-30T09:45:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 89 ms", "trace_id": "7bda8e697605", "line_no": 393}
+{"ts": "2026-12-30T09:47:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/65829 200 in 35 ms", "trace_id": "c4029bc4ff97", "line_no": 394}
+{"ts": "2026-12-30T09:48:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/32109 200 in 35 ms", "trace_id": "00acbf8d9f72", "line_no": 395}
+{"ts": "2026-12-30T09:50:15Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 141 ms", "trace_id": "96327ada19b9", "line_no": 396}
+{"ts": "2026-12-30T09:51:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/55650 200 in 35 ms", "trace_id": "05b74e8de721", "line_no": 397}
+{"ts": "2026-12-30T09:53:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 73 ms", "trace_id": "a64856b86922", "line_no": 398}
+{"ts": "2026-12-30T09:55:14Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 66 ms", "trace_id": "851ede696e0f", "line_no": 399}
+{"ts": "2026-12-30T09:56:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 64 ms", "trace_id": "150bcfa585c3", "line_no": 400}
+{"ts": "2026-12-30T09:58:10Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 94 ms", "trace_id": "858410855785", "line_no": 401}
+{"ts": "2026-12-30T10:00:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/12996 200 in 35 ms", "trace_id": "07436cea870b", "line_no": 402}
+{"ts": "2026-12-30T10:02:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/81580 200 in 35 ms", "trace_id": "695f6c785be5", "line_no": 403}
+{"ts": "2026-12-30T10:04:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/82573 200 in 35 ms", "trace_id": "962787427155", "line_no": 404}
+{"ts": "2026-12-30T10:06:12Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 64 ms", "trace_id": "835090d03859", "line_no": 405}
+{"ts": "2026-12-30T10:06:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/38657 200 in 35 ms", "trace_id": "7c9f1d9c09cb", "line_no": 406}
+{"ts": "2026-12-30T10:09:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 135 ms", "trace_id": "7b5aa26aa6c6", "line_no": 407}
+{"ts": "2026-12-30T10:09:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "9164381bf76b", "line_no": 408}
+{"ts": "2026-12-30T10:10:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/95905 200 in 35 ms", "trace_id": "be29e8f797ac", "line_no": 409}
+{"ts": "2026-12-30T10:11:22Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 109 ms", "trace_id": "89b805c53e56", "line_no": 410}
+{"ts": "2026-12-30T10:13:05Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 128 ms", "trace_id": "ebc4dbb73580", "line_no": 411}
+{"ts": "2026-12-30T10:14:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/86971 200 in 35 ms", "trace_id": "02834e9e23a5", "line_no": 412}
+{"ts": "2026-12-30T10:17:09Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 76 ms", "trace_id": "ca3a945982d4", "line_no": 413}
+{"ts": "2026-12-30T10:17:19Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "Metrics flushed: 252 series", "trace_id": null, "line_no": 414}
+{"ts": "2026-12-30T10:17:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 76 ms", "trace_id": "55a6039daabf", "line_no": 415}
+{"ts": "2026-12-30T10:19:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/97449 200 in 35 ms", "trace_id": "1256fbd107db", "line_no": 416}
+{"ts": "2026-12-30T10:20:33Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/35057 200 in 35 ms", "trace_id": "d4dface4695f", "line_no": 417}
+{"ts": "2026-12-30T10:21:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 79 ms", "trace_id": "a1de1a8053a9", "line_no": 418}
+{"ts": "2026-12-30T10:23:18Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96693 200 in 35 ms", "trace_id": "a1e5933457dc", "line_no": 419}
+{"ts": "2026-12-30T10:24:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 117 ms", "trace_id": "598310ea5267", "line_no": 420}
+{"ts": "2026-12-30T10:24:54Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/86038 200 in 35 ms", "trace_id": "26b7b02f988a", "line_no": 421}
+{"ts": "2026-12-30T10:25:59Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/38356 200 in 35 ms", "trace_id": "8701dd29baca", "line_no": 422}
+{"ts": "2026-12-30T10:26:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/16685 200 in 35 ms", "trace_id": "916889d162c9", "line_no": 423}
+{"ts": "2026-12-30T10:27:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/88324 200 in 35 ms", "trace_id": "e6d9376e7ceb", "line_no": 424}
+{"ts": "2026-12-30T10:28:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/59539 200 in 35 ms", "trace_id": "b887fac868f6", "line_no": 425}
+{"ts": "2026-12-30T10:29:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/63354 200 in 35 ms", "trace_id": "2a56b57bb674", "line_no": 426}
+{"ts": "2026-12-30T10:31:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 141 ms", "trace_id": "12ce17c06b4f", "line_no": 427}
+{"ts": "2026-12-30T10:33:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/32709 200 in 35 ms", "trace_id": "dc8c5fdd2fb7", "line_no": 428}
+{"ts": "2026-12-30T10:34:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 63 ms", "trace_id": "02f383291f83", "line_no": 429}
+{"ts": "2026-12-30T10:36:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/64693 200 in 35 ms", "trace_id": "b81aacac4f87", "line_no": 430}
+{"ts": "2026-12-30T10:38:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/88882 200 in 35 ms", "trace_id": "c05768430207", "line_no": 431}
+{"ts": "2026-12-30T10:40:13Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/19165 200 in 35 ms", "trace_id": "3fd1e3a52010", "line_no": 432}
+{"ts": "2026-12-30T10:42:04Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 103 ms", "trace_id": "621c4d1ebf93", "line_no": 433}
+{"ts": "2026-12-30T10:42:45Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 67 ms", "trace_id": "3708e7162f67", "line_no": 434}
+{"ts": "2026-12-30T10:44:10Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/38631 200 in 35 ms", "trace_id": "2e78290f4a30", "line_no": 435}
+{"ts": "2026-12-30T10:44:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 138 ms", "trace_id": "01d08b68b8bf", "line_no": 436}
+{"ts": "2026-12-30T10:46:08Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/87785 200 in 35 ms", "trace_id": "09ab6e73f36a", "line_no": 437}
+{"ts": "2026-12-30T10:47:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/43732 200 in 35 ms", "trace_id": "f6ab8b789587", "line_no": 438}
+{"ts": "2026-12-30T10:49:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 135 ms", "trace_id": "d75d63c266cf", "line_no": 439}
+{"ts": "2026-12-30T10:51:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 98 ms", "trace_id": "063f09e6ab13", "line_no": 440}
+{"ts": "2026-12-30T10:53:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 158 ms", "trace_id": "6cb8a286d16e", "line_no": 441}
+{"ts": "2026-12-30T10:53:44Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 115 ms", "trace_id": "abfcbec3a2c6", "line_no": 442}
+{"ts": "2026-12-30T10:54:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 102 ms", "trace_id": "f843c37ca255", "line_no": 443}
+{"ts": "2026-12-30T10:56:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 73 ms", "trace_id": "72b75dd4dc89", "line_no": 444}
+{"ts": "2026-12-30T10:58:22Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/46167 200 in 35 ms", "trace_id": "e16d59464f2d", "line_no": 445}
+{"ts": "2026-12-30T10:59:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/12712 200 in 35 ms", "trace_id": "5216887dc8ef", "line_no": 446}
+{"ts": "2026-12-30T11:00:03Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "GC pause of 245 ms", "trace_id": null, "line_no": 447}
+{"ts": "2026-12-30T11:01:33Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/85700 200 in 35 ms", "trace_id": "e277bdc8f38e", "line_no": 448}
+{"ts": "2026-12-30T11:02:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/31328 200 in 35 ms", "trace_id": "76491c27abd4", "line_no": 449}
+{"ts": "2026-12-30T11:03:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/34893 200 in 35 ms", "trace_id": "e1b0a8aaf1b9", "line_no": 450}
+{"ts": "2026-12-30T11:05:41Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/38587 200 in 35 ms", "trace_id": "b28599bbd074", "line_no": 451}
+{"ts": "2026-12-30T11:07:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/50854 200 in 35 ms", "trace_id": "43253c10b6c5", "line_no": 452}
+{"ts": "2026-12-30T11:08:50Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/72484 200 in 35 ms", "trace_id": "8ef503ac08c2", "line_no": 453}
+{"ts": "2026-12-30T11:09:38Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 92 ms", "trace_id": "11fece7f5e1b", "line_no": 454}
+{"ts": "2026-12-30T11:10:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/23725 200 in 35 ms", "trace_id": "fb93128a9635", "line_no": 455}
+{"ts": "2026-12-30T11:11:20Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 138 ms", "trace_id": "e9ac0bbf7d2c", "line_no": 456}
+{"ts": "2026-12-30T11:12:46Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/88458 200 in 35 ms", "trace_id": "dd6064ecf5cb", "line_no": 457}
+{"ts": "2026-12-30T11:14:32Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/33239 200 in 35 ms", "trace_id": "9fd9d23b2993", "line_no": 458}
+{"ts": "2026-12-30T11:16:24Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/79746 200 in 35 ms", "trace_id": "77a55dfb110e", "line_no": 459}
+{"ts": "2026-12-30T11:17:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 155 ms", "trace_id": "e7bb2d7b8e15", "line_no": 460}
+{"ts": "2026-12-30T11:19:27Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 163 ms", "trace_id": "0e04786783f1", "line_no": 461}
+{"ts": "2026-12-30T11:21:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 102 ms", "trace_id": "740c4cdced19", "line_no": 462}
+{"ts": "2026-12-30T11:22:22Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/10849 200 in 35 ms", "trace_id": "04f70c165eea", "line_no": 463}
+{"ts": "2026-12-30T11:23:14Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 138 ms", "trace_id": "358f978fde42", "line_no": 464}
+{"ts": "2026-12-30T11:24:03Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 95 ms", "trace_id": "6066821a8abb", "line_no": 465}
+{"ts": "2026-12-30T11:25:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 141 ms", "trace_id": "433a161a68d0", "line_no": 466}
+{"ts": "2026-12-30T11:26:19Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/39462 200 in 35 ms", "trace_id": "500a700cea55", "line_no": 467}
+{"ts": "2026-12-30T11:28:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/96336 200 in 35 ms", "trace_id": "2e19c983573b", "line_no": 468}
+{"ts": "2026-12-30T11:28:51Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/51394 200 in 35 ms", "trace_id": "1a4564710f06", "line_no": 469}
+{"ts": "2026-12-30T11:30:43Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 178 ms", "trace_id": "70e47cdc8715", "line_no": 470}
+{"ts": "2026-12-30T11:32:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/46267 200 in 35 ms", "trace_id": "661412f62301", "line_no": 471}
+{"ts": "2026-12-30T11:33:36Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 83 ms", "trace_id": "b168a05dfb7e", "line_no": 472}
+{"ts": "2026-12-30T11:35:47Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 157 ms", "trace_id": "ab38d018889b", "line_no": 473}
+{"ts": "2026-12-30T11:37:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/95451 200 in 35 ms", "trace_id": "695384ea2935", "line_no": 474}
+{"ts": "2026-12-30T11:39:28Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/11182 200 in 35 ms", "trace_id": "cf6eefa2abd5", "line_no": 475}
+{"ts": "2026-12-30T11:40:56Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 92 ms", "trace_id": "049ba3e2d5b9", "line_no": 476}
+{"ts": "2026-12-30T11:42:58Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/56037 200 in 35 ms", "trace_id": "dd4148543e3d", "line_no": 477}
+{"ts": "2026-12-30T11:45:00Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 72 ms", "trace_id": "ad347865ca6f", "line_no": 478}
+{"ts": "2026-12-30T11:46:23Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 135 ms", "trace_id": "ad0fbcfd546c", "line_no": 479}
+{"ts": "2026-12-30T11:47:05Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/98112 200 in 35 ms", "trace_id": "2a1d46047726", "line_no": 480}
+{"ts": "2026-12-30T11:49:08Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/98420 200 in 35 ms", "trace_id": "3d746e981639", "line_no": 481}
+{"ts": "2026-12-30T11:51:26Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/30092 200 in 35 ms", "trace_id": "1e4204e2cacc", "line_no": 482}
+{"ts": "2026-12-30T11:53:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 60 ms", "trace_id": "3c31523331e5", "line_no": 483}
+{"ts": "2026-12-30T11:55:07Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 157 ms", "trace_id": "b4987671f8dc", "line_no": 484}
+{"ts": "2026-12-30T11:57:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/43727 200 in 35 ms", "trace_id": "40f933174cd5", "line_no": 485}
+{"ts": "2026-12-30T11:59:21Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/78874 200 in 35 ms", "trace_id": "10fd9d97f1a4", "line_no": 486}
+{"ts": "2026-12-30T12:00:20Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 30 requests waiting", "trace_id": "8585db95624a", "line_no": 487}
+{"ts": "2026-12-30T12:00:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 159 ms", "trace_id": "71cdb8df1fd3", "line_no": 488}
+{"ts": "2026-12-30T12:01:15Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "468dcddcfc1a", "line_no": 489}
+{"ts": "2026-12-30T12:01:30Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "9ede38a54c12", "line_no": 490}
+{"ts": "2026-12-30T12:01:49Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "77f107504e48", "line_no": 491}
+{"ts": "2026-12-30T12:01:51Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 27 requests waiting", "trace_id": "0bd8850805b9", "line_no": 492}
+{"ts": "2026-12-30T12:02:11Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/78429 200 in 35 ms", "trace_id": "cdd6ae726c58", "line_no": 493}
+{"ts": "2026-12-30T12:02:16Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "74f6d497d83c", "line_no": 494}
+{"ts": "2026-12-30T12:02:28Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "bad68548b1dd", "line_no": 495}
+{"ts": "2026-12-30T12:02:43Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "c9bdfad8ac8d", "line_no": 496}
+{"ts": "2026-12-30T12:03:06Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "bb8792da1830", "line_no": 497}
+{"ts": "2026-12-30T12:03:26Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "103649a417e0", "line_no": 498}
+{"ts": "2026-12-30T12:03:39Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 45 requests waiting", "trace_id": "f9f25f24b629", "line_no": 499}
+{"ts": "2026-12-30T12:03:46Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "e9b3ee3ab160", "line_no": 500}
+{"ts": "2026-12-30T12:03:57Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 99 ms", "trace_id": "d540feb9b54f", "line_no": 501}
+{"ts": "2026-12-30T12:04:11Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "f3e9ad25c530", "line_no": 502}
+{"ts": "2026-12-30T12:04:25Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Slow call to config-service took 1209 ms", "trace_id": null, "line_no": 503}
+{"ts": "2026-12-30T12:04:30Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "69f8ad7d1cc0", "line_no": 504}
+{"ts": "2026-12-30T12:04:48Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "78d9dbeaeebd", "line_no": 505}
+{"ts": "2026-12-30T12:05:13Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "6c689cb630fc", "line_no": 506}
+{"ts": "2026-12-30T12:05:17Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/24737 200 in 35 ms", "trace_id": "11881638ad14", "line_no": 507}
+{"ts": "2026-12-30T12:05:24Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 49 requests waiting", "trace_id": "fe5475e343d1", "line_no": 508}
+{"ts": "2026-12-30T12:05:41Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "5e59efac1db4", "line_no": 509}
+{"ts": "2026-12-30T12:06:07Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "eccb4794d501", "line_no": 510}
+{"ts": "2026-12-30T12:06:32Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "c0b725dca400", "line_no": 511}
+{"ts": "2026-12-30T12:06:38Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 90 requests waiting", "trace_id": "d63bcf492690", "line_no": 512}
+{"ts": "2026-12-30T12:06:56Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "366a236f0327", "line_no": 513}
+{"ts": "2026-12-30T12:07:02Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/66786 200 in 35 ms", "trace_id": "1aaa95cb7eac", "line_no": 514}
+{"ts": "2026-12-30T12:07:23Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "bf61efa0f95a", "line_no": 515}
+{"ts": "2026-12-30T12:07:45Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "2a734bcf1f86", "line_no": 516}
+{"ts": "2026-12-30T12:08:10Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "4cd2363f8c7e", "line_no": 517}
+{"ts": "2026-12-30T12:08:32Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 76 requests waiting", "trace_id": "e2160ccfa9d6", "line_no": 518}
+{"ts": "2026-12-30T12:08:32Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "5649196401c1", "line_no": 519}
+{"ts": "2026-12-30T12:08:51Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "04f810c8cc8f", "line_no": 520}
+{"ts": "2026-12-30T12:09:14Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "824e63fecf9f", "line_no": 521}
+{"ts": "2026-12-30T12:09:22Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 65 ms", "trace_id": "659ccea70c04", "line_no": 522}
+{"ts": "2026-12-30T12:09:37Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "4435e4b46487", "line_no": 523}
+{"ts": "2026-12-30T12:09:45Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 62 requests waiting", "trace_id": "1a6fc4bd8a15", "line_no": 524}
+{"ts": "2026-12-30T12:09:49Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "1cd4f1b4185a", "line_no": 525}
+{"ts": "2026-12-30T12:10:06Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "638dfb754d42", "line_no": 526}
+{"ts": "2026-12-30T12:10:29Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "6d6e9712db6f", "line_no": 527}
+{"ts": "2026-12-30T12:10:49Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "08636bd6b69a", "line_no": 528}
+{"ts": "2026-12-30T12:11:15Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "340833d0e34e", "line_no": 529}
+{"ts": "2026-12-30T12:11:22Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 30 requests waiting", "trace_id": "a621450dbf3e", "line_no": 530}
+{"ts": "2026-12-30T12:11:29Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "b587b9a2cfe5", "line_no": 531}
+{"ts": "2026-12-30T12:11:40Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "1e6a006f9717", "line_no": 532}
+{"ts": "2026-12-30T12:11:49Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "d2406797b4f2", "line_no": 533}
+{"ts": "2026-12-30T12:12:13Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "a89dcb1b4a32", "line_no": 534}
+{"ts": "2026-12-30T12:12:29Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "fd80b107c9ae", "line_no": 535}
+{"ts": "2026-12-30T12:12:50Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "cb9e802efd5d", "line_no": 536}
+{"ts": "2026-12-30T12:13:06Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/18894 200 in 35 ms", "trace_id": "de8087e85167", "line_no": 537}
+{"ts": "2026-12-30T12:13:10Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "465386522918", "line_no": 538}
+{"ts": "2026-12-30T12:13:16Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 64 requests waiting", "trace_id": "01f1fd28fd88", "line_no": 539}
+{"ts": "2026-12-30T12:13:35Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "5f700c7dd40a", "line_no": 540}
+{"ts": "2026-12-30T12:13:49Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "07ea9aeea24b", "line_no": 541}
+{"ts": "2026-12-30T12:14:10Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "2d18a3b19d81", "line_no": 542}
+{"ts": "2026-12-30T12:14:34Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "9c359e7b77de", "line_no": 543}
+{"ts": "2026-12-30T12:14:39Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/16803 200 in 35 ms", "trace_id": "aee6827da117", "line_no": 544}
+{"ts": "2026-12-30T12:14:47Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "82f6c7d59576", "line_no": 545}
+{"ts": "2026-12-30T12:15:11Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "0de58371f7ef", "line_no": 546}
+{"ts": "2026-12-30T12:15:18Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 61 requests waiting", "trace_id": "de7db6aeb360", "line_no": 547}
+{"ts": "2026-12-30T12:15:35Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "12630bc2c60a", "line_no": 548}
+{"ts": "2026-12-30T12:15:48Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 109 ms", "trace_id": "10408bf19b6d", "line_no": 549}
+{"ts": "2026-12-30T12:15:55Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "5ba032f5c6fb", "line_no": 550}
+{"ts": "2026-12-30T12:16:11Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "b0ab1cc312ae", "line_no": 551}
+{"ts": "2026-12-30T12:16:38Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "d3cc66d68e0b", "line_no": 552}
+{"ts": "2026-12-30T12:16:55Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 89 requests waiting", "trace_id": "2d27dcc02e4a", "line_no": 553}
+{"ts": "2026-12-30T12:17:03Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "64f254706159", "line_no": 554}
+{"ts": "2026-12-30T12:17:16Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/48652 200 in 35 ms", "trace_id": "a204df7dec9b", "line_no": 555}
+{"ts": "2026-12-30T12:17:21Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "08fe1b2d6320", "line_no": 556}
+{"ts": "2026-12-30T12:17:43Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "61ebb0090f84", "line_no": 557}
+{"ts": "2026-12-30T12:17:58Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "2306f36e04be", "line_no": 558}
+{"ts": "2026-12-30T12:18:11Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 86 requests waiting", "trace_id": "c9306b99167e", "line_no": 559}
+{"ts": "2026-12-30T12:18:19Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "394b8a6a7bdd", "line_no": 560}
+{"ts": "2026-12-30T12:18:29Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/77594 200 in 35 ms", "trace_id": "4dd753c4569e", "line_no": 561}
+{"ts": "2026-12-30T12:18:42Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "87b453bb3755", "line_no": 562}
+{"ts": "2026-12-30T12:19:06Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "cb611ced30fd", "line_no": 563}
+{"ts": "2026-12-30T12:19:23Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "1507ced6af2c", "line_no": 564}
+{"ts": "2026-12-30T12:19:50Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "7a285ddf1f7d", "line_no": 565}
+{"ts": "2026-12-30T12:19:52Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 70 ms", "trace_id": "22bff730d067", "line_no": 566}
+{"ts": "2026-12-30T12:20:15Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "59595b54fc7b", "line_no": 567}
+{"ts": "2026-12-30T12:20:17Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 65 requests waiting", "trace_id": "4cffa477611e", "line_no": 568}
+{"ts": "2026-12-30T12:20:35Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "POST /orders 201 in 164 ms", "trace_id": "e22b1266262a", "line_no": 569}
+{"ts": "2026-12-30T12:20:36Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "4da9d1a19e3f", "line_no": 570}
+{"ts": "2026-12-30T12:20:49Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "14e4bcd3b5d8", "line_no": 571}
+{"ts": "2026-12-30T12:21:09Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "5491f98e42b9", "line_no": 572}
+{"ts": "2026-12-30T12:21:33Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "4e0ad102c668", "line_no": 573}
+{"ts": "2026-12-30T12:21:47Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 74 requests waiting", "trace_id": "779ee079da00", "line_no": 574}
+{"ts": "2026-12-30T12:21:52Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "320a5f397d0c", "line_no": 575}
+{"ts": "2026-12-30T12:22:07Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "6c1e1b89ed79", "line_no": 576}
+{"ts": "2026-12-30T12:22:20Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "0b8602431751", "line_no": 577}
+{"ts": "2026-12-30T12:22:30Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/93757 200 in 35 ms", "trace_id": "9a531e96c245", "line_no": 578}
+{"ts": "2026-12-30T12:22:35Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "e335618334bc", "line_no": 579}
+{"ts": "2026-12-30T12:22:52Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 64 requests waiting", "trace_id": "400c5d8c8ded", "line_no": 580}
+{"ts": "2026-12-30T12:23:02Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "611bab620df1", "line_no": 581}
+{"ts": "2026-12-30T12:23:17Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "472fc54d6aba", "line_no": 582}
+{"ts": "2026-12-30T12:23:31Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "1a825eaf5c25", "line_no": 583}
+{"ts": "2026-12-30T12:23:42Z", "service": "orders-service", "version": "4.3.1", "level": "INFO", "message": "PATCH /orders/89900 200 in 35 ms", "trace_id": "ac4c5dcbf156", "line_no": 584}
+{"ts": "2026-12-30T12:23:46Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "191d7777b324", "line_no": 585}
+{"ts": "2026-12-30T12:24:09Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "20c61761cad7", "line_no": 586}
+{"ts": "2026-12-30T12:24:23Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "3f7b10d801a3", "line_no": 587}
+{"ts": "2026-12-30T12:24:40Z", "service": "orders-service", "version": "4.3.1", "level": "WARN", "message": "Connection pool at 100/100 in use, 86 requests waiting", "trace_id": "62ff210a6fbc", "line_no": 588}
+{"ts": "2026-12-30T12:24:43Z", "service": "orders-service", "version": "4.3.1", "level": "ERROR", "message": "Timed out after 30000 ms waiting for a database connection", "trace_id": "3d0b0e48e515", "line_no": 589}

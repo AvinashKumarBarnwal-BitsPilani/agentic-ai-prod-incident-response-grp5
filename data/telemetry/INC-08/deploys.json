@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0088",
+    "service": "api-gateway",
+    "version": "6.0.2",
+    "previous_version": "6.0.1",
+    "kind": "config",
+    "deployed_at": "2026-12-30T18:20:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Rate limit per client changed from 1000 to 100 requests per minute"
+  },
+  {
+    "deploy_id": "dep-0032",
+    "service": "api-gateway",
+    "version": "6.0.1",
+    "previous_version": "6.0.0",
+    "kind": "code",
+    "deployed_at": "2026-12-19T07:30:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Per-client rate limiting"
+  },
+  {
+    "deploy_id": "dep-0023",
+    "service": "api-gateway",
+    "version": "6.0.0",
+    "previous_version": "5.9.9",
+    "kind": "code",
+    "deployed_at": "2026-12-09T07:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Move to new routing engine"
+  }
+]

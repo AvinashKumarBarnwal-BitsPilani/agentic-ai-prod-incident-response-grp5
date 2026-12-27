@@ -1,0 +1,42 @@
+[
+  {
+    "deploy_id": "dep-0051",
+    "service": "payments-service",
+    "version": "5.1.0",
+    "previous_version": "5.0.3",
+    "kind": "code",
+    "deployed_at": "2026-12-30T02:40:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Payment history feature with a schema migration on transactions"
+  },
+  {
+    "deploy_id": "dep-0036",
+    "service": "payments-service",
+    "version": "5.0.3",
+    "previous_version": "5.0.2",
+    "kind": "code",
+    "deployed_at": "2026-12-21T10:15:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Fix currency rounding"
+  },
+  {
+    "deploy_id": "dep-0027",
+    "service": "payments-service",
+    "version": "5.0.2",
+    "previous_version": "5.0.1",
+    "kind": "code",
+    "deployed_at": "2026-12-14T09:30:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Upgrade database driver"
+  },
+  {
+    "deploy_id": "dep-0018",
+    "service": "payments-service",
+    "version": "5.0.1",
+    "previous_version": "5.0.0",
+    "kind": "code",
+    "deployed_at": "2026-12-05T09:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Add refund webhooks"
+  }
+]

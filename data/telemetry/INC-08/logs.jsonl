@@ -1,0 +1,927 @@
+{"ts": "2026-12-30T06:40:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 26 ms", "trace_id": "8b1704864bdc", "line_no": 1}
+{"ts": "2026-12-30T06:40:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 115 ms", "trace_id": "771a3340fad5", "line_no": 2}
+{"ts": "2026-12-30T06:43:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 82 ms", "trace_id": "c45704f7cf3b", "line_no": 3}
+{"ts": "2026-12-30T06:45:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 100 ms", "trace_id": "b97ad9143a58", "line_no": 4}
+{"ts": "2026-12-30T06:46:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 36 ms", "trace_id": "21fc951d9da5", "line_no": 5}
+{"ts": "2026-12-30T06:47:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "ccb9cbfcde6f", "line_no": 6}
+{"ts": "2026-12-30T06:48:43Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 36 ms", "trace_id": "a890051d74cc", "line_no": 7}
+{"ts": "2026-12-30T06:49:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 47 ms", "trace_id": "c8b9ac20ccd8", "line_no": 8}
+{"ts": "2026-12-30T06:51:09Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "e1e405ad41c8", "line_no": 9}
+{"ts": "2026-12-30T06:51:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 56 ms", "trace_id": "b48b0bb4ab4e", "line_no": 10}
+{"ts": "2026-12-30T06:53:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 21 ms", "trace_id": "25f0e6f10f6f", "line_no": 11}
+{"ts": "2026-12-30T06:54:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 81 ms", "trace_id": "c0a2ed3d6df8", "line_no": 12}
+{"ts": "2026-12-30T06:56:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "df55dc95bb77", "line_no": 13}
+{"ts": "2026-12-30T06:58:01Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "GC pause of 284 ms", "trace_id": null, "line_no": 14}
+{"ts": "2026-12-30T06:58:06Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 114 ms", "trace_id": "baa181549349", "line_no": 15}
+{"ts": "2026-12-30T07:00:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "8b7027b63cfe", "line_no": 16}
+{"ts": "2026-12-30T07:01:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 43 ms", "trace_id": "b10bbb3864b1", "line_no": 17}
+{"ts": "2026-12-30T07:03:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 81 ms", "trace_id": "8336a2abfbfd", "line_no": 18}
+{"ts": "2026-12-30T07:04:45Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 48 ms", "trace_id": "fce8e2e0aa00", "line_no": 19}
+{"ts": "2026-12-30T07:05:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 87 ms", "trace_id": "c937d1cc3f52", "line_no": 20}
+{"ts": "2026-12-30T07:07:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 104 ms", "trace_id": "b061fa8bf4dd", "line_no": 21}
+{"ts": "2026-12-30T07:08:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 50 ms", "trace_id": "4071ed2e29c4", "line_no": 22}
+{"ts": "2026-12-30T07:09:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 58 ms", "trace_id": "6dbeeb31de6d", "line_no": 23}
+{"ts": "2026-12-30T07:10:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 44 ms", "trace_id": "6815a33fb7f6", "line_no": 24}
+{"ts": "2026-12-30T07:12:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 70 ms", "trace_id": "60fad03895f3", "line_no": 25}
+{"ts": "2026-12-30T07:13:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 14 ms", "trace_id": "bdd68cfd4259", "line_no": 26}
+{"ts": "2026-12-30T07:15:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "8ebda52fde63", "line_no": 27}
+{"ts": "2026-12-30T07:17:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 34 ms", "trace_id": "a80f7e43aed7", "line_no": 28}
+{"ts": "2026-12-30T07:19:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 30 ms", "trace_id": "efcb02cb1f0f", "line_no": 29}
+{"ts": "2026-12-30T07:22:01Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 41 ms", "trace_id": "d3f0bbd58082", "line_no": 30}
+{"ts": "2026-12-30T07:23:43Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 55 ms", "trace_id": "73a265ced8ae", "line_no": 31}
+{"ts": "2026-12-30T07:24:29Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 93 ms", "trace_id": "80f70bfd43cb", "line_no": 32}
+{"ts": "2026-12-30T07:26:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 81 ms", "trace_id": "70a008c8c4e3", "line_no": 33}
+{"ts": "2026-12-30T07:27:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 90 ms", "trace_id": "7794a9a7c76a", "line_no": 34}
+{"ts": "2026-12-30T07:27:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 105 ms", "trace_id": "a28b0982e1f8", "line_no": 35}
+{"ts": "2026-12-30T07:29:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 34 ms", "trace_id": "1da1144d908f", "line_no": 36}
+{"ts": "2026-12-30T07:31:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 95 ms", "trace_id": "b1564bc2dee1", "line_no": 37}
+{"ts": "2026-12-30T07:33:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 114 ms", "trace_id": "38dd29381737", "line_no": 38}
+{"ts": "2026-12-30T07:35:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 34 ms", "trace_id": "8013f236b913", "line_no": 39}
+{"ts": "2026-12-30T07:35:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 48 ms", "trace_id": "2360a1483113", "line_no": 40}
+{"ts": "2026-12-30T07:37:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 68 ms", "trace_id": "8a1e5fc0dc62", "line_no": 41}
+{"ts": "2026-12-30T07:39:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 19 ms", "trace_id": "9152d994c353", "line_no": 42}
+{"ts": "2026-12-30T07:40:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 55 ms", "trace_id": "02e2dd8b3792", "line_no": 43}
+{"ts": "2026-12-30T07:41:21Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "Slow call to config-service took 608 ms", "trace_id": null, "line_no": 44}
+{"ts": "2026-12-30T07:42:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 43 ms", "trace_id": "1be7dccc16c5", "line_no": 45}
+{"ts": "2026-12-30T07:43:13Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 111 ms", "trace_id": "fed43c9b7cc6", "line_no": 46}
+{"ts": "2026-12-30T07:45:07Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 25 ms", "trace_id": "9d2c81b3f20a", "line_no": 47}
+{"ts": "2026-12-30T07:46:41Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 41 ms", "trace_id": "d74da65dff49", "line_no": 48}
+{"ts": "2026-12-30T07:48:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 73 ms", "trace_id": "50cb98819dee", "line_no": 49}
+{"ts": "2026-12-30T07:50:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 50 ms", "trace_id": "31f63d74eb0f", "line_no": 50}
+{"ts": "2026-12-30T07:51:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "c90672ded4f5", "line_no": 51}
+{"ts": "2026-12-30T07:53:27Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "8eb94afb70a2", "line_no": 52}
+{"ts": "2026-12-30T07:55:32Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 82 ms", "trace_id": "bd5421fc4de3", "line_no": 53}
+{"ts": "2026-12-30T07:57:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 59 ms", "trace_id": "466aec43b60d", "line_no": 54}
+{"ts": "2026-12-30T07:59:41Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 44 ms", "trace_id": "395b5bccfe58", "line_no": 55}
+{"ts": "2026-12-30T08:00:37Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 40 ms", "trace_id": "964e405553aa", "line_no": 56}
+{"ts": "2026-12-30T08:02:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 110 ms", "trace_id": "b410e16fdfc7", "line_no": 57}
+{"ts": "2026-12-30T08:04:28Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 22 ms", "trace_id": "52b3d30c6278", "line_no": 58}
+{"ts": "2026-12-30T08:05:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "164aba7a6cba", "line_no": 59}
+{"ts": "2026-12-30T08:07:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 105 ms", "trace_id": "d60ee2228296", "line_no": 60}
+{"ts": "2026-12-30T08:08:24Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "GC pause of 235 ms", "trace_id": null, "line_no": 61}
+{"ts": "2026-12-30T08:09:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 49 ms", "trace_id": "31acd8978d08", "line_no": 62}
+{"ts": "2026-12-30T08:11:14Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 39 ms", "trace_id": "ddf4e20c3c1b", "line_no": 63}
+{"ts": "2026-12-30T08:12:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "9f2a2d38a008", "line_no": 64}
+{"ts": "2026-12-30T08:13:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 94 ms", "trace_id": "85127087248a", "line_no": 65}
+{"ts": "2026-12-30T08:14:43Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 104 ms", "trace_id": "1451d5eace3f", "line_no": 66}
+{"ts": "2026-12-30T08:16:27Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "dd774485aa85", "line_no": 67}
+{"ts": "2026-12-30T08:18:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "af2e5114cc44", "line_no": 68}
+{"ts": "2026-12-30T08:19:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 64 ms", "trace_id": "73d540e2cba9", "line_no": 69}
+{"ts": "2026-12-30T08:20:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "1a538e2dffd1", "line_no": 70}
+{"ts": "2026-12-30T08:22:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 60 ms", "trace_id": "0b1af6a50372", "line_no": 71}
+{"ts": "2026-12-30T08:23:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 60 ms", "trace_id": "1a2527831e5c", "line_no": 72}
+{"ts": "2026-12-30T08:24:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 44 ms", "trace_id": "3bd6ea76e8bf", "line_no": 73}
+{"ts": "2026-12-30T08:25:45Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 14 ms", "trace_id": "047c0e445f5a", "line_no": 74}
+{"ts": "2026-12-30T08:27:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 27 ms", "trace_id": "a92ccbfef423", "line_no": 75}
+{"ts": "2026-12-30T08:28:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 38 ms", "trace_id": "cb59377395c0", "line_no": 76}
+{"ts": "2026-12-30T08:30:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 57 ms", "trace_id": "1c02a10c159f", "line_no": 77}
+{"ts": "2026-12-30T08:32:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 18 ms", "trace_id": "5c6bf67c4e3f", "line_no": 78}
+{"ts": "2026-12-30T08:33:06Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 67 ms", "trace_id": "e859c44d650b", "line_no": 79}
+{"ts": "2026-12-30T08:34:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 43 ms", "trace_id": "4461e1934fc0", "line_no": 80}
+{"ts": "2026-12-30T08:35:32Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "32bdb25cc85a", "line_no": 81}
+{"ts": "2026-12-30T08:36:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 67 ms", "trace_id": "c8a637f6536a", "line_no": 82}
+{"ts": "2026-12-30T08:37:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 69 ms", "trace_id": "0e8e5558d067", "line_no": 83}
+{"ts": "2026-12-30T08:37:58Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 42 ms", "trace_id": "80e734f649a5", "line_no": 84}
+{"ts": "2026-12-30T08:39:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 21 ms", "trace_id": "b07a33074141", "line_no": 85}
+{"ts": "2026-12-30T08:40:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Metrics flushed: 250 series", "trace_id": null, "line_no": 86}
+{"ts": "2026-12-30T08:40:21Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "9c5280a1ade0", "line_no": 87}
+{"ts": "2026-12-30T08:41:35Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 23 ms", "trace_id": "bc7be214ebe8", "line_no": 88}
+{"ts": "2026-12-30T08:42:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 17 ms", "trace_id": "95c82b102f07", "line_no": 89}
+{"ts": "2026-12-30T08:43:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 41 ms", "trace_id": "3b4daaae5d6e", "line_no": 90}
+{"ts": "2026-12-30T08:44:43Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 13 ms", "trace_id": "e910881e1576", "line_no": 91}
+{"ts": "2026-12-30T08:46:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 59 ms", "trace_id": "3650dace1cd9", "line_no": 92}
+{"ts": "2026-12-30T08:47:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 30 ms", "trace_id": "a20a6e12ff57", "line_no": 93}
+{"ts": "2026-12-30T08:49:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 41 ms", "trace_id": "290929746f04", "line_no": 94}
+{"ts": "2026-12-30T08:51:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 99 ms", "trace_id": "b34a111b32c0", "line_no": 95}
+{"ts": "2026-12-30T08:52:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "f3e1be1033c6", "line_no": 96}
+{"ts": "2026-12-30T08:53:32Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 12 ms", "trace_id": "c8d422801a58", "line_no": 97}
+{"ts": "2026-12-30T08:54:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "2bf361b44e27", "line_no": 98}
+{"ts": "2026-12-30T08:56:50Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "5a32d480796a", "line_no": 99}
+{"ts": "2026-12-30T08:58:28Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 85 ms", "trace_id": "e153f38319a6", "line_no": 100}
+{"ts": "2026-12-30T09:00:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "84d70e441d9d", "line_no": 101}
+{"ts": "2026-12-30T09:01:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 114 ms", "trace_id": "0c301bc39b47", "line_no": 102}
+{"ts": "2026-12-30T09:03:32Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 40 ms", "trace_id": "d07d14fd0dae", "line_no": 103}
+{"ts": "2026-12-30T09:05:14Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 74 ms", "trace_id": "8e5a7a800eee", "line_no": 104}
+{"ts": "2026-12-30T09:07:20Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 112 ms", "trace_id": "ea0278b87918", "line_no": 105}
+{"ts": "2026-12-30T09:08:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 113 ms", "trace_id": "d7195eee1d67", "line_no": 106}
+{"ts": "2026-12-30T09:08:45Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "066ac389edae", "line_no": 107}
+{"ts": "2026-12-30T09:10:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 37 ms", "trace_id": "db01d2b48e87", "line_no": 108}
+{"ts": "2026-12-30T09:11:13Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 88 ms", "trace_id": "e28dc0ea8949", "line_no": 109}
+{"ts": "2026-12-30T09:12:28Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 29 ms", "trace_id": "b4884643ac02", "line_no": 110}
+{"ts": "2026-12-30T09:14:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 13 ms", "trace_id": "4e04b5280a0c", "line_no": 111}
+{"ts": "2026-12-30T09:14:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "d8f1a454d62b", "line_no": 112}
+{"ts": "2026-12-30T09:16:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 53 ms", "trace_id": "75b288593b6a", "line_no": 113}
+{"ts": "2026-12-30T09:17:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 53 ms", "trace_id": "551ca1ba301d", "line_no": 114}
+{"ts": "2026-12-30T09:19:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 115 ms", "trace_id": "6c12eb08ad79", "line_no": 115}
+{"ts": "2026-12-30T09:20:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "8cf902560446", "line_no": 116}
+{"ts": "2026-12-30T09:22:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 120 ms", "trace_id": "5ff8713bcff5", "line_no": 117}
+{"ts": "2026-12-30T09:23:38Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "GC pause of 213 ms", "trace_id": null, "line_no": 118}
+{"ts": "2026-12-30T09:25:01Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 49 ms", "trace_id": "c90f6e9737e7", "line_no": 119}
+{"ts": "2026-12-30T09:26:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 96 ms", "trace_id": "adf63172cd16", "line_no": 120}
+{"ts": "2026-12-30T09:28:29Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 84 ms", "trace_id": "4a35048602dc", "line_no": 121}
+{"ts": "2026-12-30T09:30:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 60 ms", "trace_id": "7840d7c318d2", "line_no": 122}
+{"ts": "2026-12-30T09:31:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 28 ms", "trace_id": "74ef96c9de42", "line_no": 123}
+{"ts": "2026-12-30T09:32:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "c36ef010f7a7", "line_no": 124}
+{"ts": "2026-12-30T09:33:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 34 ms", "trace_id": "b60818dc4a37", "line_no": 125}
+{"ts": "2026-12-30T09:34:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 52 ms", "trace_id": "5e0980000106", "line_no": 126}
+{"ts": "2026-12-30T09:35:20Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 51 ms", "trace_id": "d07d97d01dee", "line_no": 127}
+{"ts": "2026-12-30T09:37:35Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "5e39122e6ed4", "line_no": 128}
+{"ts": "2026-12-30T09:38:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 49 ms", "trace_id": "892949decdb2", "line_no": 129}
+{"ts": "2026-12-30T09:40:06Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 81 ms", "trace_id": "102b675a8e4f", "line_no": 130}
+{"ts": "2026-12-30T09:42:07Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 104 ms", "trace_id": "6064f837ad2a", "line_no": 131}
+{"ts": "2026-12-30T09:43:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 59 ms", "trace_id": "8586527e6999", "line_no": 132}
+{"ts": "2026-12-30T09:45:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 118 ms", "trace_id": "107e60a8e296", "line_no": 133}
+{"ts": "2026-12-30T09:47:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 56 ms", "trace_id": "fad551c0e86d", "line_no": 134}
+{"ts": "2026-12-30T09:48:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 80 ms", "trace_id": "1733e97d9da0", "line_no": 135}
+{"ts": "2026-12-30T09:50:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "0e04bc5f2843", "line_no": 136}
+{"ts": "2026-12-30T09:51:51Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "ec6a783546f0", "line_no": 137}
+{"ts": "2026-12-30T09:53:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 37 ms", "trace_id": "fe79270ad990", "line_no": 138}
+{"ts": "2026-12-30T09:55:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 32 ms", "trace_id": "af08e051ba03", "line_no": 139}
+{"ts": "2026-12-30T09:57:06Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 119 ms", "trace_id": "e73bd2b8d6f7", "line_no": 140}
+{"ts": "2026-12-30T09:59:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 92 ms", "trace_id": "587993fa155e", "line_no": 141}
+{"ts": "2026-12-30T09:59:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Metrics flushed: 195 series", "trace_id": null, "line_no": 142}
+{"ts": "2026-12-30T10:00:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 81 ms", "trace_id": "224ba9d39338", "line_no": 143}
+{"ts": "2026-12-30T10:01:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "3c56875cc386", "line_no": 144}
+{"ts": "2026-12-30T10:02:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 13 ms", "trace_id": "8bcabab15ef3", "line_no": 145}
+{"ts": "2026-12-30T10:03:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 45 ms", "trace_id": "d38eb46b73f7", "line_no": 146}
+{"ts": "2026-12-30T10:04:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "b6bd45b45762", "line_no": 147}
+{"ts": "2026-12-30T10:06:41Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "b717dd4837ca", "line_no": 148}
+{"ts": "2026-12-30T10:08:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 27 ms", "trace_id": "1eb0f6fb5139", "line_no": 149}
+{"ts": "2026-12-30T10:09:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 104 ms", "trace_id": "d5f5fd414202", "line_no": 150}
+{"ts": "2026-12-30T10:11:27Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "63e7bc88fa57", "line_no": 151}
+{"ts": "2026-12-30T10:13:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 15 ms", "trace_id": "938cf99059f8", "line_no": 152}
+{"ts": "2026-12-30T10:14:07Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 107 ms", "trace_id": "4eff286cf767", "line_no": 153}
+{"ts": "2026-12-30T10:14:48Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "632532cdb483", "line_no": 154}
+{"ts": "2026-12-30T10:16:50Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 67 ms", "trace_id": "cd4e97b8f7b3", "line_no": 155}
+{"ts": "2026-12-30T10:18:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 54 ms", "trace_id": "016dfe33d22b", "line_no": 156}
+{"ts": "2026-12-30T10:19:51Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "dbab0aacb272", "line_no": 157}
+{"ts": "2026-12-30T10:22:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 69 ms", "trace_id": "70ca8565705b", "line_no": 158}
+{"ts": "2026-12-30T10:23:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 25 ms", "trace_id": "0a408823c475", "line_no": 159}
+{"ts": "2026-12-30T10:25:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 103 ms", "trace_id": "462a5b05d670", "line_no": 160}
+{"ts": "2026-12-30T10:26:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 67 ms", "trace_id": "3ac8ed479652", "line_no": 161}
+{"ts": "2026-12-30T10:28:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 14 ms", "trace_id": "5baf6da3e642", "line_no": 162}
+{"ts": "2026-12-30T10:30:37Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "7e40076f372e", "line_no": 163}
+{"ts": "2026-12-30T10:31:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 94 ms", "trace_id": "db0d899aba7d", "line_no": 164}
+{"ts": "2026-12-30T10:32:51Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 51 ms", "trace_id": "ec544bbd769f", "line_no": 165}
+{"ts": "2026-12-30T10:35:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 27 ms", "trace_id": "4945d0e468f4", "line_no": 166}
+{"ts": "2026-12-30T10:36:50Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 55 ms", "trace_id": "6ba917b19391", "line_no": 167}
+{"ts": "2026-12-30T10:37:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 91 ms", "trace_id": "b6909e68bf68", "line_no": 168}
+{"ts": "2026-12-30T10:38:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 63 ms", "trace_id": "f11a84f39d09", "line_no": 169}
+{"ts": "2026-12-30T10:39:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 80 ms", "trace_id": "7881987c8d29", "line_no": 170}
+{"ts": "2026-12-30T10:42:13Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 48 ms", "trace_id": "d97d1cb6c998", "line_no": 171}
+{"ts": "2026-12-30T10:43:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 120 ms", "trace_id": "421b30767dc7", "line_no": 172}
+{"ts": "2026-12-30T10:44:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 90 ms", "trace_id": "ef608541e7fd", "line_no": 173}
+{"ts": "2026-12-30T10:46:01Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 11 ms", "trace_id": "0f53767c3889", "line_no": 174}
+{"ts": "2026-12-30T10:47:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 20 ms", "trace_id": "eeb4c661248a", "line_no": 175}
+{"ts": "2026-12-30T10:48:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 32 ms", "trace_id": "175ff00d0d24", "line_no": 176}
+{"ts": "2026-12-30T10:51:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "c622e7597859", "line_no": 177}
+{"ts": "2026-12-30T10:52:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 44 ms", "trace_id": "29ffe4ff0901", "line_no": 178}
+{"ts": "2026-12-30T10:54:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "3d055ed61747", "line_no": 179}
+{"ts": "2026-12-30T10:54:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Metrics flushed: 196 series", "trace_id": null, "line_no": 180}
+{"ts": "2026-12-30T10:56:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 37 ms", "trace_id": "b07a576403b5", "line_no": 181}
+{"ts": "2026-12-30T10:59:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 26 ms", "trace_id": "76bab85b0f3a", "line_no": 182}
+{"ts": "2026-12-30T11:00:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 73 ms", "trace_id": "7f98f6d47191", "line_no": 183}
+{"ts": "2026-12-30T11:01:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 111 ms", "trace_id": "7ff7c23d2ec1", "line_no": 184}
+{"ts": "2026-12-30T11:02:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 61 ms", "trace_id": "4443a4f5c298", "line_no": 185}
+{"ts": "2026-12-30T11:04:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 100 ms", "trace_id": "96c18a6f9d35", "line_no": 186}
+{"ts": "2026-12-30T11:05:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 60 ms", "trace_id": "a268cd3d111f", "line_no": 187}
+{"ts": "2026-12-30T11:07:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "3fae35c6ab3c", "line_no": 188}
+{"ts": "2026-12-30T11:08:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 32 ms", "trace_id": "1160d9b8dc8b", "line_no": 189}
+{"ts": "2026-12-30T11:10:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "78c192d1d812", "line_no": 190}
+{"ts": "2026-12-30T11:11:21Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "812f893ffd07", "line_no": 191}
+{"ts": "2026-12-30T11:12:48Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 120 ms", "trace_id": "bb6a93688c36", "line_no": 192}
+{"ts": "2026-12-30T11:14:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 54 ms", "trace_id": "e62b805d4258", "line_no": 193}
+{"ts": "2026-12-30T11:15:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 47 ms", "trace_id": "b5f2ad1fa1f7", "line_no": 194}
+{"ts": "2026-12-30T11:17:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 42 ms", "trace_id": "900d132469a0", "line_no": 195}
+{"ts": "2026-12-30T11:19:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "cf369dbce5d5", "line_no": 196}
+{"ts": "2026-12-30T11:21:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 72 ms", "trace_id": "3c702b1b8f8e", "line_no": 197}
+{"ts": "2026-12-30T11:22:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 110 ms", "trace_id": "dfa04b4fefac", "line_no": 198}
+{"ts": "2026-12-30T11:25:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 93 ms", "trace_id": "a57e0fd055c4", "line_no": 199}
+{"ts": "2026-12-30T11:26:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "3f4c39d445b8", "line_no": 200}
+{"ts": "2026-12-30T11:28:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 54 ms", "trace_id": "6f999c5c2555", "line_no": 201}
+{"ts": "2026-12-30T11:30:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 105 ms", "trace_id": "8d1618ad5983", "line_no": 202}
+{"ts": "2026-12-30T11:32:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "bd135ef62c03", "line_no": 203}
+{"ts": "2026-12-30T11:32:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 55 ms", "trace_id": "781695e7b68d", "line_no": 204}
+{"ts": "2026-12-30T11:33:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 38 ms", "trace_id": "48aa3480e0d7", "line_no": 205}
+{"ts": "2026-12-30T11:34:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 59 ms", "trace_id": "1eed064979f5", "line_no": 206}
+{"ts": "2026-12-30T11:36:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 23 ms", "trace_id": "5e2f145cf274", "line_no": 207}
+{"ts": "2026-12-30T11:38:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "31b165d51c92", "line_no": 208}
+{"ts": "2026-12-30T11:40:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 91 ms", "trace_id": "521f3aefb59e", "line_no": 209}
+{"ts": "2026-12-30T11:42:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 13 ms", "trace_id": "99ec1289a272", "line_no": 210}
+{"ts": "2026-12-30T11:42:47Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "GC pause of 170 ms", "trace_id": null, "line_no": 211}
+{"ts": "2026-12-30T11:43:44Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 22 ms", "trace_id": "790477a6e20f", "line_no": 212}
+{"ts": "2026-12-30T11:45:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 27 ms", "trace_id": "348a00b393df", "line_no": 213}
+{"ts": "2026-12-30T11:46:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 42 ms", "trace_id": "ab86ccd5623e", "line_no": 214}
+{"ts": "2026-12-30T11:47:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 56 ms", "trace_id": "c5aa890f3615", "line_no": 215}
+{"ts": "2026-12-30T11:49:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 39 ms", "trace_id": "7fdc49ccee6b", "line_no": 216}
+{"ts": "2026-12-30T11:51:07Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 73 ms", "trace_id": "7e6a575b6506", "line_no": 217}
+{"ts": "2026-12-30T11:52:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 82 ms", "trace_id": "ce3da6598332", "line_no": 218}
+{"ts": "2026-12-30T11:53:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "114e6b10bfcc", "line_no": 219}
+{"ts": "2026-12-30T11:54:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 53 ms", "trace_id": "54bffedfe036", "line_no": 220}
+{"ts": "2026-12-30T11:55:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 71 ms", "trace_id": "aa56a797e7e8", "line_no": 221}
+{"ts": "2026-12-30T11:57:01Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 103 ms", "trace_id": "cc36ee61945b", "line_no": 222}
+{"ts": "2026-12-30T11:59:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 118 ms", "trace_id": "24498a41e7d6", "line_no": 223}
+{"ts": "2026-12-30T12:00:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 45 ms", "trace_id": "783306c3c14e", "line_no": 224}
+{"ts": "2026-12-30T12:02:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 38 ms", "trace_id": "53d00f4e4929", "line_no": 225}
+{"ts": "2026-12-30T12:03:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 85 ms", "trace_id": "a489f8427d41", "line_no": 226}
+{"ts": "2026-12-30T12:06:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 90 ms", "trace_id": "af74e3aeee3d", "line_no": 227}
+{"ts": "2026-12-30T12:07:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "8b08a45f0dc4", "line_no": 228}
+{"ts": "2026-12-30T12:08:14Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 101 ms", "trace_id": "67ce94fc8903", "line_no": 229}
+{"ts": "2026-12-30T12:08:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "34fd8fec30a2", "line_no": 230}
+{"ts": "2026-12-30T12:10:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 19 ms", "trace_id": "136bb5f2bb24", "line_no": 231}
+{"ts": "2026-12-30T12:11:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 79 ms", "trace_id": "3a4f48677444", "line_no": 232}
+{"ts": "2026-12-30T12:12:56Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 46 ms", "trace_id": "a834f4e7656c", "line_no": 233}
+{"ts": "2026-12-30T12:14:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 36 ms", "trace_id": "b058c0dfb9d3", "line_no": 234}
+{"ts": "2026-12-30T12:15:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 55 ms", "trace_id": "18f993ef7a97", "line_no": 235}
+{"ts": "2026-12-30T12:17:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 58 ms", "trace_id": "750cd3e15d4b", "line_no": 236}
+{"ts": "2026-12-30T12:19:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 64 ms", "trace_id": "29813ae67a4b", "line_no": 237}
+{"ts": "2026-12-30T12:21:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 20 ms", "trace_id": "6f43766f6c00", "line_no": 238}
+{"ts": "2026-12-30T12:23:21Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 55 ms", "trace_id": "75fcbe3ddac0", "line_no": 239}
+{"ts": "2026-12-30T12:24:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 64 ms", "trace_id": "8795b1b1fe70", "line_no": 240}
+{"ts": "2026-12-30T12:25:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 84 ms", "trace_id": "238eaf4a1b90", "line_no": 241}
+{"ts": "2026-12-30T12:27:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 45 ms", "trace_id": "a1d0098c13ab", "line_no": 242}
+{"ts": "2026-12-30T12:29:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 79 ms", "trace_id": "37076492acb4", "line_no": 243}
+{"ts": "2026-12-30T12:31:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "16aa0dac9f28", "line_no": 244}
+{"ts": "2026-12-30T12:33:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "c832497c640f", "line_no": 245}
+{"ts": "2026-12-30T12:34:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 100 ms", "trace_id": "543593065d60", "line_no": 246}
+{"ts": "2026-12-30T12:35:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 11 ms", "trace_id": "9b346c683137", "line_no": 247}
+{"ts": "2026-12-30T12:35:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 73 ms", "trace_id": "ce46559dc95e", "line_no": 248}
+{"ts": "2026-12-30T12:38:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 55 ms", "trace_id": "ab68b9c48c7c", "line_no": 249}
+{"ts": "2026-12-30T12:39:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 95 ms", "trace_id": "1155aca76387", "line_no": 250}
+{"ts": "2026-12-30T12:41:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 108 ms", "trace_id": "cc1bd9fb98fe", "line_no": 251}
+{"ts": "2026-12-30T12:43:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "c8e2aabcce98", "line_no": 252}
+{"ts": "2026-12-30T12:45:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 26 ms", "trace_id": "5c8ca8691734", "line_no": 253}
+{"ts": "2026-12-30T12:47:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "6524b5347f91", "line_no": 254}
+{"ts": "2026-12-30T12:48:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 86 ms", "trace_id": "a8e0dd8137c0", "line_no": 255}
+{"ts": "2026-12-30T12:50:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 28 ms", "trace_id": "4a2b93c565e7", "line_no": 256}
+{"ts": "2026-12-30T12:52:21Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "Slow call to config-service took 1345 ms", "trace_id": null, "line_no": 257}
+{"ts": "2026-12-30T12:52:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 94 ms", "trace_id": "51f9817a453a", "line_no": 258}
+{"ts": "2026-12-30T12:54:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "43e0f1f7f9d2", "line_no": 259}
+{"ts": "2026-12-30T12:56:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 44 ms", "trace_id": "aa9bf658bd3f", "line_no": 260}
+{"ts": "2026-12-30T12:58:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 80 ms", "trace_id": "15deab1166a7", "line_no": 261}
+{"ts": "2026-12-30T13:00:56Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 78 ms", "trace_id": "ab718bfc98ec", "line_no": 262}
+{"ts": "2026-12-30T13:03:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 49 ms", "trace_id": "6384e0ce7207", "line_no": 263}
+{"ts": "2026-12-30T13:04:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 71 ms", "trace_id": "43ea1b6a07a4", "line_no": 264}
+{"ts": "2026-12-30T13:05:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 32 ms", "trace_id": "fabf6d97d1ea", "line_no": 265}
+{"ts": "2026-12-30T13:07:06Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 30 ms", "trace_id": "91c26246d7aa", "line_no": 266}
+{"ts": "2026-12-30T13:08:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 15 ms", "trace_id": "288eff0a07dd", "line_no": 267}
+{"ts": "2026-12-30T13:09:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 49 ms", "trace_id": "e4e824afaab4", "line_no": 268}
+{"ts": "2026-12-30T13:11:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 23 ms", "trace_id": "3c02b241d485", "line_no": 269}
+{"ts": "2026-12-30T13:12:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 46 ms", "trace_id": "28794da4d455", "line_no": 270}
+{"ts": "2026-12-30T13:14:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "9cd0068691f9", "line_no": 271}
+{"ts": "2026-12-30T13:15:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 86 ms", "trace_id": "5e625dd8db6d", "line_no": 272}
+{"ts": "2026-12-30T13:17:37Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 52 ms", "trace_id": "727d44b1ae23", "line_no": 273}
+{"ts": "2026-12-30T13:19:27Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 33 ms", "trace_id": "e8b946cd3a97", "line_no": 274}
+{"ts": "2026-12-30T13:21:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 47 ms", "trace_id": "1a135a1ed7c5", "line_no": 275}
+{"ts": "2026-12-30T13:21:56Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "7f803e59a166", "line_no": 276}
+{"ts": "2026-12-30T13:23:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 42 ms", "trace_id": "e786f1b1b330", "line_no": 277}
+{"ts": "2026-12-30T13:24:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 50 ms", "trace_id": "df70db1a81b8", "line_no": 278}
+{"ts": "2026-12-30T13:25:27Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 49 ms", "trace_id": "dba35942616a", "line_no": 279}
+{"ts": "2026-12-30T13:27:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 19 ms", "trace_id": "797867e61cb2", "line_no": 280}
+{"ts": "2026-12-30T13:29:43Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 48 ms", "trace_id": "9da294fa3a61", "line_no": 281}
+{"ts": "2026-12-30T13:30:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 46 ms", "trace_id": "779a3a3c53d6", "line_no": 282}
+{"ts": "2026-12-30T13:32:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 52 ms", "trace_id": "a7b2d92160d3", "line_no": 283}
+{"ts": "2026-12-30T13:33:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 29 ms", "trace_id": "65f22887e26c", "line_no": 284}
+{"ts": "2026-12-30T13:34:48Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 82 ms", "trace_id": "9f05e63b6237", "line_no": 285}
+{"ts": "2026-12-30T13:36:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 42 ms", "trace_id": "74af083428d5", "line_no": 286}
+{"ts": "2026-12-30T13:36:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 44 ms", "trace_id": "e159f8ed7a39", "line_no": 287}
+{"ts": "2026-12-30T13:38:50Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 42 ms", "trace_id": "4eec3eec2235", "line_no": 288}
+{"ts": "2026-12-30T13:39:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 47 ms", "trace_id": "0e06e17b942a", "line_no": 289}
+{"ts": "2026-12-30T13:41:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 73 ms", "trace_id": "b1ce86e3e2c7", "line_no": 290}
+{"ts": "2026-12-30T13:43:29Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 84 ms", "trace_id": "35d9a4c01616", "line_no": 291}
+{"ts": "2026-12-30T13:44:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "bfddddfe0004", "line_no": 292}
+{"ts": "2026-12-30T13:45:46Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "GC pause of 290 ms", "trace_id": null, "line_no": 293}
+{"ts": "2026-12-30T13:45:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 48 ms", "trace_id": "4f5401912eec", "line_no": 294}
+{"ts": "2026-12-30T13:48:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 118 ms", "trace_id": "d22f7d5cdd5f", "line_no": 295}
+{"ts": "2026-12-30T13:49:09Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "b802377b686e", "line_no": 296}
+{"ts": "2026-12-30T13:50:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 39 ms", "trace_id": "2a9da0e2ecd4", "line_no": 297}
+{"ts": "2026-12-30T13:51:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 49 ms", "trace_id": "aa62068b2ac9", "line_no": 298}
+{"ts": "2026-12-30T13:53:06Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "2543c6258524", "line_no": 299}
+{"ts": "2026-12-30T13:54:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "5e68434fe59f", "line_no": 300}
+{"ts": "2026-12-30T13:55:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 20 ms", "trace_id": "03852c0643ff", "line_no": 301}
+{"ts": "2026-12-30T13:56:45Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 14 ms", "trace_id": "f062bcbf4fd4", "line_no": 302}
+{"ts": "2026-12-30T13:58:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 17 ms", "trace_id": "15550b8bf9ba", "line_no": 303}
+{"ts": "2026-12-30T13:59:44Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 25 ms", "trace_id": "54c0ba2538e2", "line_no": 304}
+{"ts": "2026-12-30T14:02:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 44 ms", "trace_id": "4b9eb6e9b362", "line_no": 305}
+{"ts": "2026-12-30T14:03:44Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 119 ms", "trace_id": "e942edc52db5", "line_no": 306}
+{"ts": "2026-12-30T14:05:44Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "798f813f031b", "line_no": 307}
+{"ts": "2026-12-30T14:07:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 80 ms", "trace_id": "9bcab8e39534", "line_no": 308}
+{"ts": "2026-12-30T14:08:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 74 ms", "trace_id": "49acf69d9f83", "line_no": 309}
+{"ts": "2026-12-30T14:09:29Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 78 ms", "trace_id": "2573405a1b5b", "line_no": 310}
+{"ts": "2026-12-30T14:10:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 19 ms", "trace_id": "feb32ed9baac", "line_no": 311}
+{"ts": "2026-12-30T14:11:13Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 114 ms", "trace_id": "586f536031ff", "line_no": 312}
+{"ts": "2026-12-30T14:13:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 65 ms", "trace_id": "78cf6ae35396", "line_no": 313}
+{"ts": "2026-12-30T14:14:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 25 ms", "trace_id": "6bac98887d87", "line_no": 314}
+{"ts": "2026-12-30T14:15:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 106 ms", "trace_id": "04dcb2567cfb", "line_no": 315}
+{"ts": "2026-12-30T14:16:58Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 95 ms", "trace_id": "63073ee42d0c", "line_no": 316}
+{"ts": "2026-12-30T14:18:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "08ab5744cade", "line_no": 317}
+{"ts": "2026-12-30T14:19:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 50 ms", "trace_id": "52d0e98e5860", "line_no": 318}
+{"ts": "2026-12-30T14:20:03Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 12 ms", "trace_id": "820ab17b3a49", "line_no": 319}
+{"ts": "2026-12-30T14:21:48Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "f5fc965771e8", "line_no": 320}
+{"ts": "2026-12-30T14:23:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 25 ms", "trace_id": "6c23fe608e7b", "line_no": 321}
+{"ts": "2026-12-30T14:24:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 44 ms", "trace_id": "f322adf60b3f", "line_no": 322}
+{"ts": "2026-12-30T14:25:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 60 ms", "trace_id": "83dd3ccd3d23", "line_no": 323}
+{"ts": "2026-12-30T14:27:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 63 ms", "trace_id": "a75d911d6a7b", "line_no": 324}
+{"ts": "2026-12-30T14:28:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 60 ms", "trace_id": "55720ed554f6", "line_no": 325}
+{"ts": "2026-12-30T14:30:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 103 ms", "trace_id": "4a55a675af34", "line_no": 326}
+{"ts": "2026-12-30T14:32:51Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 45 ms", "trace_id": "f0c96b0870a4", "line_no": 327}
+{"ts": "2026-12-30T14:34:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 68 ms", "trace_id": "ea45ad0cfe79", "line_no": 328}
+{"ts": "2026-12-30T14:36:23Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 120 ms", "trace_id": "865e29e5ae55", "line_no": 329}
+{"ts": "2026-12-30T14:37:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 42 ms", "trace_id": "8aa15bd395cf", "line_no": 330}
+{"ts": "2026-12-30T14:39:20Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 88 ms", "trace_id": "08c33fbbaf0f", "line_no": 331}
+{"ts": "2026-12-30T14:41:07Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 30 ms", "trace_id": "ded016e41c41", "line_no": 332}
+{"ts": "2026-12-30T14:41:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 105 ms", "trace_id": "d1ba37d4cba0", "line_no": 333}
+{"ts": "2026-12-30T14:43:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 31 ms", "trace_id": "71ab39e89546", "line_no": 334}
+{"ts": "2026-12-30T14:45:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "fcc7b5598591", "line_no": 335}
+{"ts": "2026-12-30T14:46:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "a70fce60bbfe", "line_no": 336}
+{"ts": "2026-12-30T14:47:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 50 ms", "trace_id": "edbaef0a6e28", "line_no": 337}
+{"ts": "2026-12-30T14:49:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 109 ms", "trace_id": "9b6ec4b4487a", "line_no": 338}
+{"ts": "2026-12-30T14:50:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 45 ms", "trace_id": "b0a7e25cf659", "line_no": 339}
+{"ts": "2026-12-30T14:51:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 45 ms", "trace_id": "ad2d9ae81973", "line_no": 340}
+{"ts": "2026-12-30T14:52:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 341}
+{"ts": "2026-12-30T14:53:13Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 99 ms", "trace_id": "5be024682af6", "line_no": 342}
+{"ts": "2026-12-30T14:54:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 106 ms", "trace_id": "85d8dc506ea0", "line_no": 343}
+{"ts": "2026-12-30T14:55:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "9fdf6b9a578c", "line_no": 344}
+{"ts": "2026-12-30T14:57:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 92 ms", "trace_id": "20d591887db7", "line_no": 345}
+{"ts": "2026-12-30T14:59:41Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 22 ms", "trace_id": "10fd539e013b", "line_no": 346}
+{"ts": "2026-12-30T15:00:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 52 ms", "trace_id": "e842ab5854b3", "line_no": 347}
+{"ts": "2026-12-30T15:02:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 51 ms", "trace_id": "20408eb63720", "line_no": 348}
+{"ts": "2026-12-30T15:03:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 48 ms", "trace_id": "793fd9bfca58", "line_no": 349}
+{"ts": "2026-12-30T15:05:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 13 ms", "trace_id": "e11503af4129", "line_no": 350}
+{"ts": "2026-12-30T15:07:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 113 ms", "trace_id": "a0e5a28a13f2", "line_no": 351}
+{"ts": "2026-12-30T15:09:48Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 120 ms", "trace_id": "230cacf94af6", "line_no": 352}
+{"ts": "2026-12-30T15:11:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 119 ms", "trace_id": "e69afa915162", "line_no": 353}
+{"ts": "2026-12-30T15:12:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 29 ms", "trace_id": "548841ebb9d4", "line_no": 354}
+{"ts": "2026-12-30T15:13:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 39 ms", "trace_id": "d2040f0f5bfc", "line_no": 355}
+{"ts": "2026-12-30T15:15:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 88 ms", "trace_id": "e463762c7a0f", "line_no": 356}
+{"ts": "2026-12-30T15:16:58Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 113 ms", "trace_id": "83710950d9f4", "line_no": 357}
+{"ts": "2026-12-30T15:17:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 53 ms", "trace_id": "515cea00e509", "line_no": 358}
+{"ts": "2026-12-30T15:19:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 51 ms", "trace_id": "9c18ce0c01d8", "line_no": 359}
+{"ts": "2026-12-30T15:21:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 38 ms", "trace_id": "fcfdd1fc9a58", "line_no": 360}
+{"ts": "2026-12-30T15:22:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 78 ms", "trace_id": "9e5d8f26dd12", "line_no": 361}
+{"ts": "2026-12-30T15:23:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 115 ms", "trace_id": "f13782268f49", "line_no": 362}
+{"ts": "2026-12-30T15:24:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 12 ms", "trace_id": "7bd753e2ff73", "line_no": 363}
+{"ts": "2026-12-30T15:25:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 90 ms", "trace_id": "5b7b504fcd05", "line_no": 364}
+{"ts": "2026-12-30T15:26:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 64 ms", "trace_id": "30df4f8a69f3", "line_no": 365}
+{"ts": "2026-12-30T15:28:20Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 18 ms", "trace_id": "ead532c28e41", "line_no": 366}
+{"ts": "2026-12-30T15:29:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "c1dbd178e35a", "line_no": 367}
+{"ts": "2026-12-30T15:31:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 23 ms", "trace_id": "63d71868a344", "line_no": 368}
+{"ts": "2026-12-30T15:32:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 92 ms", "trace_id": "127a1f5f1b78", "line_no": 369}
+{"ts": "2026-12-30T15:34:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 78 ms", "trace_id": "d26d391a1bf4", "line_no": 370}
+{"ts": "2026-12-30T15:36:51Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 29 ms", "trace_id": "ea146e8168d2", "line_no": 371}
+{"ts": "2026-12-30T15:38:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 41 ms", "trace_id": "c5bad1fa286b", "line_no": 372}
+{"ts": "2026-12-30T15:39:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 117 ms", "trace_id": "a1a1c0acf407", "line_no": 373}
+{"ts": "2026-12-30T15:41:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "8ffe7b0c8902", "line_no": 374}
+{"ts": "2026-12-30T15:43:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 119 ms", "trace_id": "06e48fc67e57", "line_no": 375}
+{"ts": "2026-12-30T15:45:14Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "85d127d75a0e", "line_no": 376}
+{"ts": "2026-12-30T15:47:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 53 ms", "trace_id": "07ce94e46da8", "line_no": 377}
+{"ts": "2026-12-30T15:49:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 111 ms", "trace_id": "8d3cba4b3363", "line_no": 378}
+{"ts": "2026-12-30T15:50:56Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 23 ms", "trace_id": "7c51e32be447", "line_no": 379}
+{"ts": "2026-12-30T15:52:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 82 ms", "trace_id": "6ef6e66b919d", "line_no": 380}
+{"ts": "2026-12-30T15:52:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 84 ms", "trace_id": "27bee41a0e3d", "line_no": 381}
+{"ts": "2026-12-30T15:54:16Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 14 ms", "trace_id": "24a7229a2a0c", "line_no": 382}
+{"ts": "2026-12-30T15:56:20Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 36 ms", "trace_id": "2fcfaffef5bb", "line_no": 383}
+{"ts": "2026-12-30T15:57:35Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 11 ms", "trace_id": "a97f24c6744a", "line_no": 384}
+{"ts": "2026-12-30T15:59:22Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 115 ms", "trace_id": "bc650f4c509c", "line_no": 385}
+{"ts": "2026-12-30T16:00:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 14 ms", "trace_id": "98df9936e25d", "line_no": 386}
+{"ts": "2026-12-30T16:01:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Metrics flushed: 193 series", "trace_id": null, "line_no": 387}
+{"ts": "2026-12-30T16:02:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 28 ms", "trace_id": "6378487d3505", "line_no": 388}
+{"ts": "2026-12-30T16:04:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "d5566584f211", "line_no": 389}
+{"ts": "2026-12-30T16:06:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 64 ms", "trace_id": "e43a91fc8f69", "line_no": 390}
+{"ts": "2026-12-30T16:07:09Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 35 ms", "trace_id": "8eb5e79bba18", "line_no": 391}
+{"ts": "2026-12-30T16:09:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 42 ms", "trace_id": "a0b2e04b439e", "line_no": 392}
+{"ts": "2026-12-30T16:10:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 47 ms", "trace_id": "7fed31442a28", "line_no": 393}
+{"ts": "2026-12-30T16:11:50Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 101 ms", "trace_id": "c74af87d36ab", "line_no": 394}
+{"ts": "2026-12-30T16:13:01Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "243815bee2e1", "line_no": 395}
+{"ts": "2026-12-30T16:14:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 60 ms", "trace_id": "e8f0ca898324", "line_no": 396}
+{"ts": "2026-12-30T16:15:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 15 ms", "trace_id": "f743939eb2e7", "line_no": 397}
+{"ts": "2026-12-30T16:16:35Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 51 ms", "trace_id": "be2a9de999a8", "line_no": 398}
+{"ts": "2026-12-30T16:17:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 21 ms", "trace_id": "c78456cd980f", "line_no": 399}
+{"ts": "2026-12-30T16:18:24Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 43 ms", "trace_id": "4e78833bed18", "line_no": 400}
+{"ts": "2026-12-30T16:20:02Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 87 ms", "trace_id": "d79346025b45", "line_no": 401}
+{"ts": "2026-12-30T16:21:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 18 ms", "trace_id": "0338148f4cf5", "line_no": 402}
+{"ts": "2026-12-30T16:23:19Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 17 ms", "trace_id": "706d04ae6351", "line_no": 403}
+{"ts": "2026-12-30T16:24:13Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 32 ms", "trace_id": "323b05e4bfc4", "line_no": 404}
+{"ts": "2026-12-30T16:26:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 45 ms", "trace_id": "1c52cb6fe348", "line_no": 405}
+{"ts": "2026-12-30T16:27:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 33 ms", "trace_id": "3aa999718451", "line_no": 406}
+{"ts": "2026-12-30T16:28:59Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 93 ms", "trace_id": "5374f6fee2ab", "line_no": 407}
+{"ts": "2026-12-30T16:30:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 103 ms", "trace_id": "fc16d2fc1f31", "line_no": 408}
+{"ts": "2026-12-30T16:32:08Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 106 ms", "trace_id": "71776b6c6ee5", "line_no": 409}
+{"ts": "2026-12-30T16:32:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 96 ms", "trace_id": "a6503f9110da", "line_no": 410}
+{"ts": "2026-12-30T16:33:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "0bde84b09b48", "line_no": 411}
+{"ts": "2026-12-30T16:35:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 56 ms", "trace_id": "5537c6052f63", "line_no": 412}
+{"ts": "2026-12-30T16:35:58Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 87 ms", "trace_id": "b43522fe7e75", "line_no": 413}
+{"ts": "2026-12-30T16:37:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 117 ms", "trace_id": "ecce9c997aeb", "line_no": 414}
+{"ts": "2026-12-30T16:39:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 22 ms", "trace_id": "e9926d78fd02", "line_no": 415}
+{"ts": "2026-12-30T16:40:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 71 ms", "trace_id": "1ce5dda9423b", "line_no": 416}
+{"ts": "2026-12-30T16:41:40Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 93 ms", "trace_id": "523d41e891e0", "line_no": 417}
+{"ts": "2026-12-30T16:43:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 71 ms", "trace_id": "4306a6088ffc", "line_no": 418}
+{"ts": "2026-12-30T16:45:20Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 85 ms", "trace_id": "e7252d18aa4e", "line_no": 419}
+{"ts": "2026-12-30T16:46:26Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 96 ms", "trace_id": "22c8236a5052", "line_no": 420}
+{"ts": "2026-12-30T16:48:27Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 82 ms", "trace_id": "87e31830d069", "line_no": 421}
+{"ts": "2026-12-30T16:50:37Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 69 ms", "trace_id": "cf6f651e3bb1", "line_no": 422}
+{"ts": "2026-12-30T16:52:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 59 ms", "trace_id": "cee2b8590860", "line_no": 423}
+{"ts": "2026-12-30T16:53:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 106 ms", "trace_id": "f49cf771978f", "line_no": 424}
+{"ts": "2026-12-30T16:53:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Metrics flushed: 253 series", "trace_id": null, "line_no": 425}
+{"ts": "2026-12-30T16:55:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 29 ms", "trace_id": "1c05cb698038", "line_no": 426}
+{"ts": "2026-12-30T16:57:04Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "09b9adb8b4bb", "line_no": 427}
+{"ts": "2026-12-30T16:57:44Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 42 ms", "trace_id": "4dcfa6a13a78", "line_no": 428}
+{"ts": "2026-12-30T16:59:30Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 34 ms", "trace_id": "01ff62067e41", "line_no": 429}
+{"ts": "2026-12-30T17:00:25Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 52 ms", "trace_id": "e8e815f92c91", "line_no": 430}
+{"ts": "2026-12-30T17:02:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 104 ms", "trace_id": "ce83fcbe2076", "line_no": 431}
+{"ts": "2026-12-30T17:04:05Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 50 ms", "trace_id": "43b156044ead", "line_no": 432}
+{"ts": "2026-12-30T17:05:07Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 107 ms", "trace_id": "ef6f5731be41", "line_no": 433}
+{"ts": "2026-12-30T17:06:51Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 94 ms", "trace_id": "34859c14a527", "line_no": 434}
+{"ts": "2026-12-30T17:08:17Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 76 ms", "trace_id": "b5b3df8a79a2", "line_no": 435}
+{"ts": "2026-12-30T17:10:15Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 50 ms", "trace_id": "a20f0613683a", "line_no": 436}
+{"ts": "2026-12-30T17:11:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "23298327ea43", "line_no": 437}
+{"ts": "2026-12-30T17:13:12Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 89 ms", "trace_id": "e0e832072d81", "line_no": 438}
+{"ts": "2026-12-30T17:14:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 97 ms", "trace_id": "7313f3fee06b", "line_no": 439}
+{"ts": "2026-12-30T17:17:01Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 37 ms", "trace_id": "abf3208ca0b6", "line_no": 440}
+{"ts": "2026-12-30T17:18:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 10 ms", "trace_id": "9ef6010b678f", "line_no": 441}
+{"ts": "2026-12-30T17:20:41Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 77 ms", "trace_id": "e68881f94854", "line_no": 442}
+{"ts": "2026-12-30T17:22:48Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 58 ms", "trace_id": "8ac5813c6705", "line_no": 443}
+{"ts": "2026-12-30T17:24:58Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 83 ms", "trace_id": "23701450db38", "line_no": 444}
+{"ts": "2026-12-30T17:26:21Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 445}
+{"ts": "2026-12-30T17:26:31Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 43 ms", "trace_id": "81ace9024e51", "line_no": 446}
+{"ts": "2026-12-30T17:27:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 46 ms", "trace_id": "8c7dc27f2fab", "line_no": 447}
+{"ts": "2026-12-30T17:29:43Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 39 ms", "trace_id": "e7630578d141", "line_no": 448}
+{"ts": "2026-12-30T17:30:49Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 117 ms", "trace_id": "ce90b9c0e16e", "line_no": 449}
+{"ts": "2026-12-30T17:32:18Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 48 ms", "trace_id": "5d623634dc8c", "line_no": 450}
+{"ts": "2026-12-30T17:33:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 58 ms", "trace_id": "9a9d8fdd2cda", "line_no": 451}
+{"ts": "2026-12-30T17:35:11Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 49 ms", "trace_id": "f0b563145834", "line_no": 452}
+{"ts": "2026-12-30T17:36:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 51 ms", "trace_id": "723bfabd09df", "line_no": 453}
+{"ts": "2026-12-30T17:38:52Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 91 ms", "trace_id": "3152bbe72a6f", "line_no": 454}
+{"ts": "2026-12-30T17:40:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 10 ms", "trace_id": "6cd823e75d4b", "line_no": 455}
+{"ts": "2026-12-30T17:41:33Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 37 ms", "trace_id": "bb6128795cb6", "line_no": 456}
+{"ts": "2026-12-30T17:43:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 42 ms", "trace_id": "975266c9b089", "line_no": 457}
+{"ts": "2026-12-30T17:44:47Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 37 ms", "trace_id": "2d1935e7c505", "line_no": 458}
+{"ts": "2026-12-30T17:46:46Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 75 ms", "trace_id": "7a05b4865b1a", "line_no": 459}
+{"ts": "2026-12-30T17:47:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 51 ms", "trace_id": "2d7d962cd14b", "line_no": 460}
+{"ts": "2026-12-30T17:49:21Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 27 ms", "trace_id": "b2c578c540ac", "line_no": 461}
+{"ts": "2026-12-30T17:51:10Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 110 ms", "trace_id": "31d434a89999", "line_no": 462}
+{"ts": "2026-12-30T17:52:38Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 25 ms", "trace_id": "69daf08f2638", "line_no": 463}
+{"ts": "2026-12-30T17:54:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 50 ms", "trace_id": "383c86ebcc28", "line_no": 464}
+{"ts": "2026-12-30T17:55:31Z", "service": "api-gateway", "version": "6.0.1", "level": "WARN", "message": "GC pause of 232 ms", "trace_id": null, "line_no": 465}
+{"ts": "2026-12-30T17:56:00Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 77 ms", "trace_id": "19313be1230f", "line_no": 466}
+{"ts": "2026-12-30T17:57:58Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 17 ms", "trace_id": "cbab284788dd", "line_no": 467}
+{"ts": "2026-12-30T17:59:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 40 ms", "trace_id": "c9128bf42d9e", "line_no": 468}
+{"ts": "2026-12-30T18:01:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 49 ms", "trace_id": "8877c1cb8632", "line_no": 469}
+{"ts": "2026-12-30T18:02:34Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 26 ms", "trace_id": "656fa611b74b", "line_no": 470}
+{"ts": "2026-12-30T18:04:35Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 24 ms", "trace_id": "d915cd1a9bc2", "line_no": 471}
+{"ts": "2026-12-30T18:06:32Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 45 ms", "trace_id": "a27525ab3a65", "line_no": 472}
+{"ts": "2026-12-30T18:07:36Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 72 ms", "trace_id": "432d48dc1955", "line_no": 473}
+{"ts": "2026-12-30T18:08:45Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 110 ms", "trace_id": "8c18e0b6ef10", "line_no": 474}
+{"ts": "2026-12-30T18:10:42Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 16 ms", "trace_id": "046ed710abd8", "line_no": 475}
+{"ts": "2026-12-30T18:12:54Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 114 ms", "trace_id": "2451f50f9777", "line_no": 476}
+{"ts": "2026-12-30T18:13:55Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 55 ms", "trace_id": "02ae06719abc", "line_no": 477}
+{"ts": "2026-12-30T18:14:53Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 94 ms", "trace_id": "145b928988e1", "line_no": 478}
+{"ts": "2026-12-30T18:16:57Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "POST /api/v1/orders 201 in 74 ms", "trace_id": "ed0dd99bfd2d", "line_no": 479}
+{"ts": "2026-12-30T18:18:39Z", "service": "api-gateway", "version": "6.0.1", "level": "INFO", "message": "GET /api/v1/products 200 in 36 ms", "trace_id": "bb74cfaf0149", "line_no": 480}
+{"ts": "2026-12-30T18:20:10Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 46 ms", "trace_id": "a4891de1b1db", "line_no": 481}
+{"ts": "2026-12-30T18:20:20Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "Config 6.0.2 loaded", "trace_id": null, "line_no": 482}
+{"ts": "2026-12-30T18:21:10Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: many clients over their limit", "trace_id": null, "line_no": 483}
+{"ts": "2026-12-30T18:21:16Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 54 ms", "trace_id": "ff3e1ae3609e", "line_no": 484}
+{"ts": "2026-12-30T18:21:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ca4f7b3fde94", "line_no": 485}
+{"ts": "2026-12-30T18:21:36Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "534bc140a5da", "line_no": 486}
+{"ts": "2026-12-30T18:21:43Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2ea2bbaa7df1", "line_no": 487}
+{"ts": "2026-12-30T18:21:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "68168136bbe1", "line_no": 488}
+{"ts": "2026-12-30T18:21:52Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0360260593d0", "line_no": 489}
+{"ts": "2026-12-30T18:21:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "52743dc01dff", "line_no": 490}
+{"ts": "2026-12-30T18:22:00Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 46 clients over their limit", "trace_id": null, "line_no": 491}
+{"ts": "2026-12-30T18:22:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b6a376ddc657", "line_no": 492}
+{"ts": "2026-12-30T18:22:06Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "76f553a20b03", "line_no": 493}
+{"ts": "2026-12-30T18:22:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4f57544e0a04", "line_no": 494}
+{"ts": "2026-12-30T18:22:17Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "23194caeded9", "line_no": 495}
+{"ts": "2026-12-30T18:22:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ccf134683220", "line_no": 496}
+{"ts": "2026-12-30T18:22:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a80038adcb20", "line_no": 497}
+{"ts": "2026-12-30T18:22:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "53a034bc87c5", "line_no": 498}
+{"ts": "2026-12-30T18:22:38Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ceeb20375e03", "line_no": 499}
+{"ts": "2026-12-30T18:22:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1c29493c3a5b", "line_no": 500}
+{"ts": "2026-12-30T18:22:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "743f2a97800e", "line_no": 501}
+{"ts": "2026-12-30T18:22:53Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "40059e154dd6", "line_no": 502}
+{"ts": "2026-12-30T18:22:56Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a6dabc5c4dba", "line_no": 503}
+{"ts": "2026-12-30T18:23:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "bbf516c2b846", "line_no": 504}
+{"ts": "2026-12-30T18:23:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f63d0ef8c492", "line_no": 505}
+{"ts": "2026-12-30T18:23:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8ffcce0699bb", "line_no": 506}
+{"ts": "2026-12-30T18:23:18Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a41cd9c5c98c", "line_no": 507}
+{"ts": "2026-12-30T18:23:23Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 33 ms", "trace_id": "f5f75003d70d", "line_no": 508}
+{"ts": "2026-12-30T18:23:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b266515f5907", "line_no": 509}
+{"ts": "2026-12-30T18:23:28Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "6dc107d587e5", "line_no": 510}
+{"ts": "2026-12-30T18:23:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f313686735d2", "line_no": 511}
+{"ts": "2026-12-30T18:23:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5bf0242eca04", "line_no": 512}
+{"ts": "2026-12-30T18:23:43Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7fcf26071272", "line_no": 513}
+{"ts": "2026-12-30T18:23:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a686c20218a4", "line_no": 514}
+{"ts": "2026-12-30T18:23:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4ce63ca685b8", "line_no": 515}
+{"ts": "2026-12-30T18:23:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "578fe9c89c6a", "line_no": 516}
+{"ts": "2026-12-30T18:24:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a77965bfd773", "line_no": 517}
+{"ts": "2026-12-30T18:24:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e0c0c386146b", "line_no": 518}
+{"ts": "2026-12-30T18:24:17Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3d167d61adac", "line_no": 519}
+{"ts": "2026-12-30T18:24:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f8dd47a71963", "line_no": 520}
+{"ts": "2026-12-30T18:24:28Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "afeceb56f23d", "line_no": 521}
+{"ts": "2026-12-30T18:24:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a57fad1752e2", "line_no": 522}
+{"ts": "2026-12-30T18:24:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "aa1518d46451", "line_no": 523}
+{"ts": "2026-12-30T18:24:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "201b59b2e915", "line_no": 524}
+{"ts": "2026-12-30T18:24:46Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a762e0f3eb8f", "line_no": 525}
+{"ts": "2026-12-30T18:24:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d790a5a695ba", "line_no": 526}
+{"ts": "2026-12-30T18:24:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "177cfa82ab82", "line_no": 527}
+{"ts": "2026-12-30T18:24:58Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 40 ms", "trace_id": "d1943c91171b", "line_no": 528}
+{"ts": "2026-12-30T18:25:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "96df52d94e3e", "line_no": 529}
+{"ts": "2026-12-30T18:25:06Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "67ac1fb9dcae", "line_no": 530}
+{"ts": "2026-12-30T18:25:10Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9f560948fb9a", "line_no": 531}
+{"ts": "2026-12-30T18:25:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c139eb6ada8d", "line_no": 532}
+{"ts": "2026-12-30T18:25:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c789482f9d26", "line_no": 533}
+{"ts": "2026-12-30T18:25:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "97edfe1295fa", "line_no": 534}
+{"ts": "2026-12-30T18:25:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "dd8becabdee4", "line_no": 535}
+{"ts": "2026-12-30T18:25:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8aa21ca0a6bf", "line_no": 536}
+{"ts": "2026-12-30T18:25:41Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0dd8ffd0f079", "line_no": 537}
+{"ts": "2026-12-30T18:25:44Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 120 clients over their limit", "trace_id": null, "line_no": 538}
+{"ts": "2026-12-30T18:25:46Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1419717b9d2b", "line_no": 539}
+{"ts": "2026-12-30T18:25:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c7c2a191e7ca", "line_no": 540}
+{"ts": "2026-12-30T18:25:57Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 541}
+{"ts": "2026-12-30T18:25:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "44908d7fcd40", "line_no": 542}
+{"ts": "2026-12-30T18:26:03Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "eeeb7eae8751", "line_no": 543}
+{"ts": "2026-12-30T18:26:09Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "be395e718224", "line_no": 544}
+{"ts": "2026-12-30T18:26:15Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a50325c114f8", "line_no": 545}
+{"ts": "2026-12-30T18:26:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "98af1f64cc11", "line_no": 546}
+{"ts": "2026-12-30T18:26:26Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "331c53e4899b", "line_no": 547}
+{"ts": "2026-12-30T18:26:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "00775881f994", "line_no": 548}
+{"ts": "2026-12-30T18:26:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b4a3f0b71c71", "line_no": 549}
+{"ts": "2026-12-30T18:26:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "917c52368a4a", "line_no": 550}
+{"ts": "2026-12-30T18:26:43Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "11ea3e621a7d", "line_no": 551}
+{"ts": "2026-12-30T18:26:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4355a13900ff", "line_no": 552}
+{"ts": "2026-12-30T18:26:52Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "aad3ece752d5", "line_no": 553}
+{"ts": "2026-12-30T18:26:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "61de730bb573", "line_no": 554}
+{"ts": "2026-12-30T18:26:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "39340b567cc5", "line_no": 555}
+{"ts": "2026-12-30T18:27:01Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 26 ms", "trace_id": "8a70fd32ee5a", "line_no": 556}
+{"ts": "2026-12-30T18:27:03Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7544ede47380", "line_no": 557}
+{"ts": "2026-12-30T18:27:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7463d98dc48a", "line_no": 558}
+{"ts": "2026-12-30T18:27:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "67702bc097b7", "line_no": 559}
+{"ts": "2026-12-30T18:27:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ea13443035bd", "line_no": 560}
+{"ts": "2026-12-30T18:27:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "fa5f5feb03ae", "line_no": 561}
+{"ts": "2026-12-30T18:27:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9411e19e22f6", "line_no": 562}
+{"ts": "2026-12-30T18:27:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4cd9eff8058d", "line_no": 563}
+{"ts": "2026-12-30T18:27:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e9a2bf305c38", "line_no": 564}
+{"ts": "2026-12-30T18:27:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2f6b3cb64be6", "line_no": 565}
+{"ts": "2026-12-30T18:27:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "763d958b3e05", "line_no": 566}
+{"ts": "2026-12-30T18:27:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "cbdc8d074270", "line_no": 567}
+{"ts": "2026-12-30T18:27:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e0f51a97e709", "line_no": 568}
+{"ts": "2026-12-30T18:28:00Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e992c25f6da0", "line_no": 569}
+{"ts": "2026-12-30T18:28:02Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 67 ms", "trace_id": "9f6d2e8c4e6d", "line_no": 570}
+{"ts": "2026-12-30T18:28:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d8f41e569a20", "line_no": 571}
+{"ts": "2026-12-30T18:28:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3a6e7d5a9fef", "line_no": 572}
+{"ts": "2026-12-30T18:28:14Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ae5fb7103315", "line_no": 573}
+{"ts": "2026-12-30T18:28:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "be1fcd8c46d3", "line_no": 574}
+{"ts": "2026-12-30T18:28:26Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5cdd31897489", "line_no": 575}
+{"ts": "2026-12-30T18:28:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "08be86a99cc1", "line_no": 576}
+{"ts": "2026-12-30T18:28:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "59cfc7367eb3", "line_no": 577}
+{"ts": "2026-12-30T18:28:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "72e193af25a2", "line_no": 578}
+{"ts": "2026-12-30T18:28:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "020ccdb16c99", "line_no": 579}
+{"ts": "2026-12-30T18:28:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "667e0245a713", "line_no": 580}
+{"ts": "2026-12-30T18:28:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "001da4f43b94", "line_no": 581}
+{"ts": "2026-12-30T18:28:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f0345b62dc0b", "line_no": 582}
+{"ts": "2026-12-30T18:29:04Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c82916bb06ec", "line_no": 583}
+{"ts": "2026-12-30T18:29:10Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5efe1eecdecd", "line_no": 584}
+{"ts": "2026-12-30T18:29:14Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5abf4c2674d1", "line_no": 585}
+{"ts": "2026-12-30T18:29:15Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 128 clients over their limit", "trace_id": null, "line_no": 586}
+{"ts": "2026-12-30T18:29:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "871383db6599", "line_no": 587}
+{"ts": "2026-12-30T18:29:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4c4c53b1941e", "line_no": 588}
+{"ts": "2026-12-30T18:29:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "884bfc54f820", "line_no": 589}
+{"ts": "2026-12-30T18:29:34Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 18 ms", "trace_id": "3c486c04d8fe", "line_no": 590}
+{"ts": "2026-12-30T18:29:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4f31539d6421", "line_no": 591}
+{"ts": "2026-12-30T18:29:46Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a6447a88301f", "line_no": 592}
+{"ts": "2026-12-30T18:29:50Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b251e038a57f", "line_no": 593}
+{"ts": "2026-12-30T18:29:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9cf71d608a3d", "line_no": 594}
+{"ts": "2026-12-30T18:30:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e512dc1b45d2", "line_no": 595}
+{"ts": "2026-12-30T18:30:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0e52e1d81ab7", "line_no": 596}
+{"ts": "2026-12-30T18:30:10Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c9ec7a32d644", "line_no": 597}
+{"ts": "2026-12-30T18:30:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8f64986874c6", "line_no": 598}
+{"ts": "2026-12-30T18:30:19Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2d0250e463cf", "line_no": 599}
+{"ts": "2026-12-30T18:30:25Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f189de738527", "line_no": 600}
+{"ts": "2026-12-30T18:30:26Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 43 ms", "trace_id": "168b18306600", "line_no": 601}
+{"ts": "2026-12-30T18:30:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c6d5523a8d5c", "line_no": 602}
+{"ts": "2026-12-30T18:30:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4a633e99e389", "line_no": 603}
+{"ts": "2026-12-30T18:30:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f597855062c4", "line_no": 604}
+{"ts": "2026-12-30T18:30:42Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e326d24cf8dc", "line_no": 605}
+{"ts": "2026-12-30T18:30:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8fe9c30d70b7", "line_no": 606}
+{"ts": "2026-12-30T18:30:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7c20a2571d7d", "line_no": 607}
+{"ts": "2026-12-30T18:30:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "dfe1957e95be", "line_no": 608}
+{"ts": "2026-12-30T18:30:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "408e21972efc", "line_no": 609}
+{"ts": "2026-12-30T18:31:04Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "11f76c0f429a", "line_no": 610}
+{"ts": "2026-12-30T18:31:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4634eb7673f2", "line_no": 611}
+{"ts": "2026-12-30T18:31:11Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 106 ms", "trace_id": "d7723baceed0", "line_no": 612}
+{"ts": "2026-12-30T18:31:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d2316dadb373", "line_no": 613}
+{"ts": "2026-12-30T18:31:17Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5b97f444fbd0", "line_no": 614}
+{"ts": "2026-12-30T18:31:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3a148aea0bc4", "line_no": 615}
+{"ts": "2026-12-30T18:31:25Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "95c6ab3627f8", "line_no": 616}
+{"ts": "2026-12-30T18:31:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e89edfabaa67", "line_no": 617}
+{"ts": "2026-12-30T18:31:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3b041ae6b999", "line_no": 618}
+{"ts": "2026-12-30T18:31:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "73ac2590689b", "line_no": 619}
+{"ts": "2026-12-30T18:31:44Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 113 clients over their limit", "trace_id": null, "line_no": 620}
+{"ts": "2026-12-30T18:31:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "315d70126884", "line_no": 621}
+{"ts": "2026-12-30T18:31:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b1e356087b6f", "line_no": 622}
+{"ts": "2026-12-30T18:31:53Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "358786ae5685", "line_no": 623}
+{"ts": "2026-12-30T18:31:54Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 95 ms", "trace_id": "862993968002", "line_no": 624}
+{"ts": "2026-12-30T18:31:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c8a040f60a35", "line_no": 625}
+{"ts": "2026-12-30T18:32:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9cbbb141fd80", "line_no": 626}
+{"ts": "2026-12-30T18:32:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ac08ca82dcb7", "line_no": 627}
+{"ts": "2026-12-30T18:32:15Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8792b6bca1d9", "line_no": 628}
+{"ts": "2026-12-30T18:32:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5df52527afe9", "line_no": 629}
+{"ts": "2026-12-30T18:32:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4715ba8425ad", "line_no": 630}
+{"ts": "2026-12-30T18:32:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e4d89fb2f9d5", "line_no": 631}
+{"ts": "2026-12-30T18:32:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4ac1082cf156", "line_no": 632}
+{"ts": "2026-12-30T18:32:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "09e97c7d69c1", "line_no": 633}
+{"ts": "2026-12-30T18:32:41Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7320c4cfedbc", "line_no": 634}
+{"ts": "2026-12-30T18:32:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "546f80870b59", "line_no": 635}
+{"ts": "2026-12-30T18:32:53Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 20 ms", "trace_id": "eec3e4ca7c13", "line_no": 636}
+{"ts": "2026-12-30T18:32:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5247711667cb", "line_no": 637}
+{"ts": "2026-12-30T18:32:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c03bb5354376", "line_no": 638}
+{"ts": "2026-12-30T18:33:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "05d7a0524f95", "line_no": 639}
+{"ts": "2026-12-30T18:33:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "6a8adf74b801", "line_no": 640}
+{"ts": "2026-12-30T18:33:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4c225f7f2b97", "line_no": 641}
+{"ts": "2026-12-30T18:33:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "6e939e3e7607", "line_no": 642}
+{"ts": "2026-12-30T18:33:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e00835ef4844", "line_no": 643}
+{"ts": "2026-12-30T18:33:25Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9b655f345a02", "line_no": 644}
+{"ts": "2026-12-30T18:33:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "05352ea70184", "line_no": 645}
+{"ts": "2026-12-30T18:33:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ad2c08a12824", "line_no": 646}
+{"ts": "2026-12-30T18:33:42Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "feb7119473b3", "line_no": 647}
+{"ts": "2026-12-30T18:33:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "216aaface20e", "line_no": 648}
+{"ts": "2026-12-30T18:33:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "44cfd78aeb27", "line_no": 649}
+{"ts": "2026-12-30T18:33:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "926f671bd47d", "line_no": 650}
+{"ts": "2026-12-30T18:33:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "18e86896e428", "line_no": 651}
+{"ts": "2026-12-30T18:34:03Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "18e72c3f6458", "line_no": 652}
+{"ts": "2026-12-30T18:34:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "00b5ba74badc", "line_no": 653}
+{"ts": "2026-12-30T18:34:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f485a6262d52", "line_no": 654}
+{"ts": "2026-12-30T18:34:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2ba8c1aef3f0", "line_no": 655}
+{"ts": "2026-12-30T18:34:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3556a67f1de7", "line_no": 656}
+{"ts": "2026-12-30T18:34:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "21a42dc0513c", "line_no": 657}
+{"ts": "2026-12-30T18:34:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a7491342fc0c", "line_no": 658}
+{"ts": "2026-12-30T18:34:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "222af1d6fee9", "line_no": 659}
+{"ts": "2026-12-30T18:34:41Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "03332da8edd5", "line_no": 660}
+{"ts": "2026-12-30T18:34:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c9797e732470", "line_no": 661}
+{"ts": "2026-12-30T18:34:47Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 60 ms", "trace_id": "031689bba9d4", "line_no": 662}
+{"ts": "2026-12-30T18:34:50Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "31d7ea0017b2", "line_no": 663}
+{"ts": "2026-12-30T18:34:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "47babf1ee41b", "line_no": 664}
+{"ts": "2026-12-30T18:34:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "71a6479fd3d1", "line_no": 665}
+{"ts": "2026-12-30T18:34:59Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 82 clients over their limit", "trace_id": null, "line_no": 666}
+{"ts": "2026-12-30T18:35:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0de2e22914e6", "line_no": 667}
+{"ts": "2026-12-30T18:35:10Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "bc5dc2df83af", "line_no": 668}
+{"ts": "2026-12-30T18:35:15Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "050207922b6f", "line_no": 669}
+{"ts": "2026-12-30T18:35:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5b33acce6be1", "line_no": 670}
+{"ts": "2026-12-30T18:35:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5eacce1d6651", "line_no": 671}
+{"ts": "2026-12-30T18:35:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "090a289b2de5", "line_no": 672}
+{"ts": "2026-12-30T18:35:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7d4c8f1ab340", "line_no": 673}
+{"ts": "2026-12-30T18:35:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "11d98207aec4", "line_no": 674}
+{"ts": "2026-12-30T18:35:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0a9cd67c67c6", "line_no": 675}
+{"ts": "2026-12-30T18:35:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9813a046c87f", "line_no": 676}
+{"ts": "2026-12-30T18:35:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ed524cdcb30b", "line_no": 677}
+{"ts": "2026-12-30T18:35:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "77d607c08f4d", "line_no": 678}
+{"ts": "2026-12-30T18:36:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c55881426653", "line_no": 679}
+{"ts": "2026-12-30T18:36:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "700d41dbe377", "line_no": 680}
+{"ts": "2026-12-30T18:36:14Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "913bf096446e", "line_no": 681}
+{"ts": "2026-12-30T18:36:18Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ce4673524305", "line_no": 682}
+{"ts": "2026-12-30T18:36:25Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "031d4108de41", "line_no": 683}
+{"ts": "2026-12-30T18:36:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "624d493eef9a", "line_no": 684}
+{"ts": "2026-12-30T18:36:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "33d696c5a372", "line_no": 685}
+{"ts": "2026-12-30T18:36:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3baf151c3e46", "line_no": 686}
+{"ts": "2026-12-30T18:36:42Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 66 ms", "trace_id": "508e9049013b", "line_no": 687}
+{"ts": "2026-12-30T18:36:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0111b276e1fd", "line_no": 688}
+{"ts": "2026-12-30T18:36:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5c6288fedf32", "line_no": 689}
+{"ts": "2026-12-30T18:36:53Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7f9ea1edffb8", "line_no": 690}
+{"ts": "2026-12-30T18:36:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b24721ab2941", "line_no": 691}
+{"ts": "2026-12-30T18:37:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "cee59617859a", "line_no": 692}
+{"ts": "2026-12-30T18:37:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "55d03c3b49c6", "line_no": 693}
+{"ts": "2026-12-30T18:37:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "16bbe45b509a", "line_no": 694}
+{"ts": "2026-12-30T18:37:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "cc44a67cedb4", "line_no": 695}
+{"ts": "2026-12-30T18:37:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "722a5ad22317", "line_no": 696}
+{"ts": "2026-12-30T18:37:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a072d741b92a", "line_no": 697}
+{"ts": "2026-12-30T18:37:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "96f5c7dd1fc7", "line_no": 698}
+{"ts": "2026-12-30T18:37:30Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 46 ms", "trace_id": "c13b7871ea44", "line_no": 699}
+{"ts": "2026-12-30T18:37:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "02a0a4cc8d8a", "line_no": 700}
+{"ts": "2026-12-30T18:37:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "fca51cb68574", "line_no": 701}
+{"ts": "2026-12-30T18:37:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "08424b8413ea", "line_no": 702}
+{"ts": "2026-12-30T18:37:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "45e84e8f96ad", "line_no": 703}
+{"ts": "2026-12-30T18:37:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "191ad3b7e087", "line_no": 704}
+{"ts": "2026-12-30T18:38:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9e2686b0d088", "line_no": 705}
+{"ts": "2026-12-30T18:38:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0cd12772ecd3", "line_no": 706}
+{"ts": "2026-12-30T18:38:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f1b233fcda8c", "line_no": 707}
+{"ts": "2026-12-30T18:38:12Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "cbd717798e1b", "line_no": 708}
+{"ts": "2026-12-30T18:38:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0647a80c592b", "line_no": 709}
+{"ts": "2026-12-30T18:38:22Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "baf69a60566d", "line_no": 710}
+{"ts": "2026-12-30T18:38:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5dbb49d25b29", "line_no": 711}
+{"ts": "2026-12-30T18:38:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8eab5da7adc4", "line_no": 712}
+{"ts": "2026-12-30T18:38:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "aae71fd6900d", "line_no": 713}
+{"ts": "2026-12-30T18:38:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e2f57c6d4222", "line_no": 714}
+{"ts": "2026-12-30T18:38:42Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "16c5d0a80fca", "line_no": 715}
+{"ts": "2026-12-30T18:38:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "18a658d3cefb", "line_no": 716}
+{"ts": "2026-12-30T18:38:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "48b35de8674e", "line_no": 717}
+{"ts": "2026-12-30T18:38:56Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "dd1370cc3b96", "line_no": 718}
+{"ts": "2026-12-30T18:39:03Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0d3fcda756ad", "line_no": 719}
+{"ts": "2026-12-30T18:39:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e171ee1da4eb", "line_no": 720}
+{"ts": "2026-12-30T18:39:13Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f1eb9006360c", "line_no": 721}
+{"ts": "2026-12-30T18:39:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8a0d1b5c5064", "line_no": 722}
+{"ts": "2026-12-30T18:39:26Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c55350cc14f8", "line_no": 723}
+{"ts": "2026-12-30T18:39:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0337d7e759a7", "line_no": 724}
+{"ts": "2026-12-30T18:39:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "bc8c77d1c2d3", "line_no": 725}
+{"ts": "2026-12-30T18:39:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e2838e300ff7", "line_no": 726}
+{"ts": "2026-12-30T18:39:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d7506cd391a9", "line_no": 727}
+{"ts": "2026-12-30T18:39:47Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 13 ms", "trace_id": "f82c3e6b3689", "line_no": 728}
+{"ts": "2026-12-30T18:39:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a984e4199e7f", "line_no": 729}
+{"ts": "2026-12-30T18:39:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7270eb339f39", "line_no": 730}
+{"ts": "2026-12-30T18:40:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ec4a70cb436c", "line_no": 731}
+{"ts": "2026-12-30T18:40:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9cbb1132e4c0", "line_no": 732}
+{"ts": "2026-12-30T18:40:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "23029e15f836", "line_no": 733}
+{"ts": "2026-12-30T18:40:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1ae00af7763d", "line_no": 734}
+{"ts": "2026-12-30T18:40:19Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b58da6192576", "line_no": 735}
+{"ts": "2026-12-30T18:40:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8ee0b9a35ca1", "line_no": 736}
+{"ts": "2026-12-30T18:40:28Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4bb01bf8c3de", "line_no": 737}
+{"ts": "2026-12-30T18:40:29Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 45 clients over their limit", "trace_id": null, "line_no": 738}
+{"ts": "2026-12-30T18:40:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f1d9dcf5d5ba", "line_no": 739}
+{"ts": "2026-12-30T18:40:38Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0156891100e3", "line_no": 740}
+{"ts": "2026-12-30T18:40:44Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "6528247e4bc9", "line_no": 741}
+{"ts": "2026-12-30T18:40:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b7266b8f0a0c", "line_no": 742}
+{"ts": "2026-12-30T18:40:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0d34a5aa7362", "line_no": 743}
+{"ts": "2026-12-30T18:40:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8f8199ab5a6b", "line_no": 744}
+{"ts": "2026-12-30T18:41:00Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2569cd5e005c", "line_no": 745}
+{"ts": "2026-12-30T18:41:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2b446e989518", "line_no": 746}
+{"ts": "2026-12-30T18:41:13Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5a7536fe35c1", "line_no": 747}
+{"ts": "2026-12-30T18:41:17Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9f9165e80826", "line_no": 748}
+{"ts": "2026-12-30T18:41:18Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 58 ms", "trace_id": "17832e0636ca", "line_no": 749}
+{"ts": "2026-12-30T18:41:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "917c647cfbb4", "line_no": 750}
+{"ts": "2026-12-30T18:41:25Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "eefeaad32e19", "line_no": 751}
+{"ts": "2026-12-30T18:41:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9b8935d38918", "line_no": 752}
+{"ts": "2026-12-30T18:41:36Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a4f4d2854bab", "line_no": 753}
+{"ts": "2026-12-30T18:41:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "04dc927c65a6", "line_no": 754}
+{"ts": "2026-12-30T18:41:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "72700fe8c692", "line_no": 755}
+{"ts": "2026-12-30T18:41:49Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "121d9f931596", "line_no": 756}
+{"ts": "2026-12-30T18:41:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d4fee69342e1", "line_no": 757}
+{"ts": "2026-12-30T18:41:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "de01978a909f", "line_no": 758}
+{"ts": "2026-12-30T18:42:04Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5f65c38a95c1", "line_no": 759}
+{"ts": "2026-12-30T18:42:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1a24e91318a8", "line_no": 760}
+{"ts": "2026-12-30T18:42:15Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "dd4e0a299e08", "line_no": 761}
+{"ts": "2026-12-30T18:42:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "274aef189fb1", "line_no": 762}
+{"ts": "2026-12-30T18:42:25Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0c90e9be37b9", "line_no": 763}
+{"ts": "2026-12-30T18:42:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9f2450ff26bf", "line_no": 764}
+{"ts": "2026-12-30T18:42:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d9dda0b7bb2b", "line_no": 765}
+{"ts": "2026-12-30T18:42:42Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "668d7bf779fc", "line_no": 766}
+{"ts": "2026-12-30T18:42:49Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "faad58bb7a19", "line_no": 767}
+{"ts": "2026-12-30T18:42:53Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "afcc98cf0bbc", "line_no": 768}
+{"ts": "2026-12-30T18:42:54Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 86 ms", "trace_id": "27ff58436fc8", "line_no": 769}
+{"ts": "2026-12-30T18:42:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "bb31e4423a63", "line_no": 770}
+{"ts": "2026-12-30T18:43:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f0d22fac6806", "line_no": 771}
+{"ts": "2026-12-30T18:43:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "25a2e4c65ff4", "line_no": 772}
+{"ts": "2026-12-30T18:43:13Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "abf44a0ed7d8", "line_no": 773}
+{"ts": "2026-12-30T18:43:18Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 148 clients over their limit", "trace_id": null, "line_no": 774}
+{"ts": "2026-12-30T18:43:19Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ad8c4e8d0151", "line_no": 775}
+{"ts": "2026-12-30T18:43:26Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "77a6f51ec019", "line_no": 776}
+{"ts": "2026-12-30T18:43:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9c6c6301b6c2", "line_no": 777}
+{"ts": "2026-12-30T18:43:36Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0eafa30d9330", "line_no": 778}
+{"ts": "2026-12-30T18:43:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "dd85061245d7", "line_no": 779}
+{"ts": "2026-12-30T18:43:41Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 43 ms", "trace_id": "ac52320e3985", "line_no": 780}
+{"ts": "2026-12-30T18:43:46Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b98f28359c45", "line_no": 781}
+{"ts": "2026-12-30T18:43:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "12a8efd392df", "line_no": 782}
+{"ts": "2026-12-30T18:43:56Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ef8acca8c79d", "line_no": 783}
+{"ts": "2026-12-30T18:44:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "cd8a63b3bc35", "line_no": 784}
+{"ts": "2026-12-30T18:44:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "135706869257", "line_no": 785}
+{"ts": "2026-12-30T18:44:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ce39a9d2f971", "line_no": 786}
+{"ts": "2026-12-30T18:44:17Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d40c93f85f3d", "line_no": 787}
+{"ts": "2026-12-30T18:44:22Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "97a0149082a9", "line_no": 788}
+{"ts": "2026-12-30T18:44:26Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4330113893b9", "line_no": 789}
+{"ts": "2026-12-30T18:44:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "18a62b40fb1f", "line_no": 790}
+{"ts": "2026-12-30T18:44:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "979a004f8655", "line_no": 791}
+{"ts": "2026-12-30T18:44:38Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "71cab8f28290", "line_no": 792}
+{"ts": "2026-12-30T18:44:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c25b3edfa333", "line_no": 793}
+{"ts": "2026-12-30T18:44:49Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d96e2f7dc404", "line_no": 794}
+{"ts": "2026-12-30T18:44:53Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "39b2f6922ac1", "line_no": 795}
+{"ts": "2026-12-30T18:44:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a5ae4037dabc", "line_no": 796}
+{"ts": "2026-12-30T18:45:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "bde501e5bca8", "line_no": 797}
+{"ts": "2026-12-30T18:45:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f31a65f3a3b6", "line_no": 798}
+{"ts": "2026-12-30T18:45:13Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0300e63577aa", "line_no": 799}
+{"ts": "2026-12-30T18:45:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "00ea622b3782", "line_no": 800}
+{"ts": "2026-12-30T18:45:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "97ac1415b869", "line_no": 801}
+{"ts": "2026-12-30T18:45:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ec66bbe6cc72", "line_no": 802}
+{"ts": "2026-12-30T18:45:28Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0f49323a35f6", "line_no": 803}
+{"ts": "2026-12-30T18:45:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "171a971dc1d0", "line_no": 804}
+{"ts": "2026-12-30T18:45:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "661548850cc0", "line_no": 805}
+{"ts": "2026-12-30T18:45:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f12db6b12873", "line_no": 806}
+{"ts": "2026-12-30T18:45:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e31ff04a1fe5", "line_no": 807}
+{"ts": "2026-12-30T18:45:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e70f064e6aeb", "line_no": 808}
+{"ts": "2026-12-30T18:45:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c74d24d63a10", "line_no": 809}
+{"ts": "2026-12-30T18:45:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d98f64c1a6a1", "line_no": 810}
+{"ts": "2026-12-30T18:45:58Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 62 ms", "trace_id": "7176e641d1ac", "line_no": 811}
+{"ts": "2026-12-30T18:46:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b52e35a8d76c", "line_no": 812}
+{"ts": "2026-12-30T18:46:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8f4c73b07065", "line_no": 813}
+{"ts": "2026-12-30T18:46:14Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "da033a118e68", "line_no": 814}
+{"ts": "2026-12-30T18:46:15Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 136 clients over their limit", "trace_id": null, "line_no": 815}
+{"ts": "2026-12-30T18:46:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f46d06ff6892", "line_no": 816}
+{"ts": "2026-12-30T18:46:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1fb2a7697444", "line_no": 817}
+{"ts": "2026-12-30T18:46:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "894e85599b2e", "line_no": 818}
+{"ts": "2026-12-30T18:46:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1c89f4e8bb91", "line_no": 819}
+{"ts": "2026-12-30T18:46:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2fa987c67fed", "line_no": 820}
+{"ts": "2026-12-30T18:46:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5ffc81b4a7fa", "line_no": 821}
+{"ts": "2026-12-30T18:46:50Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5ffa327a9814", "line_no": 822}
+{"ts": "2026-12-30T18:46:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e1d591f59f8d", "line_no": 823}
+{"ts": "2026-12-30T18:46:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4ba391614c03", "line_no": 824}
+{"ts": "2026-12-30T18:47:04Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3c7627ce478b", "line_no": 825}
+{"ts": "2026-12-30T18:47:09Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c59514710147", "line_no": 826}
+{"ts": "2026-12-30T18:47:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "eee5dde26a2c", "line_no": 827}
+{"ts": "2026-12-30T18:47:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5d9e3cab0cad", "line_no": 828}
+{"ts": "2026-12-30T18:47:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b587ce5ff1cb", "line_no": 829}
+{"ts": "2026-12-30T18:47:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2dbca30387e6", "line_no": 830}
+{"ts": "2026-12-30T18:47:32Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0ac153a1962a", "line_no": 831}
+{"ts": "2026-12-30T18:47:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8ba183c262cf", "line_no": 832}
+{"ts": "2026-12-30T18:47:42Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "09fd23c59182", "line_no": 833}
+{"ts": "2026-12-30T18:47:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "468643d1f8f9", "line_no": 834}
+{"ts": "2026-12-30T18:47:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "def84af0f269", "line_no": 835}
+{"ts": "2026-12-30T18:47:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f7ea6ff92d8b", "line_no": 836}
+{"ts": "2026-12-30T18:47:58Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d3a2062bd7bf", "line_no": 837}
+{"ts": "2026-12-30T18:48:03Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 57 ms", "trace_id": "a7f9ca1c9bb9", "line_no": 838}
+{"ts": "2026-12-30T18:48:04Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "62ed50cf14c0", "line_no": 839}
+{"ts": "2026-12-30T18:48:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "07517153df67", "line_no": 840}
+{"ts": "2026-12-30T18:48:15Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f73e7882f5d1", "line_no": 841}
+{"ts": "2026-12-30T18:48:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "fbd4208ec269", "line_no": 842}
+{"ts": "2026-12-30T18:48:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "72aca786baba", "line_no": 843}
+{"ts": "2026-12-30T18:48:31Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0651b513db95", "line_no": 844}
+{"ts": "2026-12-30T18:48:35Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1c9b58492901", "line_no": 845}
+{"ts": "2026-12-30T18:48:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7292e02f9837", "line_no": 846}
+{"ts": "2026-12-30T18:48:42Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a8d4c5cbaefc", "line_no": 847}
+{"ts": "2026-12-30T18:48:48Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "52e327260021", "line_no": 848}
+{"ts": "2026-12-30T18:48:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "92643090ec51", "line_no": 849}
+{"ts": "2026-12-30T18:48:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "c4c6deb14678", "line_no": 850}
+{"ts": "2026-12-30T18:49:03Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1341085a42ad", "line_no": 851}
+{"ts": "2026-12-30T18:49:10Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3c0f5c69d2ca", "line_no": 852}
+{"ts": "2026-12-30T18:49:14Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1a81cd4bb70f", "line_no": 853}
+{"ts": "2026-12-30T18:49:18Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b3f623470c6a", "line_no": 854}
+{"ts": "2026-12-30T18:49:24Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7d0cce2cc20e", "line_no": 855}
+{"ts": "2026-12-30T18:49:28Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ef8dc3912df9", "line_no": 856}
+{"ts": "2026-12-30T18:49:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "698feabad778", "line_no": 857}
+{"ts": "2026-12-30T18:49:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "9321a2bfcdc5", "line_no": 858}
+{"ts": "2026-12-30T18:49:41Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 102 ms", "trace_id": "ec64a8bed614", "line_no": 859}
+{"ts": "2026-12-30T18:49:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ebd723d9535d", "line_no": 860}
+{"ts": "2026-12-30T18:49:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "22bc29f363f9", "line_no": 861}
+{"ts": "2026-12-30T18:49:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "38bbae6c5248", "line_no": 862}
+{"ts": "2026-12-30T18:50:00Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2dcfd3adec66", "line_no": 863}
+{"ts": "2026-12-30T18:50:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "7b9629d98254", "line_no": 864}
+{"ts": "2026-12-30T18:50:09Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "213bde550d6c", "line_no": 865}
+{"ts": "2026-12-30T18:50:13Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d00539fcbb14", "line_no": 866}
+{"ts": "2026-12-30T18:50:18Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "fc94192744d5", "line_no": 867}
+{"ts": "2026-12-30T18:50:21Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1f824506c79e", "line_no": 868}
+{"ts": "2026-12-30T18:50:27Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2751bab71166", "line_no": 869}
+{"ts": "2026-12-30T18:50:34Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "b0a74aad9d25", "line_no": 870}
+{"ts": "2026-12-30T18:50:41Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2307abb9378d", "line_no": 871}
+{"ts": "2026-12-30T18:50:46Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2ba686b6b4de", "line_no": 872}
+{"ts": "2026-12-30T18:50:50Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "99e6e588325d", "line_no": 873}
+{"ts": "2026-12-30T18:50:51Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 110 ms", "trace_id": "e84e8e833d07", "line_no": 874}
+{"ts": "2026-12-30T18:50:56Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "83cd78fbeb6c", "line_no": 875}
+{"ts": "2026-12-30T18:51:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5a2d286783e6", "line_no": 876}
+{"ts": "2026-12-30T18:51:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "512c99485412", "line_no": 877}
+{"ts": "2026-12-30T18:51:15Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2651ae77c377", "line_no": 878}
+{"ts": "2026-12-30T18:51:20Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0c01e20db4c4", "line_no": 879}
+{"ts": "2026-12-30T18:51:26Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "788adf25cf9b", "line_no": 880}
+{"ts": "2026-12-30T18:51:32Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f8dd4c9a291a", "line_no": 881}
+{"ts": "2026-12-30T18:51:36Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "0e10907219ac", "line_no": 882}
+{"ts": "2026-12-30T18:51:39Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "fdd9a300d801", "line_no": 883}
+{"ts": "2026-12-30T18:51:45Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5ddb59cfb7b2", "line_no": 884}
+{"ts": "2026-12-30T18:51:49Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "fd1f7bd9e854", "line_no": 885}
+{"ts": "2026-12-30T18:51:50Z", "service": "api-gateway", "version": "6.0.2", "level": "WARN", "message": "Possible traffic spike: 113 clients over their limit", "trace_id": null, "line_no": 886}
+{"ts": "2026-12-30T18:51:52Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d0dbbd1629ae", "line_no": 887}
+{"ts": "2026-12-30T18:51:57Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e776bf281f1e", "line_no": 888}
+{"ts": "2026-12-30T18:52:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "63a2dff77cfe", "line_no": 889}
+{"ts": "2026-12-30T18:52:05Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "4d3bfb10677f", "line_no": 890}
+{"ts": "2026-12-30T18:52:10Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "49276df1a50a", "line_no": 891}
+{"ts": "2026-12-30T18:52:16Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5274a4ac09f6", "line_no": 892}
+{"ts": "2026-12-30T18:52:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "03246f9f114f", "line_no": 893}
+{"ts": "2026-12-30T18:52:29Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "2734e1bfd21c", "line_no": 894}
+{"ts": "2026-12-30T18:52:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "92d5bcde8c4e", "line_no": 895}
+{"ts": "2026-12-30T18:52:36Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f1ed3861c897", "line_no": 896}
+{"ts": "2026-12-30T18:52:41Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5ca377bdd05c", "line_no": 897}
+{"ts": "2026-12-30T18:52:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a4d2aa710e51", "line_no": 898}
+{"ts": "2026-12-30T18:52:51Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8b7ea7db8c1a", "line_no": 899}
+{"ts": "2026-12-30T18:52:55Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "70e1f20069ed", "line_no": 900}
+{"ts": "2026-12-30T18:52:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "884f422cebb7", "line_no": 901}
+{"ts": "2026-12-30T18:53:00Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "POST /api/v1/orders 201 in 87 ms", "trace_id": "f0f922f20e52", "line_no": 902}
+{"ts": "2026-12-30T18:53:02Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "eeb8008ed1a0", "line_no": 903}
+{"ts": "2026-12-30T18:53:07Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "791c6a209a83", "line_no": 904}
+{"ts": "2026-12-30T18:53:11Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "205b989371da", "line_no": 905}
+{"ts": "2026-12-30T18:53:17Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "1f481cd16943", "line_no": 906}
+{"ts": "2026-12-30T18:53:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "66adf4dcb753", "line_no": 907}
+{"ts": "2026-12-30T18:53:30Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "ace7569ef8bc", "line_no": 908}
+{"ts": "2026-12-30T18:53:36Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3689cdeb0349", "line_no": 909}
+{"ts": "2026-12-30T18:53:40Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "6fb0f55c5d95", "line_no": 910}
+{"ts": "2026-12-30T18:53:43Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8f2399c8b2f5", "line_no": 911}
+{"ts": "2026-12-30T18:53:47Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "97da90f6fb60", "line_no": 912}
+{"ts": "2026-12-30T18:53:53Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e9a0f0d21c6e", "line_no": 913}
+{"ts": "2026-12-30T18:53:56Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d7a686e20158", "line_no": 914}
+{"ts": "2026-12-30T18:54:01Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "f1328e55c1c0", "line_no": 915}
+{"ts": "2026-12-30T18:54:07Z", "service": "api-gateway", "version": "6.0.2", "level": "INFO", "message": "GET /api/v1/products 200 in 27 ms", "trace_id": "4f02e2220e1b", "line_no": 916}
+{"ts": "2026-12-30T18:54:08Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "25846c5c934e", "line_no": 917}
+{"ts": "2026-12-30T18:54:13Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "a333249b8375", "line_no": 918}
+{"ts": "2026-12-30T18:54:19Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "81dee71fda78", "line_no": 919}
+{"ts": "2026-12-30T18:54:23Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8ba238316262", "line_no": 920}
+{"ts": "2026-12-30T18:54:28Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "8235ca6ab062", "line_no": 921}
+{"ts": "2026-12-30T18:54:33Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e89054497f63", "line_no": 922}
+{"ts": "2026-12-30T18:54:37Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "3cd5ef348fa4", "line_no": 923}
+{"ts": "2026-12-30T18:54:43Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "d54d03c650bf", "line_no": 924}
+{"ts": "2026-12-30T18:54:50Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5761144d82e5", "line_no": 925}
+{"ts": "2026-12-30T18:54:54Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "e82ea5c7e270", "line_no": 926}
+{"ts": "2026-12-30T18:54:59Z", "service": "api-gateway", "version": "6.0.2", "level": "ERROR", "message": "429 Too Many Requests: client over limit of 100 per minute", "trace_id": "5a86334570c4", "line_no": 927}

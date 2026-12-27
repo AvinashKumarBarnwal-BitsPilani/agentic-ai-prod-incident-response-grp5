@@ -1,0 +1,2 @@
+{"ts": "2026-12-14T09:25:00Z", "service": "payments-service", "migration": "0047_currency_column", "statements": ["ALTER TABLE transactions ADD COLUMN currency TEXT"]}
+{"ts": "2026-12-30T02:40:30Z", "service": "payments-service", "migration": "0051_payment_history", "statements": ["CREATE TABLE payment_history (...)", "CREATE INDEX idx_payment_history_tx ON payment_history(transaction_id)", "DROP INDEX idx_transactions_customer"]}

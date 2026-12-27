@@ -1,0 +1,731 @@
+{"ts": "2026-12-30T09:30:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/73002 200 in 48 ms", "trace_id": "f85810ca3afa", "line_no": 1}
+{"ts": "2026-12-30T09:31:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/27991 200 in 48 ms", "trace_id": "8c7d7ce3aa35", "line_no": 2}
+{"ts": "2026-12-30T09:32:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/24946 200 in 48 ms", "trace_id": "3e092efe3bdf", "line_no": 3}
+{"ts": "2026-12-30T09:34:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/58592 200 in 22 ms", "trace_id": "0dbc9d7de708", "line_no": 4}
+{"ts": "2026-12-30T09:35:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/81834 200 in 22 ms", "trace_id": "66854d47d449", "line_no": 5}
+{"ts": "2026-12-30T09:37:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/75598 200 in 48 ms", "trace_id": "051ed607e61b", "line_no": 6}
+{"ts": "2026-12-30T09:39:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/86582 200 in 48 ms", "trace_id": "f3c52cb1326f", "line_no": 7}
+{"ts": "2026-12-30T09:40:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/98438 200 in 22 ms", "trace_id": "758b5f8d6120", "line_no": 8}
+{"ts": "2026-12-30T09:41:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/40292 200 in 22 ms", "trace_id": "7aeeec9acbad", "line_no": 9}
+{"ts": "2026-12-30T09:42:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/58485 200 in 22 ms", "trace_id": "b45cc5e057d9", "line_no": 10}
+{"ts": "2026-12-30T09:44:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/1347 200 in 22 ms", "trace_id": "211b35c2b331", "line_no": 11}
+{"ts": "2026-12-30T09:46:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/79062 200 in 22 ms", "trace_id": "e1aacf67dc25", "line_no": 12}
+{"ts": "2026-12-30T09:48:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/82077 200 in 22 ms", "trace_id": "d96b3f3f22e0", "line_no": 13}
+{"ts": "2026-12-30T09:49:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/49575 200 in 22 ms", "trace_id": "80134f828334", "line_no": 14}
+{"ts": "2026-12-30T09:51:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/45580 200 in 22 ms", "trace_id": "99965e254ef8", "line_no": 15}
+{"ts": "2026-12-30T09:52:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/37859 200 in 22 ms", "trace_id": "309b398e93de", "line_no": 16}
+{"ts": "2026-12-30T09:53:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/63959 200 in 22 ms", "trace_id": "cb7f397b366e", "line_no": 17}
+{"ts": "2026-12-30T09:54:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/75667 200 in 22 ms", "trace_id": "dd7e46339ca8", "line_no": 18}
+{"ts": "2026-12-30T09:56:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/33103 200 in 48 ms", "trace_id": "86aeb9266463", "line_no": 19}
+{"ts": "2026-12-30T09:57:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "GC pause of 327 ms", "trace_id": null, "line_no": 20}
+{"ts": "2026-12-30T09:58:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/48668 200 in 22 ms", "trace_id": "651675e05160", "line_no": 21}
+{"ts": "2026-12-30T09:59:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/94614 200 in 48 ms", "trace_id": "3907c0cdc4f2", "line_no": 22}
+{"ts": "2026-12-30T10:01:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/13663 200 in 48 ms", "trace_id": "c62ceb0f5596", "line_no": 23}
+{"ts": "2026-12-30T10:02:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/43528 200 in 48 ms", "trace_id": "135a0c265c14", "line_no": 24}
+{"ts": "2026-12-30T10:04:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/2037 200 in 22 ms", "trace_id": "55f922f2c6a3", "line_no": 25}
+{"ts": "2026-12-30T10:05:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/78704 200 in 48 ms", "trace_id": "efcc53c8033c", "line_no": 26}
+{"ts": "2026-12-30T10:06:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/64997 200 in 48 ms", "trace_id": "5a84dacecb0b", "line_no": 27}
+{"ts": "2026-12-30T10:07:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/80710 200 in 22 ms", "trace_id": "e2277094f033", "line_no": 28}
+{"ts": "2026-12-30T10:09:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/13006 200 in 48 ms", "trace_id": "df8f3e160e5a", "line_no": 29}
+{"ts": "2026-12-30T10:10:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/78435 200 in 48 ms", "trace_id": "523b897df57c", "line_no": 30}
+{"ts": "2026-12-30T10:12:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/73952 200 in 22 ms", "trace_id": "3fcd3d37dadc", "line_no": 31}
+{"ts": "2026-12-30T10:13:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/65316 200 in 48 ms", "trace_id": "3a060eb71c73", "line_no": 32}
+{"ts": "2026-12-30T10:14:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/12831 200 in 22 ms", "trace_id": "84fd8c072534", "line_no": 33}
+{"ts": "2026-12-30T10:16:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/77874 200 in 48 ms", "trace_id": "c1c29019ab80", "line_no": 34}
+{"ts": "2026-12-30T10:18:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/23350 200 in 48 ms", "trace_id": "132bd76b60e0", "line_no": 35}
+{"ts": "2026-12-30T10:20:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/88606 200 in 22 ms", "trace_id": "b0dfb3cf6c5d", "line_no": 36}
+{"ts": "2026-12-30T10:21:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/53460 200 in 48 ms", "trace_id": "c6ffad40f8c0", "line_no": 37}
+{"ts": "2026-12-30T10:23:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/5063 200 in 22 ms", "trace_id": "851501b1b1ed", "line_no": 38}
+{"ts": "2026-12-30T10:24:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/18581 200 in 22 ms", "trace_id": "a9e897a931ab", "line_no": 39}
+{"ts": "2026-12-30T10:26:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/43250 200 in 22 ms", "trace_id": "e02fa973e139", "line_no": 40}
+{"ts": "2026-12-30T10:27:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/22894 200 in 48 ms", "trace_id": "ad2af7acba6c", "line_no": 41}
+{"ts": "2026-12-30T10:29:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/10398 200 in 22 ms", "trace_id": "3521c3ea8349", "line_no": 42}
+{"ts": "2026-12-30T10:29:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 43}
+{"ts": "2026-12-30T10:31:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/47725 200 in 48 ms", "trace_id": "2f0f1ee58736", "line_no": 44}
+{"ts": "2026-12-30T10:33:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/50462 200 in 48 ms", "trace_id": "fc72a23018bb", "line_no": 45}
+{"ts": "2026-12-30T10:34:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/21391 200 in 22 ms", "trace_id": "6db0771532d9", "line_no": 46}
+{"ts": "2026-12-30T10:36:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/86281 200 in 48 ms", "trace_id": "722a8fe96fae", "line_no": 47}
+{"ts": "2026-12-30T10:37:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/68866 200 in 22 ms", "trace_id": "0fb7c14a823a", "line_no": 48}
+{"ts": "2026-12-30T10:39:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/36061 200 in 48 ms", "trace_id": "64b02ed18be0", "line_no": 49}
+{"ts": "2026-12-30T10:41:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/68884 200 in 22 ms", "trace_id": "cc548807b7db", "line_no": 50}
+{"ts": "2026-12-30T10:43:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/28518 200 in 48 ms", "trace_id": "4f2e5a5de938", "line_no": 51}
+{"ts": "2026-12-30T10:44:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/5840 200 in 22 ms", "trace_id": "f8531c91db18", "line_no": 52}
+{"ts": "2026-12-30T10:45:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/13076 200 in 22 ms", "trace_id": "830029caf891", "line_no": 53}
+{"ts": "2026-12-30T10:47:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/10839 200 in 48 ms", "trace_id": "4f90f9fef81b", "line_no": 54}
+{"ts": "2026-12-30T10:48:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/2651 200 in 22 ms", "trace_id": "e6bf73df9d2a", "line_no": 55}
+{"ts": "2026-12-30T10:50:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/14963 200 in 22 ms", "trace_id": "74ae819644d1", "line_no": 56}
+{"ts": "2026-12-30T10:51:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/3081 200 in 22 ms", "trace_id": "986dfe23976f", "line_no": 57}
+{"ts": "2026-12-30T10:53:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/65204 200 in 48 ms", "trace_id": "188fe6522a3b", "line_no": 58}
+{"ts": "2026-12-30T10:55:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/17498 200 in 48 ms", "trace_id": "8d1705e4f5a7", "line_no": 59}
+{"ts": "2026-12-30T10:57:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/84139 200 in 48 ms", "trace_id": "0c3e48f4214a", "line_no": 60}
+{"ts": "2026-12-30T10:59:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/5853 200 in 22 ms", "trace_id": "9b99d0d5c6cc", "line_no": 61}
+{"ts": "2026-12-30T11:00:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/12591 200 in 48 ms", "trace_id": "1b7c4e16049a", "line_no": 62}
+{"ts": "2026-12-30T11:02:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/71111 200 in 48 ms", "trace_id": "b3351a1d851e", "line_no": 63}
+{"ts": "2026-12-30T11:04:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/31898 200 in 22 ms", "trace_id": "19803b98df23", "line_no": 64}
+{"ts": "2026-12-30T11:05:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/33345 200 in 48 ms", "trace_id": "c2887d331f00", "line_no": 65}
+{"ts": "2026-12-30T11:07:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/22296 200 in 22 ms", "trace_id": "e625769b33c8", "line_no": 66}
+{"ts": "2026-12-30T11:07:55Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/60034 200 in 22 ms", "trace_id": "15f82617eddd", "line_no": 67}
+{"ts": "2026-12-30T11:09:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/10575 200 in 48 ms", "trace_id": "c296c74294f8", "line_no": 68}
+{"ts": "2026-12-30T11:10:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/69118 200 in 48 ms", "trace_id": "a48e9e72911b", "line_no": 69}
+{"ts": "2026-12-30T11:11:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/4581 200 in 22 ms", "trace_id": "934042820878", "line_no": 70}
+{"ts": "2026-12-30T11:11:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "GC pause of 284 ms", "trace_id": null, "line_no": 71}
+{"ts": "2026-12-30T11:13:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/66634 200 in 22 ms", "trace_id": "138ad6dd6030", "line_no": 72}
+{"ts": "2026-12-30T11:14:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/51986 200 in 48 ms", "trace_id": "c3e5a3bcd8d3", "line_no": 73}
+{"ts": "2026-12-30T11:16:10Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/5132 200 in 22 ms", "trace_id": "49a4495035c3", "line_no": 74}
+{"ts": "2026-12-30T11:18:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/49379 200 in 22 ms", "trace_id": "ccc6af31072a", "line_no": 75}
+{"ts": "2026-12-30T11:19:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/5565 200 in 48 ms", "trace_id": "37ed09054182", "line_no": 76}
+{"ts": "2026-12-30T11:20:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/4336 200 in 22 ms", "trace_id": "49468af4add6", "line_no": 77}
+{"ts": "2026-12-30T11:21:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/19749 200 in 48 ms", "trace_id": "159043d26dd0", "line_no": 78}
+{"ts": "2026-12-30T11:22:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/1848 200 in 22 ms", "trace_id": "d0eb156dbf5a", "line_no": 79}
+{"ts": "2026-12-30T11:24:38Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/59446 200 in 48 ms", "trace_id": "e13a60ae9fcd", "line_no": 80}
+{"ts": "2026-12-30T11:25:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/32654 200 in 48 ms", "trace_id": "765f1bb3258d", "line_no": 81}
+{"ts": "2026-12-30T11:27:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/32049 200 in 22 ms", "trace_id": "528d2c84b219", "line_no": 82}
+{"ts": "2026-12-30T11:28:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/7359 200 in 48 ms", "trace_id": "12d08f8bf437", "line_no": 83}
+{"ts": "2026-12-30T11:29:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/45053 200 in 48 ms", "trace_id": "c27021b154f1", "line_no": 84}
+{"ts": "2026-12-30T11:31:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/61571 200 in 22 ms", "trace_id": "31e9010684b5", "line_no": 85}
+{"ts": "2026-12-30T11:33:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/74759 200 in 48 ms", "trace_id": "b5bee3c7a1a2", "line_no": 86}
+{"ts": "2026-12-30T11:34:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/66116 200 in 22 ms", "trace_id": "d07f60625e15", "line_no": 87}
+{"ts": "2026-12-30T11:36:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/41217 200 in 48 ms", "trace_id": "40ab0b2d2616", "line_no": 88}
+{"ts": "2026-12-30T11:38:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/70616 200 in 48 ms", "trace_id": "2a011119b1e1", "line_no": 89}
+{"ts": "2026-12-30T11:39:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/64508 200 in 22 ms", "trace_id": "09eaa5219fdc", "line_no": 90}
+{"ts": "2026-12-30T11:41:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/83715 200 in 22 ms", "trace_id": "b0b54a20c8d6", "line_no": 91}
+{"ts": "2026-12-30T11:43:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/16513 200 in 48 ms", "trace_id": "28d763fdfb64", "line_no": 92}
+{"ts": "2026-12-30T11:45:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/96987 200 in 48 ms", "trace_id": "c6d5c4bb57f8", "line_no": 93}
+{"ts": "2026-12-30T11:47:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/55480 200 in 22 ms", "trace_id": "1f748f169c15", "line_no": 94}
+{"ts": "2026-12-30T11:49:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/95515 200 in 48 ms", "trace_id": "5cde36a09b49", "line_no": 95}
+{"ts": "2026-12-30T11:51:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/26658 200 in 22 ms", "trace_id": "edcba79d5b90", "line_no": 96}
+{"ts": "2026-12-30T11:51:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Metrics flushed: 208 series", "trace_id": null, "line_no": 97}
+{"ts": "2026-12-30T11:53:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/59648 200 in 22 ms", "trace_id": "000903a3f4a4", "line_no": 98}
+{"ts": "2026-12-30T11:55:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/89984 200 in 48 ms", "trace_id": "524ff6c31535", "line_no": 99}
+{"ts": "2026-12-30T11:57:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/56201 200 in 48 ms", "trace_id": "af78baa6cb98", "line_no": 100}
+{"ts": "2026-12-30T11:59:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/48637 200 in 48 ms", "trace_id": "b9d9db08b969", "line_no": 101}
+{"ts": "2026-12-30T12:01:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/53980 200 in 22 ms", "trace_id": "f03a9f38daf9", "line_no": 102}
+{"ts": "2026-12-30T12:03:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/68846 200 in 48 ms", "trace_id": "0e909e81ca93", "line_no": 103}
+{"ts": "2026-12-30T12:04:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/91771 200 in 22 ms", "trace_id": "d8ad777bf68d", "line_no": 104}
+{"ts": "2026-12-30T12:05:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/16552 200 in 48 ms", "trace_id": "5156bfeb16ba", "line_no": 105}
+{"ts": "2026-12-30T12:07:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/34896 200 in 48 ms", "trace_id": "25a4592a3d26", "line_no": 106}
+{"ts": "2026-12-30T12:09:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/20004 200 in 22 ms", "trace_id": "7a6cd915d8e8", "line_no": 107}
+{"ts": "2026-12-30T12:10:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/67311 200 in 48 ms", "trace_id": "b0c9d8fb2f08", "line_no": 108}
+{"ts": "2026-12-30T12:12:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/87135 200 in 48 ms", "trace_id": "e0565d490b2b", "line_no": 109}
+{"ts": "2026-12-30T12:14:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/3507 200 in 22 ms", "trace_id": "68018f4e63e3", "line_no": 110}
+{"ts": "2026-12-30T12:15:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/88012 200 in 48 ms", "trace_id": "0d2ef3aa25d6", "line_no": 111}
+{"ts": "2026-12-30T12:16:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/4301 200 in 48 ms", "trace_id": "258671fd3056", "line_no": 112}
+{"ts": "2026-12-30T12:17:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/26546 200 in 48 ms", "trace_id": "9cde8a35b1c1", "line_no": 113}
+{"ts": "2026-12-30T12:19:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/57805 200 in 48 ms", "trace_id": "f5c005c2bdb9", "line_no": 114}
+{"ts": "2026-12-30T12:20:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/48757 200 in 48 ms", "trace_id": "136ee1916a52", "line_no": 115}
+{"ts": "2026-12-30T12:23:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/4188 200 in 48 ms", "trace_id": "80dc7ba8ede8", "line_no": 116}
+{"ts": "2026-12-30T12:25:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/9171 200 in 48 ms", "trace_id": "1a19887908cb", "line_no": 117}
+{"ts": "2026-12-30T12:27:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/90308 200 in 22 ms", "trace_id": "b0308cb24265", "line_no": 118}
+{"ts": "2026-12-30T12:28:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/17532 200 in 48 ms", "trace_id": "292873cd220b", "line_no": 119}
+{"ts": "2026-12-30T12:30:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/55565 200 in 48 ms", "trace_id": "bd7c79eac609", "line_no": 120}
+{"ts": "2026-12-30T12:32:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/29242 200 in 22 ms", "trace_id": "67e7f5855e14", "line_no": 121}
+{"ts": "2026-12-30T12:33:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/79716 200 in 22 ms", "trace_id": "f4d4100b9a09", "line_no": 122}
+{"ts": "2026-12-30T12:35:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/90553 200 in 48 ms", "trace_id": "4dbbd741d2f2", "line_no": 123}
+{"ts": "2026-12-30T12:35:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "GC pause of 271 ms", "trace_id": null, "line_no": 124}
+{"ts": "2026-12-30T12:37:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/15931 200 in 22 ms", "trace_id": "dfff1f1c7e89", "line_no": 125}
+{"ts": "2026-12-30T12:38:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/14140 200 in 22 ms", "trace_id": "7055b19826ca", "line_no": 126}
+{"ts": "2026-12-30T12:39:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/19015 200 in 22 ms", "trace_id": "94878fe6c1e8", "line_no": 127}
+{"ts": "2026-12-30T12:41:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/89146 200 in 48 ms", "trace_id": "81ca5d93dfcf", "line_no": 128}
+{"ts": "2026-12-30T12:43:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/12592 200 in 48 ms", "trace_id": "d49cddc1a28e", "line_no": 129}
+{"ts": "2026-12-30T12:44:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/8198 200 in 48 ms", "trace_id": "e951d7dac40f", "line_no": 130}
+{"ts": "2026-12-30T12:45:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/12282 200 in 22 ms", "trace_id": "b542a9603ba8", "line_no": 131}
+{"ts": "2026-12-30T12:47:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/4652 200 in 22 ms", "trace_id": "6dd95ef0b5e8", "line_no": 132}
+{"ts": "2026-12-30T12:49:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/99877 200 in 48 ms", "trace_id": "5da77611ea10", "line_no": 133}
+{"ts": "2026-12-30T12:50:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/46023 200 in 48 ms", "trace_id": "f093a6f71efd", "line_no": 134}
+{"ts": "2026-12-30T12:52:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/2606 200 in 48 ms", "trace_id": "687dd3785063", "line_no": 135}
+{"ts": "2026-12-30T12:53:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/73751 200 in 48 ms", "trace_id": "c02d087a31c5", "line_no": 136}
+{"ts": "2026-12-30T12:54:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/84810 200 in 22 ms", "trace_id": "c9cd38e15129", "line_no": 137}
+{"ts": "2026-12-30T12:56:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/39179 200 in 22 ms", "trace_id": "b97a67e9430a", "line_no": 138}
+{"ts": "2026-12-30T12:58:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/42167 200 in 22 ms", "trace_id": "432e6c27d194", "line_no": 139}
+{"ts": "2026-12-30T13:00:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/82228 200 in 48 ms", "trace_id": "704e9ff87da7", "line_no": 140}
+{"ts": "2026-12-30T13:01:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/41091 200 in 22 ms", "trace_id": "8ac3405bf260", "line_no": 141}
+{"ts": "2026-12-30T13:03:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/67020 200 in 48 ms", "trace_id": "98618403a6a2", "line_no": 142}
+{"ts": "2026-12-30T13:04:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/20817 200 in 22 ms", "trace_id": "e8d9e911f411", "line_no": 143}
+{"ts": "2026-12-30T13:05:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/51475 200 in 22 ms", "trace_id": "ec81bbe4a3e7", "line_no": 144}
+{"ts": "2026-12-30T13:07:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/95669 200 in 48 ms", "trace_id": "4dc005ac053b", "line_no": 145}
+{"ts": "2026-12-30T13:09:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/6935 200 in 48 ms", "trace_id": "e98c57920b7d", "line_no": 146}
+{"ts": "2026-12-30T13:10:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/54649 200 in 22 ms", "trace_id": "3a83bfe42c8f", "line_no": 147}
+{"ts": "2026-12-30T13:12:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/33366 200 in 48 ms", "trace_id": "a0cbc9abb8c3", "line_no": 148}
+{"ts": "2026-12-30T13:14:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/91889 200 in 48 ms", "trace_id": "51e4c41816d9", "line_no": 149}
+{"ts": "2026-12-30T13:15:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/74629 200 in 22 ms", "trace_id": "db79a275041b", "line_no": 150}
+{"ts": "2026-12-30T13:16:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/93605 200 in 48 ms", "trace_id": "93fa4b49695f", "line_no": 151}
+{"ts": "2026-12-30T13:17:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/42704 200 in 22 ms", "trace_id": "e4ef5fd8f03f", "line_no": 152}
+{"ts": "2026-12-30T13:20:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/68353 200 in 22 ms", "trace_id": "16fb52ccf6a8", "line_no": 153}
+{"ts": "2026-12-30T13:20:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "GC pause of 371 ms", "trace_id": null, "line_no": 154}
+{"ts": "2026-12-30T13:22:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/76793 200 in 48 ms", "trace_id": "45499d628354", "line_no": 155}
+{"ts": "2026-12-30T13:24:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/74026 200 in 22 ms", "trace_id": "73a727160e32", "line_no": 156}
+{"ts": "2026-12-30T13:25:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/35275 200 in 22 ms", "trace_id": "5f74ca201a34", "line_no": 157}
+{"ts": "2026-12-30T13:27:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/91319 200 in 48 ms", "trace_id": "87522f56751c", "line_no": 158}
+{"ts": "2026-12-30T13:29:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/74828 200 in 22 ms", "trace_id": "1d9783e1dea0", "line_no": 159}
+{"ts": "2026-12-30T13:30:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/14867 200 in 22 ms", "trace_id": "67bfa8c14030", "line_no": 160}
+{"ts": "2026-12-30T13:32:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/27479 200 in 22 ms", "trace_id": "cb9664cc012e", "line_no": 161}
+{"ts": "2026-12-30T13:33:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/46573 200 in 22 ms", "trace_id": "b9e41a66aa6d", "line_no": 162}
+{"ts": "2026-12-30T13:35:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/49767 200 in 22 ms", "trace_id": "69049d54a1ed", "line_no": 163}
+{"ts": "2026-12-30T13:37:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/64595 200 in 22 ms", "trace_id": "d89d6c2a538b", "line_no": 164}
+{"ts": "2026-12-30T13:39:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/33559 200 in 22 ms", "trace_id": "97b63b33abc0", "line_no": 165}
+{"ts": "2026-12-30T13:40:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/48633 200 in 48 ms", "trace_id": "fde3661065aa", "line_no": 166}
+{"ts": "2026-12-30T13:41:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/65077 200 in 22 ms", "trace_id": "cd25ed0265b8", "line_no": 167}
+{"ts": "2026-12-30T13:43:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/97150 200 in 48 ms", "trace_id": "10071de22c4d", "line_no": 168}
+{"ts": "2026-12-30T13:44:38Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/84070 200 in 48 ms", "trace_id": "060945230378", "line_no": 169}
+{"ts": "2026-12-30T13:45:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/91748 200 in 22 ms", "trace_id": "8148b7529483", "line_no": 170}
+{"ts": "2026-12-30T13:47:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/31250 200 in 48 ms", "trace_id": "1678232709c9", "line_no": 171}
+{"ts": "2026-12-30T13:48:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Metrics flushed: 209 series", "trace_id": null, "line_no": 172}
+{"ts": "2026-12-30T13:49:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/58525 200 in 22 ms", "trace_id": "660da75be1d0", "line_no": 173}
+{"ts": "2026-12-30T13:52:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/16142 200 in 22 ms", "trace_id": "f9d44e6c38ce", "line_no": 174}
+{"ts": "2026-12-30T13:53:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/52301 200 in 22 ms", "trace_id": "3e22690b4689", "line_no": 175}
+{"ts": "2026-12-30T13:55:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/44733 200 in 48 ms", "trace_id": "7b846276e498", "line_no": 176}
+{"ts": "2026-12-30T13:57:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/67178 200 in 22 ms", "trace_id": "274587bc20b0", "line_no": 177}
+{"ts": "2026-12-30T13:59:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/24952 200 in 22 ms", "trace_id": "718c5a4cc936", "line_no": 178}
+{"ts": "2026-12-30T14:00:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/78152 200 in 48 ms", "trace_id": "e572676e09c3", "line_no": 179}
+{"ts": "2026-12-30T14:01:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/32756 200 in 22 ms", "trace_id": "3a5e48159ebd", "line_no": 180}
+{"ts": "2026-12-30T14:02:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/36756 200 in 22 ms", "trace_id": "5a5a21d58afa", "line_no": 181}
+{"ts": "2026-12-30T14:05:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/41653 200 in 48 ms", "trace_id": "660a0f3c04a0", "line_no": 182}
+{"ts": "2026-12-30T14:06:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/12887 200 in 22 ms", "trace_id": "cb52235264ea", "line_no": 183}
+{"ts": "2026-12-30T14:08:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/57635 200 in 48 ms", "trace_id": "ee37cb9e5495", "line_no": 184}
+{"ts": "2026-12-30T14:10:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/19611 200 in 22 ms", "trace_id": "61c7ad70e96c", "line_no": 185}
+{"ts": "2026-12-30T14:12:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/68403 200 in 22 ms", "trace_id": "84cde9d4332e", "line_no": 186}
+{"ts": "2026-12-30T14:13:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/82906 200 in 22 ms", "trace_id": "9c7673004f0f", "line_no": 187}
+{"ts": "2026-12-30T14:15:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/74870 200 in 22 ms", "trace_id": "e32e7960b096", "line_no": 188}
+{"ts": "2026-12-30T14:16:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/47377 200 in 48 ms", "trace_id": "9f58280618f6", "line_no": 189}
+{"ts": "2026-12-30T14:17:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/93994 200 in 48 ms", "trace_id": "4a8df24a156c", "line_no": 190}
+{"ts": "2026-12-30T14:18:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/40245 200 in 48 ms", "trace_id": "b68936c75af1", "line_no": 191}
+{"ts": "2026-12-30T14:19:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/89003 200 in 48 ms", "trace_id": "a731eac39286", "line_no": 192}
+{"ts": "2026-12-30T14:21:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/37662 200 in 22 ms", "trace_id": "301c1139859f", "line_no": 193}
+{"ts": "2026-12-30T14:23:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/89691 200 in 22 ms", "trace_id": "474c1553b8ed", "line_no": 194}
+{"ts": "2026-12-30T14:24:30Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/51574 200 in 48 ms", "trace_id": "d5353cac48b4", "line_no": 195}
+{"ts": "2026-12-30T14:25:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/75838 200 in 22 ms", "trace_id": "22db393094d3", "line_no": 196}
+{"ts": "2026-12-30T14:27:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/83447 200 in 48 ms", "trace_id": "03455b19c9fd", "line_no": 197}
+{"ts": "2026-12-30T14:28:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/50001 200 in 48 ms", "trace_id": "24257ccd0f55", "line_no": 198}
+{"ts": "2026-12-30T14:29:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/90746 200 in 48 ms", "trace_id": "eda5b4c3dabe", "line_no": 199}
+{"ts": "2026-12-30T14:31:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/76774 200 in 48 ms", "trace_id": "ae996dd0fd36", "line_no": 200}
+{"ts": "2026-12-30T14:32:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/42090 200 in 48 ms", "trace_id": "610f6f0dd3a9", "line_no": 201}
+{"ts": "2026-12-30T14:34:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/83111 200 in 22 ms", "trace_id": "abf8bd113aa5", "line_no": 202}
+{"ts": "2026-12-30T14:36:10Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/82239 200 in 48 ms", "trace_id": "5bd5db251ef0", "line_no": 203}
+{"ts": "2026-12-30T14:38:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/1668 200 in 48 ms", "trace_id": "e82c24797046", "line_no": 204}
+{"ts": "2026-12-30T14:39:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Metrics flushed: 220 series", "trace_id": null, "line_no": 205}
+{"ts": "2026-12-30T14:40:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/78045 200 in 48 ms", "trace_id": "ccad1338605a", "line_no": 206}
+{"ts": "2026-12-30T14:41:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/26901 200 in 48 ms", "trace_id": "f64233391e0d", "line_no": 207}
+{"ts": "2026-12-30T14:43:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/48627 200 in 22 ms", "trace_id": "7ced5b07d888", "line_no": 208}
+{"ts": "2026-12-30T14:45:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/63541 200 in 48 ms", "trace_id": "828ccb847d2b", "line_no": 209}
+{"ts": "2026-12-30T14:45:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/99526 200 in 48 ms", "trace_id": "a054ae691ea1", "line_no": 210}
+{"ts": "2026-12-30T14:47:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/61948 200 in 48 ms", "trace_id": "d79ab942410d", "line_no": 211}
+{"ts": "2026-12-30T14:48:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/98215 200 in 48 ms", "trace_id": "46172665e2a9", "line_no": 212}
+{"ts": "2026-12-30T14:49:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/21030 200 in 22 ms", "trace_id": "2d8d6f3e10b4", "line_no": 213}
+{"ts": "2026-12-30T14:50:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/98055 200 in 22 ms", "trace_id": "5aeceab66488", "line_no": 214}
+{"ts": "2026-12-30T14:51:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/15842 200 in 22 ms", "trace_id": "0a96e6c9e57c", "line_no": 215}
+{"ts": "2026-12-30T14:53:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/21573 200 in 22 ms", "trace_id": "e47bcb0fb8a1", "line_no": 216}
+{"ts": "2026-12-30T14:55:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/98281 200 in 22 ms", "trace_id": "60a9fcbd9468", "line_no": 217}
+{"ts": "2026-12-30T14:56:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/99528 200 in 48 ms", "trace_id": "3f63b78fd613", "line_no": 218}
+{"ts": "2026-12-30T14:58:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/52129 200 in 48 ms", "trace_id": "523464459839", "line_no": 219}
+{"ts": "2026-12-30T15:00:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/25276 200 in 48 ms", "trace_id": "e5c10e499148", "line_no": 220}
+{"ts": "2026-12-30T15:01:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/47349 200 in 48 ms", "trace_id": "e6618b151cd0", "line_no": 221}
+{"ts": "2026-12-30T15:02:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/96672 200 in 22 ms", "trace_id": "5c808ba4be9f", "line_no": 222}
+{"ts": "2026-12-30T15:04:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/99497 200 in 22 ms", "trace_id": "db7234d9c780", "line_no": 223}
+{"ts": "2026-12-30T15:06:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/48665 200 in 48 ms", "trace_id": "51e7d9f7ddba", "line_no": 224}
+{"ts": "2026-12-30T15:08:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/67593 200 in 48 ms", "trace_id": "bc2fca59c7cf", "line_no": 225}
+{"ts": "2026-12-30T15:10:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/28833 200 in 22 ms", "trace_id": "2404543f1a01", "line_no": 226}
+{"ts": "2026-12-30T15:11:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/32260 200 in 22 ms", "trace_id": "4fc2939c02af", "line_no": 227}
+{"ts": "2026-12-30T15:13:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/96467 200 in 48 ms", "trace_id": "41fe3fad2957", "line_no": 228}
+{"ts": "2026-12-30T15:15:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/42673 200 in 48 ms", "trace_id": "6b3e70f1f452", "line_no": 229}
+{"ts": "2026-12-30T15:17:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/18021 200 in 48 ms", "trace_id": "e558dd241c59", "line_no": 230}
+{"ts": "2026-12-30T15:18:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/79163 200 in 22 ms", "trace_id": "12329bb9e58d", "line_no": 231}
+{"ts": "2026-12-30T15:19:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/43276 200 in 22 ms", "trace_id": "d76dccca51e5", "line_no": 232}
+{"ts": "2026-12-30T15:21:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/34316 200 in 22 ms", "trace_id": "159db3a8ee76", "line_no": 233}
+{"ts": "2026-12-30T15:23:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/23428 200 in 22 ms", "trace_id": "71dc0f8cc47a", "line_no": 234}
+{"ts": "2026-12-30T15:24:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/18187 200 in 22 ms", "trace_id": "70ae9d51d237", "line_no": 235}
+{"ts": "2026-12-30T15:27:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/34904 200 in 48 ms", "trace_id": "cbf36d24e18f", "line_no": 236}
+{"ts": "2026-12-30T15:29:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/17399 200 in 48 ms", "trace_id": "c08490e77b24", "line_no": 237}
+{"ts": "2026-12-30T15:30:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/82962 200 in 48 ms", "trace_id": "a4c35f2cba7f", "line_no": 238}
+{"ts": "2026-12-30T15:32:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/75925 200 in 22 ms", "trace_id": "41fc053b6b47", "line_no": 239}
+{"ts": "2026-12-30T15:34:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/23148 200 in 48 ms", "trace_id": "230433958369", "line_no": 240}
+{"ts": "2026-12-30T15:35:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/36851 200 in 48 ms", "trace_id": "b37d7d2ba422", "line_no": 241}
+{"ts": "2026-12-30T15:37:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/19743 200 in 48 ms", "trace_id": "21536f847859", "line_no": 242}
+{"ts": "2026-12-30T15:38:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/96754 200 in 22 ms", "trace_id": "9989e252b520", "line_no": 243}
+{"ts": "2026-12-30T15:39:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/14191 200 in 48 ms", "trace_id": "7aca5a804144", "line_no": 244}
+{"ts": "2026-12-30T15:40:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/9784 200 in 48 ms", "trace_id": "f3c276ad23b7", "line_no": 245}
+{"ts": "2026-12-30T15:42:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/30275 200 in 22 ms", "trace_id": "51b1fec3f4da", "line_no": 246}
+{"ts": "2026-12-30T15:44:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/51403 200 in 22 ms", "trace_id": "bab8d074026e", "line_no": 247}
+{"ts": "2026-12-30T15:45:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "GC pause of 251 ms", "trace_id": null, "line_no": 248}
+{"ts": "2026-12-30T15:46:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/3742 200 in 22 ms", "trace_id": "fd082c11199b", "line_no": 249}
+{"ts": "2026-12-30T15:48:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/75374 200 in 48 ms", "trace_id": "6af9ee99e31b", "line_no": 250}
+{"ts": "2026-12-30T15:50:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/87866 200 in 22 ms", "trace_id": "d34799ff9191", "line_no": 251}
+{"ts": "2026-12-30T15:51:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/87921 200 in 48 ms", "trace_id": "ffb04d68df41", "line_no": 252}
+{"ts": "2026-12-30T15:53:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/59082 200 in 48 ms", "trace_id": "d178f96a9933", "line_no": 253}
+{"ts": "2026-12-30T15:55:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/85039 200 in 22 ms", "trace_id": "41d7cfcf6fed", "line_no": 254}
+{"ts": "2026-12-30T15:56:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/16364 200 in 22 ms", "trace_id": "e1bfb44d45f8", "line_no": 255}
+{"ts": "2026-12-30T15:58:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/59796 200 in 48 ms", "trace_id": "fcab1870ba18", "line_no": 256}
+{"ts": "2026-12-30T16:00:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/76554 200 in 22 ms", "trace_id": "b7e9f95ddeae", "line_no": 257}
+{"ts": "2026-12-30T16:01:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/75319 200 in 22 ms", "trace_id": "cc1746e02391", "line_no": 258}
+{"ts": "2026-12-30T16:03:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/43759 200 in 22 ms", "trace_id": "0eb77eb09180", "line_no": 259}
+{"ts": "2026-12-30T16:05:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/62676 200 in 22 ms", "trace_id": "9d3dac3f8bc5", "line_no": 260}
+{"ts": "2026-12-30T16:06:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/71285 200 in 48 ms", "trace_id": "7c63b1047173", "line_no": 261}
+{"ts": "2026-12-30T16:07:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/69846 200 in 48 ms", "trace_id": "66a7c287de1f", "line_no": 262}
+{"ts": "2026-12-30T16:08:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/73605 200 in 22 ms", "trace_id": "5de2a333de3c", "line_no": 263}
+{"ts": "2026-12-30T16:10:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/14711 200 in 22 ms", "trace_id": "f32c730a68fd", "line_no": 264}
+{"ts": "2026-12-30T16:11:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/12405 200 in 22 ms", "trace_id": "d98a5fcd2c7a", "line_no": 265}
+{"ts": "2026-12-30T16:13:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/95200 200 in 48 ms", "trace_id": "008f12190bbb", "line_no": 266}
+{"ts": "2026-12-30T16:15:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/42855 200 in 22 ms", "trace_id": "701f6c1a39da", "line_no": 267}
+{"ts": "2026-12-30T16:16:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/83745 200 in 48 ms", "trace_id": "3997ab2f2273", "line_no": 268}
+{"ts": "2026-12-30T16:17:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/37228 200 in 48 ms", "trace_id": "abb50ba7d4b2", "line_no": 269}
+{"ts": "2026-12-30T16:17:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/31327 200 in 48 ms", "trace_id": "6cce2a78c9f6", "line_no": 270}
+{"ts": "2026-12-30T16:18:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/89114 200 in 48 ms", "trace_id": "57eac0815220", "line_no": 271}
+{"ts": "2026-12-30T16:19:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/72224 200 in 48 ms", "trace_id": "3c27f8941574", "line_no": 272}
+{"ts": "2026-12-30T16:21:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/61445 200 in 22 ms", "trace_id": "b4882e2c2904", "line_no": 273}
+{"ts": "2026-12-30T16:21:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/11363 200 in 48 ms", "trace_id": "74fc90821edc", "line_no": 274}
+{"ts": "2026-12-30T16:23:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/86940 200 in 48 ms", "trace_id": "f5b4d3f7b8cf", "line_no": 275}
+{"ts": "2026-12-30T16:23:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "GC pause of 166 ms", "trace_id": null, "line_no": 276}
+{"ts": "2026-12-30T16:24:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/34902 200 in 22 ms", "trace_id": "2a45047e1aaf", "line_no": 277}
+{"ts": "2026-12-30T16:26:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/72783 200 in 48 ms", "trace_id": "2a086cac0a13", "line_no": 278}
+{"ts": "2026-12-30T16:27:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/20758 200 in 22 ms", "trace_id": "6ffd0993070a", "line_no": 279}
+{"ts": "2026-12-30T16:29:10Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/70750 200 in 48 ms", "trace_id": "ea8edd34edaf", "line_no": 280}
+{"ts": "2026-12-30T16:31:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/11225 200 in 22 ms", "trace_id": "396da494d35b", "line_no": 281}
+{"ts": "2026-12-30T16:32:30Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/38899 200 in 22 ms", "trace_id": "1444126befb8", "line_no": 282}
+{"ts": "2026-12-30T16:33:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/76938 200 in 22 ms", "trace_id": "4760bb3af41f", "line_no": 283}
+{"ts": "2026-12-30T16:35:38Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/52430 200 in 48 ms", "trace_id": "d19ba843d60e", "line_no": 284}
+{"ts": "2026-12-30T16:36:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/28091 200 in 48 ms", "trace_id": "b3dba01d4a55", "line_no": 285}
+{"ts": "2026-12-30T16:38:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/46561 200 in 22 ms", "trace_id": "41a746e4f241", "line_no": 286}
+{"ts": "2026-12-30T16:40:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/96680 200 in 22 ms", "trace_id": "2b31010a72c5", "line_no": 287}
+{"ts": "2026-12-30T16:41:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/66241 200 in 48 ms", "trace_id": "db3cbf2469d9", "line_no": 288}
+{"ts": "2026-12-30T16:44:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/42539 200 in 48 ms", "trace_id": "eeb231757bca", "line_no": 289}
+{"ts": "2026-12-30T16:46:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/4829 200 in 22 ms", "trace_id": "5cfd7cf67780", "line_no": 290}
+{"ts": "2026-12-30T16:47:55Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/30351 200 in 22 ms", "trace_id": "459846c551da", "line_no": 291}
+{"ts": "2026-12-30T16:48:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/17355 200 in 48 ms", "trace_id": "83a210ef995a", "line_no": 292}
+{"ts": "2026-12-30T16:49:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/84379 200 in 48 ms", "trace_id": "200a256a74bc", "line_no": 293}
+{"ts": "2026-12-30T16:52:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/2172 200 in 48 ms", "trace_id": "3db16d5f3be5", "line_no": 294}
+{"ts": "2026-12-30T16:53:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/12558 200 in 48 ms", "trace_id": "74674f005738", "line_no": 295}
+{"ts": "2026-12-30T16:54:55Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/35598 200 in 48 ms", "trace_id": "07d601925ba1", "line_no": 296}
+{"ts": "2026-12-30T16:56:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/45907 200 in 48 ms", "trace_id": "b523c4db8c85", "line_no": 297}
+{"ts": "2026-12-30T16:57:55Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/53648 200 in 22 ms", "trace_id": "1e3cd930bc3b", "line_no": 298}
+{"ts": "2026-12-30T16:58:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/26177 200 in 48 ms", "trace_id": "b7594297a369", "line_no": 299}
+{"ts": "2026-12-30T17:00:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/29977 200 in 48 ms", "trace_id": "4a495980b935", "line_no": 300}
+{"ts": "2026-12-30T17:02:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/26451 200 in 48 ms", "trace_id": "d4819e9b0356", "line_no": 301}
+{"ts": "2026-12-30T17:03:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/91464 200 in 48 ms", "trace_id": "b5ded85b67f3", "line_no": 302}
+{"ts": "2026-12-30T17:04:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/85710 200 in 22 ms", "trace_id": "cf8134314059", "line_no": 303}
+{"ts": "2026-12-30T17:05:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/36146 200 in 48 ms", "trace_id": "1a6ae0986a45", "line_no": 304}
+{"ts": "2026-12-30T17:06:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/24032 200 in 22 ms", "trace_id": "35cd14c52c15", "line_no": 305}
+{"ts": "2026-12-30T17:08:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/23796 200 in 22 ms", "trace_id": "4b018c04046f", "line_no": 306}
+{"ts": "2026-12-30T17:10:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/19021 200 in 48 ms", "trace_id": "3be01045d382", "line_no": 307}
+{"ts": "2026-12-30T17:12:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/63826 200 in 48 ms", "trace_id": "468aa95dac10", "line_no": 308}
+{"ts": "2026-12-30T17:14:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/3746 200 in 48 ms", "trace_id": "64999872b042", "line_no": 309}
+{"ts": "2026-12-30T17:15:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/77471 200 in 22 ms", "trace_id": "e6215c504edf", "line_no": 310}
+{"ts": "2026-12-30T17:17:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/37036 200 in 22 ms", "trace_id": "4396b2c1d861", "line_no": 311}
+{"ts": "2026-12-30T17:18:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/44602 200 in 48 ms", "trace_id": "1b7fd1a5bf37", "line_no": 312}
+{"ts": "2026-12-30T17:20:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/42629 200 in 22 ms", "trace_id": "daccd66d70ec", "line_no": 313}
+{"ts": "2026-12-30T17:21:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/9642 200 in 22 ms", "trace_id": "4f4813461c40", "line_no": 314}
+{"ts": "2026-12-30T17:22:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/35745 200 in 22 ms", "trace_id": "e34985aa0c50", "line_no": 315}
+{"ts": "2026-12-30T17:23:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/34094 200 in 48 ms", "trace_id": "50ffb5fc8322", "line_no": 316}
+{"ts": "2026-12-30T17:24:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/38702 200 in 22 ms", "trace_id": "d435893d35b0", "line_no": 317}
+{"ts": "2026-12-30T17:26:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/17735 200 in 48 ms", "trace_id": "089a3697a2dc", "line_no": 318}
+{"ts": "2026-12-30T17:29:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/16596 200 in 48 ms", "trace_id": "b9c29f8da273", "line_no": 319}
+{"ts": "2026-12-30T17:29:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/64000 200 in 48 ms", "trace_id": "9b20b2e2dba2", "line_no": 320}
+{"ts": "2026-12-30T17:30:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/37419 200 in 48 ms", "trace_id": "7c33ceabee31", "line_no": 321}
+{"ts": "2026-12-30T17:31:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/25082 200 in 48 ms", "trace_id": "c57140299115", "line_no": 322}
+{"ts": "2026-12-30T17:32:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "Slow call to config-service took 880 ms", "trace_id": null, "line_no": 323}
+{"ts": "2026-12-30T17:33:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/57181 200 in 22 ms", "trace_id": "decfd67e8415", "line_no": 324}
+{"ts": "2026-12-30T17:35:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/10859 200 in 48 ms", "trace_id": "75e4c0d1a632", "line_no": 325}
+{"ts": "2026-12-30T17:36:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/92038 200 in 22 ms", "trace_id": "69b2b1a51cc5", "line_no": 326}
+{"ts": "2026-12-30T17:37:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/10728 200 in 22 ms", "trace_id": "03c20ad62f15", "line_no": 327}
+{"ts": "2026-12-30T17:39:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/67716 200 in 22 ms", "trace_id": "933528f10553", "line_no": 328}
+{"ts": "2026-12-30T17:40:38Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/24157 200 in 48 ms", "trace_id": "5a3c16b95d23", "line_no": 329}
+{"ts": "2026-12-30T17:41:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/39258 200 in 48 ms", "trace_id": "c4088475486a", "line_no": 330}
+{"ts": "2026-12-30T17:43:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/91458 200 in 22 ms", "trace_id": "1d5453c47a8a", "line_no": 331}
+{"ts": "2026-12-30T17:45:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/25776 200 in 22 ms", "trace_id": "8d58060573d4", "line_no": 332}
+{"ts": "2026-12-30T17:46:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/47561 200 in 22 ms", "trace_id": "4b71963a5d71", "line_no": 333}
+{"ts": "2026-12-30T17:48:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/23810 200 in 48 ms", "trace_id": "5f2c0747bdde", "line_no": 334}
+{"ts": "2026-12-30T17:49:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/89420 200 in 48 ms", "trace_id": "160153aa4ff6", "line_no": 335}
+{"ts": "2026-12-30T17:51:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/32291 200 in 22 ms", "trace_id": "4b8255c42235", "line_no": 336}
+{"ts": "2026-12-30T17:53:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/14022 200 in 48 ms", "trace_id": "1a01f25c5a1d", "line_no": 337}
+{"ts": "2026-12-30T17:55:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/48279 200 in 22 ms", "trace_id": "d87b28636b0e", "line_no": 338}
+{"ts": "2026-12-30T17:56:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/83142 200 in 22 ms", "trace_id": "f1e2c57977e4", "line_no": 339}
+{"ts": "2026-12-30T17:57:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/39217 200 in 22 ms", "trace_id": "67d20998149c", "line_no": 340}
+{"ts": "2026-12-30T17:59:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/52144 200 in 48 ms", "trace_id": "fb87df01b9b0", "line_no": 341}
+{"ts": "2026-12-30T18:01:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/42031 200 in 22 ms", "trace_id": "acd910c75ea9", "line_no": 342}
+{"ts": "2026-12-30T18:01:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/66893 200 in 48 ms", "trace_id": "d87d642f7d90", "line_no": 343}
+{"ts": "2026-12-30T18:03:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/70386 200 in 48 ms", "trace_id": "7aa54f21c0e1", "line_no": 344}
+{"ts": "2026-12-30T18:05:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/72168 200 in 48 ms", "trace_id": "c36d68929461", "line_no": 345}
+{"ts": "2026-12-30T18:06:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/11071 200 in 48 ms", "trace_id": "702de1f75c02", "line_no": 346}
+{"ts": "2026-12-30T18:08:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/26417 200 in 48 ms", "trace_id": "1f24cbade7b6", "line_no": 347}
+{"ts": "2026-12-30T18:09:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/63146 200 in 48 ms", "trace_id": "e6bc41839b56", "line_no": 348}
+{"ts": "2026-12-30T18:10:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/86739 200 in 22 ms", "trace_id": "2f0a565bf0e7", "line_no": 349}
+{"ts": "2026-12-30T18:12:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/10700 200 in 22 ms", "trace_id": "aa626fee5a37", "line_no": 350}
+{"ts": "2026-12-30T18:14:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/39506 200 in 48 ms", "trace_id": "3a87ce0fdb14", "line_no": 351}
+{"ts": "2026-12-30T18:15:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/49340 200 in 22 ms", "trace_id": "1623b51b60b9", "line_no": 352}
+{"ts": "2026-12-30T18:17:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/79812 200 in 48 ms", "trace_id": "ee4b3f8a1f42", "line_no": 353}
+{"ts": "2026-12-30T18:19:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/77828 200 in 22 ms", "trace_id": "662567396521", "line_no": 354}
+{"ts": "2026-12-30T18:21:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Metrics flushed: 202 series", "trace_id": null, "line_no": 355}
+{"ts": "2026-12-30T18:21:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/11805 200 in 22 ms", "trace_id": "3a6c406f0562", "line_no": 356}
+{"ts": "2026-12-30T18:22:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/44326 200 in 48 ms", "trace_id": "0363d1b87b34", "line_no": 357}
+{"ts": "2026-12-30T18:24:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/14214 200 in 48 ms", "trace_id": "f02d8cad2e0f", "line_no": 358}
+{"ts": "2026-12-30T18:25:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/16191 200 in 22 ms", "trace_id": "4d281cb5675f", "line_no": 359}
+{"ts": "2026-12-30T18:26:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/3691 200 in 22 ms", "trace_id": "9882b49fd253", "line_no": 360}
+{"ts": "2026-12-30T18:28:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/30780 200 in 48 ms", "trace_id": "e3db735cfe43", "line_no": 361}
+{"ts": "2026-12-30T18:29:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/47000 200 in 48 ms", "trace_id": "f320ebce0e34", "line_no": 362}
+{"ts": "2026-12-30T18:31:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/37613 200 in 48 ms", "trace_id": "325cf9c6cd2a", "line_no": 363}
+{"ts": "2026-12-30T18:33:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/89350 200 in 22 ms", "trace_id": "23da1d33fc63", "line_no": 364}
+{"ts": "2026-12-30T18:35:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/86068 200 in 22 ms", "trace_id": "d9bdf608647f", "line_no": 365}
+{"ts": "2026-12-30T18:36:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/65146 200 in 22 ms", "trace_id": "0f4bae0961cb", "line_no": 366}
+{"ts": "2026-12-30T18:38:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/84755 200 in 22 ms", "trace_id": "f3e592ae1dd6", "line_no": 367}
+{"ts": "2026-12-30T18:41:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/57757 200 in 22 ms", "trace_id": "838bedb6238b", "line_no": 368}
+{"ts": "2026-12-30T18:43:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/92941 200 in 48 ms", "trace_id": "b0f09aa00b4c", "line_no": 369}
+{"ts": "2026-12-30T18:44:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/56619 200 in 22 ms", "trace_id": "7c150d1e8179", "line_no": 370}
+{"ts": "2026-12-30T18:46:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/20010 200 in 22 ms", "trace_id": "760d7daad296", "line_no": 371}
+{"ts": "2026-12-30T18:48:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/89714 200 in 48 ms", "trace_id": "ce0d9ad56529", "line_no": 372}
+{"ts": "2026-12-30T18:50:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/93488 200 in 22 ms", "trace_id": "1bbd98804c0f", "line_no": 373}
+{"ts": "2026-12-30T18:52:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/97433 200 in 48 ms", "trace_id": "3e42f05e3245", "line_no": 374}
+{"ts": "2026-12-30T18:53:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/98446 200 in 48 ms", "trace_id": "71690fc89bd2", "line_no": 375}
+{"ts": "2026-12-30T18:54:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/55261 200 in 48 ms", "trace_id": "c7ca1fb6be0d", "line_no": 376}
+{"ts": "2026-12-30T18:55:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/9265 200 in 48 ms", "trace_id": "86fd976e44b6", "line_no": 377}
+{"ts": "2026-12-30T18:55:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/53038 200 in 48 ms", "trace_id": "d4cab35fdf88", "line_no": 378}
+{"ts": "2026-12-30T18:57:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 379}
+{"ts": "2026-12-30T18:57:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/34004 200 in 22 ms", "trace_id": "cb6c0e83c8b3", "line_no": 380}
+{"ts": "2026-12-30T18:59:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/12141 200 in 48 ms", "trace_id": "61b5131c5575", "line_no": 381}
+{"ts": "2026-12-30T19:00:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/54332 200 in 22 ms", "trace_id": "ccea4ba6700e", "line_no": 382}
+{"ts": "2026-12-30T19:02:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/95453 200 in 22 ms", "trace_id": "d2f8403c261e", "line_no": 383}
+{"ts": "2026-12-30T19:03:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/97278 200 in 48 ms", "trace_id": "d5530517ab9a", "line_no": 384}
+{"ts": "2026-12-30T19:05:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/13209 200 in 22 ms", "trace_id": "122d4f5a89e5", "line_no": 385}
+{"ts": "2026-12-30T19:07:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/69005 200 in 48 ms", "trace_id": "7a7295ede5cf", "line_no": 386}
+{"ts": "2026-12-30T19:07:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/54513 200 in 22 ms", "trace_id": "5d607f94f759", "line_no": 387}
+{"ts": "2026-12-30T19:10:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/2292 200 in 22 ms", "trace_id": "05988131dc7c", "line_no": 388}
+{"ts": "2026-12-30T19:11:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/15720 200 in 22 ms", "trace_id": "7d2b09fc9781", "line_no": 389}
+{"ts": "2026-12-30T19:12:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/45336 200 in 48 ms", "trace_id": "48ba0282ae95", "line_no": 390}
+{"ts": "2026-12-30T19:13:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/74450 200 in 48 ms", "trace_id": "6be595cc5c51", "line_no": 391}
+{"ts": "2026-12-30T19:15:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/75887 200 in 22 ms", "trace_id": "aa00a2a5202f", "line_no": 392}
+{"ts": "2026-12-30T19:17:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/22526 200 in 48 ms", "trace_id": "24fe49cfa452", "line_no": 393}
+{"ts": "2026-12-30T19:19:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/38783 200 in 22 ms", "trace_id": "214ff7161c73", "line_no": 394}
+{"ts": "2026-12-30T19:20:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/9830 200 in 22 ms", "trace_id": "b9c19791201f", "line_no": 395}
+{"ts": "2026-12-30T19:23:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/50012 200 in 48 ms", "trace_id": "1dd7e0e5033b", "line_no": 396}
+{"ts": "2026-12-30T19:25:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/62409 200 in 48 ms", "trace_id": "896670192dde", "line_no": 397}
+{"ts": "2026-12-30T19:27:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/40371 200 in 48 ms", "trace_id": "92fc3bc7f173", "line_no": 398}
+{"ts": "2026-12-30T19:28:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/8864 200 in 48 ms", "trace_id": "b340267e5fa9", "line_no": 399}
+{"ts": "2026-12-30T19:29:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/71386 200 in 22 ms", "trace_id": "005002f9bad3", "line_no": 400}
+{"ts": "2026-12-30T19:31:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/46999 200 in 22 ms", "trace_id": "930cc86eac25", "line_no": 401}
+{"ts": "2026-12-30T19:33:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/25868 200 in 22 ms", "trace_id": "973adfce6783", "line_no": 402}
+{"ts": "2026-12-30T19:34:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/27901 200 in 22 ms", "trace_id": "c6f128445597", "line_no": 403}
+{"ts": "2026-12-30T19:36:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/10709 200 in 48 ms", "trace_id": "967cb8f69e75", "line_no": 404}
+{"ts": "2026-12-30T19:37:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/85975 200 in 22 ms", "trace_id": "df0dbf97bc09", "line_no": 405}
+{"ts": "2026-12-30T19:38:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/44628 200 in 48 ms", "trace_id": "1b7f4f122685", "line_no": 406}
+{"ts": "2026-12-30T19:39:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/98920 200 in 48 ms", "trace_id": "f14720a1fe9d", "line_no": 407}
+{"ts": "2026-12-30T19:40:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/14075 200 in 22 ms", "trace_id": "a5578815419a", "line_no": 408}
+{"ts": "2026-12-30T19:42:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/39284 200 in 48 ms", "trace_id": "b0d16cc51440", "line_no": 409}
+{"ts": "2026-12-30T19:43:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/44023 200 in 48 ms", "trace_id": "5b9acc122921", "line_no": 410}
+{"ts": "2026-12-30T19:44:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Metrics flushed: 239 series", "trace_id": null, "line_no": 411}
+{"ts": "2026-12-30T19:44:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/18686 200 in 22 ms", "trace_id": "bb1a1be124d0", "line_no": 412}
+{"ts": "2026-12-30T19:45:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/60899 200 in 48 ms", "trace_id": "c26298264fd2", "line_no": 413}
+{"ts": "2026-12-30T19:46:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/70831 200 in 48 ms", "trace_id": "f7e69e0c9382", "line_no": 414}
+{"ts": "2026-12-30T19:47:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/39046 200 in 22 ms", "trace_id": "8517a8a69e83", "line_no": 415}
+{"ts": "2026-12-30T19:48:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/60886 200 in 22 ms", "trace_id": "f5822759558c", "line_no": 416}
+{"ts": "2026-12-30T19:50:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/81276 200 in 48 ms", "trace_id": "1ed0c256c836", "line_no": 417}
+{"ts": "2026-12-30T19:51:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/40750 200 in 48 ms", "trace_id": "22874e718d82", "line_no": 418}
+{"ts": "2026-12-30T19:53:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/96791 200 in 48 ms", "trace_id": "ce3bfff1709d", "line_no": 419}
+{"ts": "2026-12-30T19:55:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/81688 200 in 22 ms", "trace_id": "c6fb1e2d6e00", "line_no": 420}
+{"ts": "2026-12-30T19:57:10Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/17393 200 in 48 ms", "trace_id": "faf8fbeb1c24", "line_no": 421}
+{"ts": "2026-12-30T19:58:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/16105 200 in 48 ms", "trace_id": "b39464692348", "line_no": 422}
+{"ts": "2026-12-30T20:00:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/46393 200 in 22 ms", "trace_id": "3aff8050681d", "line_no": 423}
+{"ts": "2026-12-30T20:01:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/76146 200 in 22 ms", "trace_id": "626bd52d5f31", "line_no": 424}
+{"ts": "2026-12-30T20:02:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/71790 200 in 22 ms", "trace_id": "0d99412478f5", "line_no": 425}
+{"ts": "2026-12-30T20:03:43Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/1002 200 in 48 ms", "trace_id": "f60d2ef9f480", "line_no": 426}
+{"ts": "2026-12-30T20:05:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/61807 200 in 48 ms", "trace_id": "aad9172a43bf", "line_no": 427}
+{"ts": "2026-12-30T20:05:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/9442 200 in 48 ms", "trace_id": "2bcf316bcd6f", "line_no": 428}
+{"ts": "2026-12-30T20:07:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/1228 200 in 48 ms", "trace_id": "881f6a1bb827", "line_no": 429}
+{"ts": "2026-12-30T20:09:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/93057 200 in 48 ms", "trace_id": "9e40484298d8", "line_no": 430}
+{"ts": "2026-12-30T20:11:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/39102 200 in 22 ms", "trace_id": "e9ea7a34ce0f", "line_no": 431}
+{"ts": "2026-12-30T20:12:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/88734 200 in 48 ms", "trace_id": "e66fef0ef449", "line_no": 432}
+{"ts": "2026-12-30T20:13:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/67546 200 in 22 ms", "trace_id": "ae8f18cf62a1", "line_no": 433}
+{"ts": "2026-12-30T20:14:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/73596 200 in 22 ms", "trace_id": "a20e8720296d", "line_no": 434}
+{"ts": "2026-12-30T20:15:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/66124 200 in 22 ms", "trace_id": "72f40d2e8f90", "line_no": 435}
+{"ts": "2026-12-30T20:16:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/26292 200 in 22 ms", "trace_id": "7d188509bc1e", "line_no": 436}
+{"ts": "2026-12-30T20:18:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/57628 200 in 48 ms", "trace_id": "374e0115203f", "line_no": 437}
+{"ts": "2026-12-30T20:20:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/32257 200 in 22 ms", "trace_id": "4fb0ffe62ed5", "line_no": 438}
+{"ts": "2026-12-30T20:22:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/52725 200 in 22 ms", "trace_id": "4d6771ae24a4", "line_no": 439}
+{"ts": "2026-12-30T20:24:30Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/43323 200 in 22 ms", "trace_id": "5039aed94f2b", "line_no": 440}
+{"ts": "2026-12-30T20:25:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 441}
+{"ts": "2026-12-30T20:25:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/47852 200 in 48 ms", "trace_id": "8f55caafc76a", "line_no": 442}
+{"ts": "2026-12-30T20:27:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/8597 200 in 48 ms", "trace_id": "c0fda0b800ff", "line_no": 443}
+{"ts": "2026-12-30T20:28:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/6084 200 in 48 ms", "trace_id": "4629ebfc77f5", "line_no": 444}
+{"ts": "2026-12-30T20:29:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/88404 200 in 48 ms", "trace_id": "93bebd6996d2", "line_no": 445}
+{"ts": "2026-12-30T20:30:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "Debug logging enabled, connecting with password=example-only-123 api_key=FAKE-KEY-0000", "trace_id": null, "line_no": 446}
+{"ts": "2026-12-30T20:30:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "DB connection string: postgresql://profile_app:FAKE-pass-9876@db.internal:5432/profiles", "trace_id": null, "line_no": 447}
+{"ts": "2026-12-30T20:30:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Outgoing request header Authorization: Bearer FAKE-TOKEN-abc123", "trace_id": null, "line_no": 448}
+{"ts": "2026-12-30T20:30:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1958 bytes", "trace_id": "d6fb3cb0e06a", "line_no": 449}
+{"ts": "2026-12-30T20:30:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1749 bytes", "trace_id": "4c82c3e9f597", "line_no": 450}
+{"ts": "2026-12-30T20:31:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/73431 200 in 48 ms", "trace_id": "5f9b963f67c5", "line_no": 451}
+{"ts": "2026-12-30T20:31:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2741 bytes", "trace_id": "508962af1e60", "line_no": 452}
+{"ts": "2026-12-30T20:31:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2237 bytes", "trace_id": "d78fea6e3b83", "line_no": 453}
+{"ts": "2026-12-30T20:32:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/92642 200 in 48 ms", "trace_id": "a7a19b86a2ce", "line_no": 454}
+{"ts": "2026-12-30T20:32:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3737 bytes", "trace_id": "692e2a238002", "line_no": 455}
+{"ts": "2026-12-30T20:32:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2159 bytes", "trace_id": "d20eff938ade", "line_no": 456}
+{"ts": "2026-12-30T20:32:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3583 bytes", "trace_id": "9fce1d3a98ce", "line_no": 457}
+{"ts": "2026-12-30T20:33:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2296 bytes", "trace_id": "3607709ad4b9", "line_no": 458}
+{"ts": "2026-12-30T20:33:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/71977 200 in 48 ms", "trace_id": "cd6f54615c29", "line_no": 459}
+{"ts": "2026-12-30T20:33:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1646 bytes", "trace_id": "14d6977212ad", "line_no": 460}
+{"ts": "2026-12-30T20:34:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3286 bytes", "trace_id": "dce05a619449", "line_no": 461}
+{"ts": "2026-12-30T20:34:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/86238 200 in 48 ms", "trace_id": "048a9316dafb", "line_no": 462}
+{"ts": "2026-12-30T20:34:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3532 bytes", "trace_id": "ef3c6ffc0799", "line_no": 463}
+{"ts": "2026-12-30T20:35:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3851 bytes", "trace_id": "304458192360", "line_no": 464}
+{"ts": "2026-12-30T20:35:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1116 bytes", "trace_id": "f0d565be3706", "line_no": 465}
+{"ts": "2026-12-30T20:35:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/78328 200 in 48 ms", "trace_id": "6bb1df04e1d2", "line_no": 466}
+{"ts": "2026-12-30T20:36:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2595 bytes", "trace_id": "a00ac692f84b", "line_no": 467}
+{"ts": "2026-12-30T20:36:27Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1786 bytes", "trace_id": "eb1e7de181c9", "line_no": 468}
+{"ts": "2026-12-30T20:37:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3078 bytes", "trace_id": "9d89b942972d", "line_no": 469}
+{"ts": "2026-12-30T20:37:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/19043 200 in 48 ms", "trace_id": "2e1eaa2fae5d", "line_no": 470}
+{"ts": "2026-12-30T20:37:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3887 bytes", "trace_id": "122fdfd183f9", "line_no": 471}
+{"ts": "2026-12-30T20:38:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1709 bytes", "trace_id": "fbdb3bdd2a54", "line_no": 472}
+{"ts": "2026-12-30T20:38:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2497 bytes", "trace_id": "28e3c3162899", "line_no": 473}
+{"ts": "2026-12-30T20:38:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/28952 200 in 48 ms", "trace_id": "44e72cccdb1e", "line_no": 474}
+{"ts": "2026-12-30T20:39:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3003 bytes", "trace_id": "1df0d0eb570c", "line_no": 475}
+{"ts": "2026-12-30T20:39:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1291 bytes", "trace_id": "77d3154fa114", "line_no": 476}
+{"ts": "2026-12-30T20:39:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2705 bytes", "trace_id": "6da7b06bd7aa", "line_no": 477}
+{"ts": "2026-12-30T20:40:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/83748 200 in 48 ms", "trace_id": "753a384f3141", "line_no": 478}
+{"ts": "2026-12-30T20:40:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1113 bytes", "trace_id": "9af14f0512a4", "line_no": 479}
+{"ts": "2026-12-30T20:40:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3888 bytes", "trace_id": "4a7365d98f76", "line_no": 480}
+{"ts": "2026-12-30T20:40:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/44264 200 in 22 ms", "trace_id": "6bd7b9dfd8f1", "line_no": 481}
+{"ts": "2026-12-30T20:41:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3393 bytes", "trace_id": "fc008c7066e8", "line_no": 482}
+{"ts": "2026-12-30T20:41:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3741 bytes", "trace_id": "4441a69f9c3d", "line_no": 483}
+{"ts": "2026-12-30T20:42:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3785 bytes", "trace_id": "ade61e8c62a6", "line_no": 484}
+{"ts": "2026-12-30T20:42:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1799 bytes", "trace_id": "59329bfb6725", "line_no": 485}
+{"ts": "2026-12-30T20:43:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/70161 200 in 48 ms", "trace_id": "1c1836e351a2", "line_no": 486}
+{"ts": "2026-12-30T20:43:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1119 bytes", "trace_id": "e686438645a8", "line_no": 487}
+{"ts": "2026-12-30T20:43:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3913 bytes", "trace_id": "ee90a1ce8120", "line_no": 488}
+{"ts": "2026-12-30T20:44:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/5429 200 in 48 ms", "trace_id": "1cda2beb7b5b", "line_no": 489}
+{"ts": "2026-12-30T20:44:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1445 bytes", "trace_id": "0185d55ac813", "line_no": 490}
+{"ts": "2026-12-30T20:45:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3976 bytes", "trace_id": "572c30cba2f0", "line_no": 491}
+{"ts": "2026-12-30T20:45:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2685 bytes", "trace_id": "7c95fc4708f2", "line_no": 492}
+{"ts": "2026-12-30T20:45:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/49784 200 in 48 ms", "trace_id": "e097e7a35ba6", "line_no": 493}
+{"ts": "2026-12-30T20:46:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1361 bytes", "trace_id": "7bd3b787f3d7", "line_no": 494}
+{"ts": "2026-12-30T20:46:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2845 bytes", "trace_id": "cbe0153c347f", "line_no": 495}
+{"ts": "2026-12-30T20:47:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3320 bytes", "trace_id": "7ed0304b8aa2", "line_no": 496}
+{"ts": "2026-12-30T20:47:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2008 bytes", "trace_id": "35b71a28b901", "line_no": 497}
+{"ts": "2026-12-30T20:47:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/40945 200 in 48 ms", "trace_id": "cb840e7fbaf7", "line_no": 498}
+{"ts": "2026-12-30T20:48:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1003 bytes", "trace_id": "c208883391cb", "line_no": 499}
+{"ts": "2026-12-30T20:48:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3813 bytes", "trace_id": "949ba4871e52", "line_no": 500}
+{"ts": "2026-12-30T20:48:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/46351 200 in 22 ms", "trace_id": "9f986f405bab", "line_no": 501}
+{"ts": "2026-12-30T20:48:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2750 bytes", "trace_id": "b40bc1cb09aa", "line_no": 502}
+{"ts": "2026-12-30T20:49:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1635 bytes", "trace_id": "6166f00c397b", "line_no": 503}
+{"ts": "2026-12-30T20:49:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/82526 200 in 22 ms", "trace_id": "80b530d4fdcc", "line_no": 504}
+{"ts": "2026-12-30T20:50:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3171 bytes", "trace_id": "66ea4545261b", "line_no": 505}
+{"ts": "2026-12-30T20:50:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1291 bytes", "trace_id": "3322cd95ab91", "line_no": 506}
+{"ts": "2026-12-30T20:50:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/25301 200 in 22 ms", "trace_id": "a5e7c676a44c", "line_no": 507}
+{"ts": "2026-12-30T20:51:16Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1761 bytes", "trace_id": "b7a1e11f0f01", "line_no": 508}
+{"ts": "2026-12-30T20:51:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3291 bytes", "trace_id": "c73d1add2093", "line_no": 509}
+{"ts": "2026-12-30T20:52:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=862 bytes", "trace_id": "64d1f7bb2bd0", "line_no": 510}
+{"ts": "2026-12-30T20:52:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/11494 200 in 22 ms", "trace_id": "0229d47595b6", "line_no": 511}
+{"ts": "2026-12-30T20:52:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1972 bytes", "trace_id": "9253e04d27d3", "line_no": 512}
+{"ts": "2026-12-30T20:53:10Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1109 bytes", "trace_id": "9dfd8544c2ec", "line_no": 513}
+{"ts": "2026-12-30T20:53:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/23282 200 in 22 ms", "trace_id": "4c6312b66d47", "line_no": 514}
+{"ts": "2026-12-30T20:53:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2174 bytes", "trace_id": "448996bb09d1", "line_no": 515}
+{"ts": "2026-12-30T20:54:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1854 bytes", "trace_id": "1fe0ad283910", "line_no": 516}
+{"ts": "2026-12-30T20:54:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3076 bytes", "trace_id": "5c5560293793", "line_no": 517}
+{"ts": "2026-12-30T20:55:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2355 bytes", "trace_id": "30b14ce25c7b", "line_no": 518}
+{"ts": "2026-12-30T20:55:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/18655 200 in 48 ms", "trace_id": "958cbb8b4069", "line_no": 519}
+{"ts": "2026-12-30T20:55:27Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3473 bytes", "trace_id": "8476557c9055", "line_no": 520}
+{"ts": "2026-12-30T20:56:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1826 bytes", "trace_id": "89ec9ebfaf47", "line_no": 521}
+{"ts": "2026-12-30T20:56:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3832 bytes", "trace_id": "b4f98b98ce85", "line_no": 522}
+{"ts": "2026-12-30T20:56:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/46552 200 in 22 ms", "trace_id": "abf43f9bc47d", "line_no": 523}
+{"ts": "2026-12-30T20:57:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2077 bytes", "trace_id": "a9b26687228c", "line_no": 524}
+{"ts": "2026-12-30T20:57:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1802 bytes", "trace_id": "c425cff3d987", "line_no": 525}
+{"ts": "2026-12-30T20:57:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/9990 200 in 48 ms", "trace_id": "b8371f5f62ee", "line_no": 526}
+{"ts": "2026-12-30T20:58:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3867 bytes", "trace_id": "57eb552a869e", "line_no": 527}
+{"ts": "2026-12-30T20:58:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1848 bytes", "trace_id": "4dee49d75b3c", "line_no": 528}
+{"ts": "2026-12-30T20:58:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2443 bytes", "trace_id": "efc0f2f66e30", "line_no": 529}
+{"ts": "2026-12-30T20:59:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/8618 200 in 22 ms", "trace_id": "908e700dbaab", "line_no": 530}
+{"ts": "2026-12-30T20:59:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=834 bytes", "trace_id": "f4642c45ee31", "line_no": 531}
+{"ts": "2026-12-30T20:59:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2791 bytes", "trace_id": "a81f64e3c4d1", "line_no": 532}
+{"ts": "2026-12-30T20:59:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3726 bytes", "trace_id": "9c5d727c9736", "line_no": 533}
+{"ts": "2026-12-30T21:00:29Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3266 bytes", "trace_id": "9a1f7fadbda0", "line_no": 534}
+{"ts": "2026-12-30T21:00:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/90334 200 in 22 ms", "trace_id": "2ba120614716", "line_no": 535}
+{"ts": "2026-12-30T21:00:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3740 bytes", "trace_id": "ee49e04bdc33", "line_no": 536}
+{"ts": "2026-12-30T21:01:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3073 bytes", "trace_id": "c9dfa3fdccb2", "line_no": 537}
+{"ts": "2026-12-30T21:01:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3965 bytes", "trace_id": "63c60deea61f", "line_no": 538}
+{"ts": "2026-12-30T21:02:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=911 bytes", "trace_id": "5b20c671fb32", "line_no": 539}
+{"ts": "2026-12-30T21:02:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/9967 200 in 48 ms", "trace_id": "7ac591f36f3d", "line_no": 540}
+{"ts": "2026-12-30T21:02:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1147 bytes", "trace_id": "195ddcca1169", "line_no": 541}
+{"ts": "2026-12-30T21:03:17Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1743 bytes", "trace_id": "88b982cea8b2", "line_no": 542}
+{"ts": "2026-12-30T21:03:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/83725 200 in 22 ms", "trace_id": "1bdba7934e83", "line_no": 543}
+{"ts": "2026-12-30T21:03:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3319 bytes", "trace_id": "209eea9be5d2", "line_no": 544}
+{"ts": "2026-12-30T21:04:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/64835 200 in 22 ms", "trace_id": "2943eab38cab", "line_no": 545}
+{"ts": "2026-12-30T21:04:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2440 bytes", "trace_id": "6813e8841d5f", "line_no": 546}
+{"ts": "2026-12-30T21:04:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3291 bytes", "trace_id": "3b01e5dd9f09", "line_no": 547}
+{"ts": "2026-12-30T21:05:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3933 bytes", "trace_id": "75faa71d79ca", "line_no": 548}
+{"ts": "2026-12-30T21:05:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/35975 200 in 48 ms", "trace_id": "d0722debe0cf", "line_no": 549}
+{"ts": "2026-12-30T21:06:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1777 bytes", "trace_id": "a2c404847047", "line_no": 550}
+{"ts": "2026-12-30T21:06:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1870 bytes", "trace_id": "792391a3974a", "line_no": 551}
+{"ts": "2026-12-30T21:07:02Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3413 bytes", "trace_id": "0205087a1241", "line_no": 552}
+{"ts": "2026-12-30T21:07:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/8704 200 in 22 ms", "trace_id": "090ee14e8558", "line_no": 553}
+{"ts": "2026-12-30T21:07:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3634 bytes", "trace_id": "e7530b89f2d7", "line_no": 554}
+{"ts": "2026-12-30T21:07:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2272 bytes", "trace_id": "d834c2fa08f0", "line_no": 555}
+{"ts": "2026-12-30T21:08:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2283 bytes", "trace_id": "db6ef2690105", "line_no": 556}
+{"ts": "2026-12-30T21:08:58Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2224 bytes", "trace_id": "5a007546cedd", "line_no": 557}
+{"ts": "2026-12-30T21:08:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/13751 200 in 22 ms", "trace_id": "9dcccb720ad7", "line_no": 558}
+{"ts": "2026-12-30T21:09:27Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3239 bytes", "trace_id": "7539c9444fb4", "line_no": 559}
+{"ts": "2026-12-30T21:10:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2011 bytes", "trace_id": "77e3d9f62424", "line_no": 560}
+{"ts": "2026-12-30T21:10:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2782 bytes", "trace_id": "11b863ebfed7", "line_no": 561}
+{"ts": "2026-12-30T21:11:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3903 bytes", "trace_id": "1a1866efba28", "line_no": 562}
+{"ts": "2026-12-30T21:11:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/77552 200 in 22 ms", "trace_id": "e29844d5a471", "line_no": 563}
+{"ts": "2026-12-30T21:11:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1258 bytes", "trace_id": "3c16ef431353", "line_no": 564}
+{"ts": "2026-12-30T21:12:01Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/89552 200 in 22 ms", "trace_id": "595117af33be", "line_no": 565}
+{"ts": "2026-12-30T21:12:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1979 bytes", "trace_id": "a4a0ca6b71b9", "line_no": 566}
+{"ts": "2026-12-30T21:12:26Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3477 bytes", "trace_id": "8e1dd5044337", "line_no": 567}
+{"ts": "2026-12-30T21:12:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "WARN", "message": "Disk /var/log is 93% full", "trace_id": null, "line_no": 568}
+{"ts": "2026-12-30T21:12:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/11056 200 in 22 ms", "trace_id": "95450d93658c", "line_no": 569}
+{"ts": "2026-12-30T21:12:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1727 bytes", "trace_id": "3cf67f674d13", "line_no": 570}
+{"ts": "2026-12-30T21:13:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1794 bytes", "trace_id": "d0f68dbca480", "line_no": 571}
+{"ts": "2026-12-30T21:14:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2417 bytes", "trace_id": "9abce15e6f54", "line_no": 572}
+{"ts": "2026-12-30T21:14:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1414 bytes", "trace_id": "082c1f9071a0", "line_no": 573}
+{"ts": "2026-12-30T21:14:36Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/12312 200 in 48 ms", "trace_id": "da7786958a9c", "line_no": 574}
+{"ts": "2026-12-30T21:15:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1621 bytes", "trace_id": "3a59eee016f5", "line_no": 575}
+{"ts": "2026-12-30T21:15:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/72494 200 in 22 ms", "trace_id": "98420c4bb651", "line_no": 576}
+{"ts": "2026-12-30T21:15:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 577}
+{"ts": "2026-12-30T21:15:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1248 bytes", "trace_id": "7ce78057579b", "line_no": 578}
+{"ts": "2026-12-30T21:16:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1191 bytes", "trace_id": "8c3c9d3f6199", "line_no": 579}
+{"ts": "2026-12-30T21:16:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1624 bytes", "trace_id": "9bd6f7795df6", "line_no": 580}
+{"ts": "2026-12-30T21:17:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/16834 200 in 48 ms", "trace_id": "dce01b82e839", "line_no": 581}
+{"ts": "2026-12-30T21:17:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3998 bytes", "trace_id": "bcc22d63922d", "line_no": 582}
+{"ts": "2026-12-30T21:18:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2215 bytes", "trace_id": "69aab9c489d7", "line_no": 583}
+{"ts": "2026-12-30T21:18:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2464 bytes", "trace_id": "95cea9d05b62", "line_no": 584}
+{"ts": "2026-12-30T21:18:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3365 bytes", "trace_id": "c3ad17322594", "line_no": 585}
+{"ts": "2026-12-30T21:19:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/62116 200 in 48 ms", "trace_id": "450e78629c5b", "line_no": 586}
+{"ts": "2026-12-30T21:19:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1822 bytes", "trace_id": "bd11cdda15c0", "line_no": 587}
+{"ts": "2026-12-30T21:19:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=922 bytes", "trace_id": "6c0d6755a7e7", "line_no": 588}
+{"ts": "2026-12-30T21:19:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/97258 200 in 48 ms", "trace_id": "b5eb4ae422c4", "line_no": 589}
+{"ts": "2026-12-30T21:20:10Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2078 bytes", "trace_id": "92caa884153e", "line_no": 590}
+{"ts": "2026-12-30T21:20:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "72e762db7b78", "line_no": 591}
+{"ts": "2026-12-30T21:20:38Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "b6f02b23250b", "line_no": 592}
+{"ts": "2026-12-30T21:20:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3087 bytes", "trace_id": "441fccf7e50d", "line_no": 593}
+{"ts": "2026-12-30T21:21:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "51519510fbc2", "line_no": 594}
+{"ts": "2026-12-30T21:21:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2796 bytes", "trace_id": "2cae791b0c2a", "line_no": 595}
+{"ts": "2026-12-30T21:21:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "e329457e8012", "line_no": 596}
+{"ts": "2026-12-30T21:21:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2140 bytes", "trace_id": "716d3808aaf4", "line_no": 597}
+{"ts": "2026-12-30T21:21:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "ba89f3ff6b22", "line_no": 598}
+{"ts": "2026-12-30T21:21:55Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/23929 200 in 22 ms", "trace_id": "0cde8f03f41a", "line_no": 599}
+{"ts": "2026-12-30T21:22:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3211 bytes", "trace_id": "34fb03da94b8", "line_no": 600}
+{"ts": "2026-12-30T21:22:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "10338ddc77cd", "line_no": 601}
+{"ts": "2026-12-30T21:22:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "7824876fa1b9", "line_no": 602}
+{"ts": "2026-12-30T21:22:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=944 bytes", "trace_id": "c1090bedaaf8", "line_no": 603}
+{"ts": "2026-12-30T21:22:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/68775 200 in 22 ms", "trace_id": "877f26a898e8", "line_no": 604}
+{"ts": "2026-12-30T21:22:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "4d8c8422599d", "line_no": 605}
+{"ts": "2026-12-30T21:23:00Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=848 bytes", "trace_id": "75918a2b9fbe", "line_no": 606}
+{"ts": "2026-12-30T21:23:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "2b39534367ef", "line_no": 607}
+{"ts": "2026-12-30T21:23:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2722 bytes", "trace_id": "efdf0a298981", "line_no": 608}
+{"ts": "2026-12-30T21:23:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "fb0168a096c5", "line_no": 609}
+{"ts": "2026-12-30T21:24:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "ce64be4122bc", "line_no": 610}
+{"ts": "2026-12-30T21:24:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1719 bytes", "trace_id": "5787a2efa0e2", "line_no": 611}
+{"ts": "2026-12-30T21:24:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "f302de7bbb58", "line_no": 612}
+{"ts": "2026-12-30T21:24:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=961 bytes", "trace_id": "c225e876be30", "line_no": 613}
+{"ts": "2026-12-30T21:24:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "93fa539a4d05", "line_no": 614}
+{"ts": "2026-12-30T21:24:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1922 bytes", "trace_id": "1dd41097d1d5", "line_no": 615}
+{"ts": "2026-12-30T21:25:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/7107 200 in 48 ms", "trace_id": "fb731c608e3b", "line_no": 616}
+{"ts": "2026-12-30T21:25:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "14266de6cf25", "line_no": 617}
+{"ts": "2026-12-30T21:25:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1526 bytes", "trace_id": "bba7183572f5", "line_no": 618}
+{"ts": "2026-12-30T21:25:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "913bd02445a7", "line_no": 619}
+{"ts": "2026-12-30T21:25:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "68006d0edfb0", "line_no": 620}
+{"ts": "2026-12-30T21:25:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/20667 200 in 48 ms", "trace_id": "826a7db3cd43", "line_no": 621}
+{"ts": "2026-12-30T21:25:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "e5188c6a6d6a", "line_no": 622}
+{"ts": "2026-12-30T21:26:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2648 bytes", "trace_id": "4d1413c0f190", "line_no": 623}
+{"ts": "2026-12-30T21:26:18Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "7bc2068355fa", "line_no": 624}
+{"ts": "2026-12-30T21:26:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/70973 200 in 48 ms", "trace_id": "6328d00278ad", "line_no": 625}
+{"ts": "2026-12-30T21:26:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3790 bytes", "trace_id": "64148b843e4f", "line_no": 626}
+{"ts": "2026-12-30T21:26:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "8006103dfef3", "line_no": 627}
+{"ts": "2026-12-30T21:27:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3735 bytes", "trace_id": "c6ad19a824bd", "line_no": 628}
+{"ts": "2026-12-30T21:27:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "1d6942c7d2c1", "line_no": 629}
+{"ts": "2026-12-30T21:27:30Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "b9f8fe3b5cce", "line_no": 630}
+{"ts": "2026-12-30T21:27:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2697 bytes", "trace_id": "fd7a1b8f3ff2", "line_no": 631}
+{"ts": "2026-12-30T21:27:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "93caaa1b6da8", "line_no": 632}
+{"ts": "2026-12-30T21:27:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3028 bytes", "trace_id": "75c82186adbb", "line_no": 633}
+{"ts": "2026-12-30T21:28:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "7bf06a5e392a", "line_no": 634}
+{"ts": "2026-12-30T21:28:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "5c79e5da5f55", "line_no": 635}
+{"ts": "2026-12-30T21:28:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/47529 200 in 22 ms", "trace_id": "483b2f93049d", "line_no": 636}
+{"ts": "2026-12-30T21:28:27Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=992 bytes", "trace_id": "3ac69b076b2b", "line_no": 637}
+{"ts": "2026-12-30T21:28:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "4368aae50dfd", "line_no": 638}
+{"ts": "2026-12-30T21:28:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "d87288df2b05", "line_no": 639}
+{"ts": "2026-12-30T21:29:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=868 bytes", "trace_id": "4bbe2689327d", "line_no": 640}
+{"ts": "2026-12-30T21:29:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "1145dad4b7eb", "line_no": 641}
+{"ts": "2026-12-30T21:29:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3986 bytes", "trace_id": "2e3e7dd8ef8a", "line_no": 642}
+{"ts": "2026-12-30T21:29:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "7621562222ff", "line_no": 643}
+{"ts": "2026-12-30T21:29:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1813 bytes", "trace_id": "f111478a8ad8", "line_no": 644}
+{"ts": "2026-12-30T21:29:57Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "fc9346c9cab0", "line_no": 645}
+{"ts": "2026-12-30T21:30:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2823 bytes", "trace_id": "1639ac3a5429", "line_no": 646}
+{"ts": "2026-12-30T21:30:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "35adbca6fc54", "line_no": 647}
+{"ts": "2026-12-30T21:30:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2157 bytes", "trace_id": "e2c8b3d7b07d", "line_no": 648}
+{"ts": "2026-12-30T21:30:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "8e5dbaea5fe2", "line_no": 649}
+{"ts": "2026-12-30T21:30:41Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/30135 200 in 48 ms", "trace_id": "78838b75940e", "line_no": 650}
+{"ts": "2026-12-30T21:30:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "32709b33700b", "line_no": 651}
+{"ts": "2026-12-30T21:31:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1042 bytes", "trace_id": "4f6574933a0e", "line_no": 652}
+{"ts": "2026-12-30T21:31:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "789304377ea3", "line_no": 653}
+{"ts": "2026-12-30T21:31:39Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "24b685a8a3a9", "line_no": 654}
+{"ts": "2026-12-30T21:31:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1314 bytes", "trace_id": "f42609580f56", "line_no": 655}
+{"ts": "2026-12-30T21:32:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "7bb6a382bfcb", "line_no": 656}
+{"ts": "2026-12-30T21:32:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "e58094a566cb", "line_no": 657}
+{"ts": "2026-12-30T21:32:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1042 bytes", "trace_id": "67e8b93dc7c6", "line_no": 658}
+{"ts": "2026-12-30T21:32:38Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/93833 200 in 48 ms", "trace_id": "1f43a65cfd4b", "line_no": 659}
+{"ts": "2026-12-30T21:32:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "c994f613b7fd", "line_no": 660}
+{"ts": "2026-12-30T21:32:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3322 bytes", "trace_id": "30bd5998bbb7", "line_no": 661}
+{"ts": "2026-12-30T21:33:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "828fdfec097d", "line_no": 662}
+{"ts": "2026-12-30T21:33:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2525 bytes", "trace_id": "ddf6922f6b0c", "line_no": 663}
+{"ts": "2026-12-30T21:33:22Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/12654 200 in 48 ms", "trace_id": "05c4d141d66f", "line_no": 664}
+{"ts": "2026-12-30T21:33:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "bd767a555da3", "line_no": 665}
+{"ts": "2026-12-30T21:33:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "619d0a6272ed", "line_no": 666}
+{"ts": "2026-12-30T21:33:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2535 bytes", "trace_id": "291e5f626077", "line_no": 667}
+{"ts": "2026-12-30T21:34:06Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "5ef7d92b3e62", "line_no": 668}
+{"ts": "2026-12-30T21:34:13Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2147 bytes", "trace_id": "8200593878d1", "line_no": 669}
+{"ts": "2026-12-30T21:34:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "0face503af92", "line_no": 670}
+{"ts": "2026-12-30T21:34:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1476 bytes", "trace_id": "e3260fd8518d", "line_no": 671}
+{"ts": "2026-12-30T21:34:48Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "3fab1df90a59", "line_no": 672}
+{"ts": "2026-12-30T21:35:05Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "78984ac08169", "line_no": 673}
+{"ts": "2026-12-30T21:35:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/42735 200 in 48 ms", "trace_id": "8234a69a9890", "line_no": 674}
+{"ts": "2026-12-30T21:35:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3101 bytes", "trace_id": "c15dc37ac146", "line_no": 675}
+{"ts": "2026-12-30T21:35:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "09fe61a7b682", "line_no": 676}
+{"ts": "2026-12-30T21:35:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "ba2d6e003beb", "line_no": 677}
+{"ts": "2026-12-30T21:35:42Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3351 bytes", "trace_id": "1bdbba6b05be", "line_no": 678}
+{"ts": "2026-12-30T21:35:52Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "fb2ce98d89ea", "line_no": 679}
+{"ts": "2026-12-30T21:36:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "770cd6d2cef7", "line_no": 680}
+{"ts": "2026-12-30T21:36:19Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=989 bytes", "trace_id": "44fae8173653", "line_no": 681}
+{"ts": "2026-12-30T21:36:24Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "490b3149301e", "line_no": 682}
+{"ts": "2026-12-30T21:36:33Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/20440 200 in 48 ms", "trace_id": "7be9c486c186", "line_no": 683}
+{"ts": "2026-12-30T21:36:37Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3745 bytes", "trace_id": "d2cb4a40ec32", "line_no": 684}
+{"ts": "2026-12-30T21:36:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "44b227ab527e", "line_no": 685}
+{"ts": "2026-12-30T21:37:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "499eb317e78c", "line_no": 686}
+{"ts": "2026-12-30T21:37:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3853 bytes", "trace_id": "71b03f769561", "line_no": 687}
+{"ts": "2026-12-30T21:37:30Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "78f6f06f3176", "line_no": 688}
+{"ts": "2026-12-30T21:37:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "aa82809db561", "line_no": 689}
+{"ts": "2026-12-30T21:37:55Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1864 bytes", "trace_id": "98115b54acf5", "line_no": 690}
+{"ts": "2026-12-30T21:38:08Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "bb109925a4e5", "line_no": 691}
+{"ts": "2026-12-30T21:38:27Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2394 bytes", "trace_id": "4f349fbfc542", "line_no": 692}
+{"ts": "2026-12-30T21:38:30Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "d398fd3c24c2", "line_no": 693}
+{"ts": "2026-12-30T21:38:46Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/27939 200 in 48 ms", "trace_id": "8f4cb4ecb067", "line_no": 694}
+{"ts": "2026-12-30T21:38:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "522a5409bd25", "line_no": 695}
+{"ts": "2026-12-30T21:38:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2807 bytes", "trace_id": "16fa128ea1b6", "line_no": 696}
+{"ts": "2026-12-30T21:39:07Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "169a19ec8c4a", "line_no": 697}
+{"ts": "2026-12-30T21:39:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1896 bytes", "trace_id": "679dc185eca8", "line_no": 698}
+{"ts": "2026-12-30T21:39:32Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "2e179e7ae92e", "line_no": 699}
+{"ts": "2026-12-30T21:39:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1181 bytes", "trace_id": "2bf845ea8e09", "line_no": 700}
+{"ts": "2026-12-30T21:39:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "72c05c1d6810", "line_no": 701}
+{"ts": "2026-12-30T21:40:15Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1486 bytes", "trace_id": "e13f3173b17a", "line_no": 702}
+{"ts": "2026-12-30T21:40:23Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "6040cd0b7f6c", "line_no": 703}
+{"ts": "2026-12-30T21:40:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1993 bytes", "trace_id": "bf28c764a460", "line_no": 704}
+{"ts": "2026-12-30T21:40:45Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "19e6fb40bb8f", "line_no": 705}
+{"ts": "2026-12-30T21:40:59Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "adc6e98ec0c0", "line_no": 706}
+{"ts": "2026-12-30T21:41:03Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/59224 200 in 22 ms", "trace_id": "bdbbb6a4c284", "line_no": 707}
+{"ts": "2026-12-30T21:41:20Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=802 bytes", "trace_id": "71ed9163df2b", "line_no": 708}
+{"ts": "2026-12-30T21:41:25Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "25ca879a5001", "line_no": 709}
+{"ts": "2026-12-30T21:41:40Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "3929d329a060", "line_no": 710}
+{"ts": "2026-12-30T21:41:49Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3228 bytes", "trace_id": "88a0a108e880", "line_no": 711}
+{"ts": "2026-12-30T21:41:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "b3ea8a024df6", "line_no": 712}
+{"ts": "2026-12-30T21:42:14Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "717e2f37448e", "line_no": 713}
+{"ts": "2026-12-30T21:42:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2507 bytes", "trace_id": "87e4c1adb5d8", "line_no": 714}
+{"ts": "2026-12-30T21:42:35Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "72c83754daf6", "line_no": 715}
+{"ts": "2026-12-30T21:42:50Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "565bf9d77bec", "line_no": 716}
+{"ts": "2026-12-30T21:42:51Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 717}
+{"ts": "2026-12-30T21:42:53Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=3106 bytes", "trace_id": "cadd06a585ad", "line_no": 718}
+{"ts": "2026-12-30T21:43:04Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "GET /profiles/22089 200 in 22 ms", "trace_id": "29fa153a2ba6", "line_no": 719}
+{"ts": "2026-12-30T21:43:09Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "7ff30dc14a71", "line_no": 720}
+{"ts": "2026-12-30T21:43:21Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=1354 bytes", "trace_id": "8bafafa2eb7e", "line_no": 721}
+{"ts": "2026-12-30T21:43:28Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "d2ffdd0e12bc", "line_no": 722}
+{"ts": "2026-12-30T21:43:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2045 bytes", "trace_id": "5cec46541138", "line_no": 723}
+{"ts": "2026-12-30T21:43:44Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "e78497ee5951", "line_no": 724}
+{"ts": "2026-12-30T21:44:11Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=815 bytes", "trace_id": "9d611ddceded", "line_no": 725}
+{"ts": "2026-12-30T21:44:12Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "c0368cf15c55", "line_no": 726}
+{"ts": "2026-12-30T21:44:31Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "060100e4146b", "line_no": 727}
+{"ts": "2026-12-30T21:44:34Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2257 bytes", "trace_id": "6779daea9f71", "line_no": 728}
+{"ts": "2026-12-30T21:44:47Z", "service": "user-profile-service", "version": "3.4.0", "level": "INFO", "message": "PUT /profiles/15083 200 in 48 ms", "trace_id": "770523073111", "line_no": 729}
+{"ts": "2026-12-30T21:44:54Z", "service": "user-profile-service", "version": "3.4.0", "level": "DEBUG", "message": "Request dump: headers=2217 bytes", "trace_id": "700f0a99989c", "line_no": 730}
+{"ts": "2026-12-30T21:44:56Z", "service": "user-profile-service", "version": "3.4.0", "level": "ERROR", "message": "write failed: No space left on device", "trace_id": "3c9cfa9f0b9d", "line_no": 731}

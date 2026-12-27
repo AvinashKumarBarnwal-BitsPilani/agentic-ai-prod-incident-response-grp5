@@ -1,0 +1,649 @@
+{"ts": "2026-12-29T12:05:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 100 ms", "trace_id": "d9ff1c81e53c", "line_no": 1}
+{"ts": "2026-12-29T12:06:15Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "f6f43258038d", "line_no": 2}
+{"ts": "2026-12-29T12:07:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "47efddc741bd", "line_no": 3}
+{"ts": "2026-12-29T12:09:31Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 69 ms", "trace_id": "a123c32f88f1", "line_no": 4}
+{"ts": "2026-12-29T12:10:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 58 ms", "trace_id": "35e9642348d0", "line_no": 5}
+{"ts": "2026-12-29T12:12:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 40 ms", "trace_id": "585548f7f9d8", "line_no": 6}
+{"ts": "2026-12-29T12:13:38Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "Slow call to config-service took 1131 ms", "trace_id": null, "line_no": 7}
+{"ts": "2026-12-29T12:14:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "177bd5c44b06", "line_no": 8}
+{"ts": "2026-12-29T12:16:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "4392f7371aad", "line_no": 9}
+{"ts": "2026-12-29T12:16:47Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "7972da45fad8", "line_no": 10}
+{"ts": "2026-12-29T12:18:45Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 57 ms", "trace_id": "926de7293206", "line_no": 11}
+{"ts": "2026-12-29T12:20:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "bccaa720f463", "line_no": 12}
+{"ts": "2026-12-29T12:22:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 52 ms", "trace_id": "7207c6c4ec73", "line_no": 13}
+{"ts": "2026-12-29T12:23:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "eae39f2781fa", "line_no": 14}
+{"ts": "2026-12-29T12:25:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "266d7e027a8a", "line_no": 15}
+{"ts": "2026-12-29T12:27:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 14 ms", "trace_id": "92a74b858eea", "line_no": 16}
+{"ts": "2026-12-29T12:29:12Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 79 ms", "trace_id": "a00cc4c3d4e6", "line_no": 17}
+{"ts": "2026-12-29T12:30:05Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "5b6d35fce70e", "line_no": 18}
+{"ts": "2026-12-29T12:31:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "f012cb0b2565", "line_no": 19}
+{"ts": "2026-12-29T12:33:14Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "c9d8d205cbfe", "line_no": 20}
+{"ts": "2026-12-29T12:34:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "a006b6ce03e7", "line_no": 21}
+{"ts": "2026-12-29T12:36:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 54 ms", "trace_id": "2f3f8de3eff1", "line_no": 22}
+{"ts": "2026-12-29T12:37:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "757ab97c41bb", "line_no": 23}
+{"ts": "2026-12-29T12:38:47Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 57 ms", "trace_id": "42edd1be38a0", "line_no": 24}
+{"ts": "2026-12-29T12:40:29Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "b1b92db580e6", "line_no": 25}
+{"ts": "2026-12-29T12:42:03Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 53 ms", "trace_id": "e168068cf0fb", "line_no": 26}
+{"ts": "2026-12-29T12:43:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 91 ms", "trace_id": "3dc2d7902ed0", "line_no": 27}
+{"ts": "2026-12-29T12:45:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "3b0638b36e2e", "line_no": 28}
+{"ts": "2026-12-29T12:47:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "feb5d0e556c7", "line_no": 29}
+{"ts": "2026-12-29T12:48:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 40 ms", "trace_id": "0bcc35a5a255", "line_no": 30}
+{"ts": "2026-12-29T12:49:31Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "639c17ee0448", "line_no": 31}
+{"ts": "2026-12-29T12:51:32Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 80 ms", "trace_id": "16abc2e95271", "line_no": 32}
+{"ts": "2026-12-29T12:53:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 56 ms", "trace_id": "99dc8b48ea34", "line_no": 33}
+{"ts": "2026-12-29T12:55:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "62e0f16cce76", "line_no": 34}
+{"ts": "2026-12-29T12:55:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 38 ms", "trace_id": "0203738696dc", "line_no": 35}
+{"ts": "2026-12-29T12:57:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "4ca1322bd14b", "line_no": 36}
+{"ts": "2026-12-29T12:59:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 12 ms", "trace_id": "25620ceaad34", "line_no": 37}
+{"ts": "2026-12-29T13:01:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 13 ms", "trace_id": "4358ab46a73a", "line_no": 38}
+{"ts": "2026-12-29T13:02:45Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 59 ms", "trace_id": "c0943e1b67bf", "line_no": 39}
+{"ts": "2026-12-29T13:03:45Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 62 ms", "trace_id": "cc4d0d8cc5e7", "line_no": 40}
+{"ts": "2026-12-29T13:04:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 104 ms", "trace_id": "fa0c0023297b", "line_no": 41}
+{"ts": "2026-12-29T13:06:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 54 ms", "trace_id": "e662e74a6b30", "line_no": 42}
+{"ts": "2026-12-29T13:07:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "385a048b25ea", "line_no": 43}
+{"ts": "2026-12-29T13:09:41Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 75 ms", "trace_id": "c34b06f4e9ad", "line_no": 44}
+{"ts": "2026-12-29T13:10:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 43 ms", "trace_id": "d879e84dd9f5", "line_no": 45}
+{"ts": "2026-12-29T13:12:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 93 ms", "trace_id": "376fdf2b4ad9", "line_no": 46}
+{"ts": "2026-12-29T13:14:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "1549bee74bc6", "line_no": 47}
+{"ts": "2026-12-29T13:16:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 102 ms", "trace_id": "9897178a2036", "line_no": 48}
+{"ts": "2026-12-29T13:18:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 53 ms", "trace_id": "2bd0ce4fc227", "line_no": 49}
+{"ts": "2026-12-29T13:20:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 50}
+{"ts": "2026-12-29T13:20:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "a6d6e6bfeaa1", "line_no": 51}
+{"ts": "2026-12-29T13:22:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "e523ba1aaae2", "line_no": 52}
+{"ts": "2026-12-29T13:23:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "e3f09c61e30a", "line_no": 53}
+{"ts": "2026-12-29T13:25:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 49 ms", "trace_id": "1627639b67ba", "line_no": 54}
+{"ts": "2026-12-29T13:27:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 83 ms", "trace_id": "efcf9503b25c", "line_no": 55}
+{"ts": "2026-12-29T13:29:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 92 ms", "trace_id": "6ed1ac04ea55", "line_no": 56}
+{"ts": "2026-12-29T13:30:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 68 ms", "trace_id": "66bef39b6f60", "line_no": 57}
+{"ts": "2026-12-29T13:30:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "f205f9110c08", "line_no": 58}
+{"ts": "2026-12-29T13:32:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 84 ms", "trace_id": "790db917f4a6", "line_no": 59}
+{"ts": "2026-12-29T13:33:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "d1438a294b58", "line_no": 60}
+{"ts": "2026-12-29T13:35:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "56245c3fee3a", "line_no": 61}
+{"ts": "2026-12-29T13:36:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 45 ms", "trace_id": "fcac0051ca33", "line_no": 62}
+{"ts": "2026-12-29T13:38:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "d4863e4b0438", "line_no": 63}
+{"ts": "2026-12-29T13:39:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "29c5b80db606", "line_no": 64}
+{"ts": "2026-12-29T13:41:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "adf7ca959f84", "line_no": 65}
+{"ts": "2026-12-29T13:42:09Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "a1888d886e71", "line_no": 66}
+{"ts": "2026-12-29T13:43:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "ebb0114cb804", "line_no": 67}
+{"ts": "2026-12-29T13:45:29Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 80 ms", "trace_id": "d8d182d03361", "line_no": 68}
+{"ts": "2026-12-29T13:47:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "16a91192c96f", "line_no": 69}
+{"ts": "2026-12-29T13:47:31Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Metrics flushed: 211 series", "trace_id": null, "line_no": 70}
+{"ts": "2026-12-29T13:49:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 56 ms", "trace_id": "93343745d808", "line_no": 71}
+{"ts": "2026-12-29T13:50:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 78 ms", "trace_id": "120c18146091", "line_no": 72}
+{"ts": "2026-12-29T13:51:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "eb9ea8d47055", "line_no": 73}
+{"ts": "2026-12-29T13:52:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "ab6c7f762f1c", "line_no": 74}
+{"ts": "2026-12-29T13:54:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 91 ms", "trace_id": "778b17c6a881", "line_no": 75}
+{"ts": "2026-12-29T13:54:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 19 ms", "trace_id": "748c5c82bec1", "line_no": 76}
+{"ts": "2026-12-29T13:57:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 86 ms", "trace_id": "6df84839e0d0", "line_no": 77}
+{"ts": "2026-12-29T13:58:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 51 ms", "trace_id": "2806bb657f82", "line_no": 78}
+{"ts": "2026-12-29T14:00:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 19 ms", "trace_id": "5766cda22c20", "line_no": 79}
+{"ts": "2026-12-29T14:02:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 79 ms", "trace_id": "6d63fbe014fd", "line_no": 80}
+{"ts": "2026-12-29T14:03:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "ba93239378bd", "line_no": 81}
+{"ts": "2026-12-29T14:06:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 78 ms", "trace_id": "e793a19fe64d", "line_no": 82}
+{"ts": "2026-12-29T14:07:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 22 ms", "trace_id": "570174e370c8", "line_no": 83}
+{"ts": "2026-12-29T14:08:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 84 ms", "trace_id": "71f12905da97", "line_no": 84}
+{"ts": "2026-12-29T14:11:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "95010be9608c", "line_no": 85}
+{"ts": "2026-12-29T14:12:41Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "f50c5744636d", "line_no": 86}
+{"ts": "2026-12-29T14:14:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "5207c799e1eb", "line_no": 87}
+{"ts": "2026-12-29T14:15:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 84 ms", "trace_id": "c97c99957f3d", "line_no": 88}
+{"ts": "2026-12-29T14:17:47Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 68 ms", "trace_id": "3c629332f22c", "line_no": 89}
+{"ts": "2026-12-29T14:20:03Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "529265a6a78d", "line_no": 90}
+{"ts": "2026-12-29T14:20:49Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 40 ms", "trace_id": "3a22cce7542a", "line_no": 91}
+{"ts": "2026-12-29T14:22:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "a6de970debcd", "line_no": 92}
+{"ts": "2026-12-29T14:23:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 53 ms", "trace_id": "e040d8cd5213", "line_no": 93}
+{"ts": "2026-12-29T14:24:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "a2b71be7badf", "line_no": 94}
+{"ts": "2026-12-29T14:26:52Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "Slow call to config-service took 1382 ms", "trace_id": null, "line_no": 95}
+{"ts": "2026-12-29T14:27:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 92 ms", "trace_id": "270e2a87ba27", "line_no": 96}
+{"ts": "2026-12-29T14:28:21Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 38 ms", "trace_id": "6e12fa97bb16", "line_no": 97}
+{"ts": "2026-12-29T14:29:42Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "488d8ea3cd76", "line_no": 98}
+{"ts": "2026-12-29T14:31:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "d1ab68f49c70", "line_no": 99}
+{"ts": "2026-12-29T14:33:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 95 ms", "trace_id": "bad1809673d6", "line_no": 100}
+{"ts": "2026-12-29T14:35:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "f2e7bf89fed0", "line_no": 101}
+{"ts": "2026-12-29T14:37:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 101 ms", "trace_id": "482f9551a0f3", "line_no": 102}
+{"ts": "2026-12-29T14:38:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 56 ms", "trace_id": "c1d51a25bbb7", "line_no": 103}
+{"ts": "2026-12-29T14:40:09Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "cf1c78fa7c03", "line_no": 104}
+{"ts": "2026-12-29T14:42:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "ba8e3fa8569f", "line_no": 105}
+{"ts": "2026-12-29T14:44:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "2296c4861d1c", "line_no": 106}
+{"ts": "2026-12-29T14:45:33Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "6bf8bda4b326", "line_no": 107}
+{"ts": "2026-12-29T14:46:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 88 ms", "trace_id": "9a354a2e7eba", "line_no": 108}
+{"ts": "2026-12-29T14:47:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 92 ms", "trace_id": "70e8672f2513", "line_no": 109}
+{"ts": "2026-12-29T14:49:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "3a2489b4c7b4", "line_no": 110}
+{"ts": "2026-12-29T14:51:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "b2a4b9548690", "line_no": 111}
+{"ts": "2026-12-29T14:53:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "4988a3406441", "line_no": 112}
+{"ts": "2026-12-29T14:55:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "2c88ae193ec0", "line_no": 113}
+{"ts": "2026-12-29T14:56:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "cda1b9de900a", "line_no": 114}
+{"ts": "2026-12-29T14:58:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 75 ms", "trace_id": "24863b64e94b", "line_no": 115}
+{"ts": "2026-12-29T15:00:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 47 ms", "trace_id": "5f42088ce42f", "line_no": 116}
+{"ts": "2026-12-29T15:02:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "2a391cf80fab", "line_no": 117}
+{"ts": "2026-12-29T15:03:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "e6b16b65bfaf", "line_no": 118}
+{"ts": "2026-12-29T15:05:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 107 ms", "trace_id": "277e656a4f52", "line_no": 119}
+{"ts": "2026-12-29T15:06:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 44 ms", "trace_id": "d791be09f5ff", "line_no": 120}
+{"ts": "2026-12-29T15:08:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 106 ms", "trace_id": "9bba833c7a33", "line_no": 121}
+{"ts": "2026-12-29T15:10:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "75c54517e213", "line_no": 122}
+{"ts": "2026-12-29T15:12:05Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "135e39b45b37", "line_no": 123}
+{"ts": "2026-12-29T15:13:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 12 ms", "trace_id": "d22fec59144e", "line_no": 124}
+{"ts": "2026-12-29T15:14:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "9847b727e791", "line_no": 125}
+{"ts": "2026-12-29T15:16:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 78 ms", "trace_id": "a78c45de8b8e", "line_no": 126}
+{"ts": "2026-12-29T15:18:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "8cb00b1548e9", "line_no": 127}
+{"ts": "2026-12-29T15:19:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 58 ms", "trace_id": "2dc37fa75d21", "line_no": 128}
+{"ts": "2026-12-29T15:20:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "f81e16781f64", "line_no": 129}
+{"ts": "2026-12-29T15:22:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "2b1a8143aec7", "line_no": 130}
+{"ts": "2026-12-29T15:24:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "ac9b8dbed006", "line_no": 131}
+{"ts": "2026-12-29T15:25:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "5fbca3e0203c", "line_no": 132}
+{"ts": "2026-12-29T15:27:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 89 ms", "trace_id": "65d83baed120", "line_no": 133}
+{"ts": "2026-12-29T15:28:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 94 ms", "trace_id": "769f60523a8d", "line_no": 134}
+{"ts": "2026-12-29T15:29:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 92 ms", "trace_id": "900f76031a78", "line_no": 135}
+{"ts": "2026-12-29T15:31:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 90 ms", "trace_id": "8649b351b1ed", "line_no": 136}
+{"ts": "2026-12-29T15:32:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Metrics flushed: 210 series", "trace_id": null, "line_no": 137}
+{"ts": "2026-12-29T15:33:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "c1af9edaad15", "line_no": 138}
+{"ts": "2026-12-29T15:35:09Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 70 ms", "trace_id": "a7bd597707af", "line_no": 139}
+{"ts": "2026-12-29T15:35:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 12 ms", "trace_id": "65122b453e13", "line_no": 140}
+{"ts": "2026-12-29T15:36:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 99 ms", "trace_id": "45c0861b93f9", "line_no": 141}
+{"ts": "2026-12-29T15:37:32Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 40 ms", "trace_id": "0b3fa430b3ae", "line_no": 142}
+{"ts": "2026-12-29T15:39:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 47 ms", "trace_id": "15bf9b338ed6", "line_no": 143}
+{"ts": "2026-12-29T15:41:32Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 58 ms", "trace_id": "454e7a8bf501", "line_no": 144}
+{"ts": "2026-12-29T15:43:21Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "1060dfffd79b", "line_no": 145}
+{"ts": "2026-12-29T15:44:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 100 ms", "trace_id": "8d857d9e4cc4", "line_no": 146}
+{"ts": "2026-12-29T15:46:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 108 ms", "trace_id": "42200bcc35de", "line_no": 147}
+{"ts": "2026-12-29T15:48:21Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "5d40300821c0", "line_no": 148}
+{"ts": "2026-12-29T15:50:29Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "0adae3583f18", "line_no": 149}
+{"ts": "2026-12-29T15:52:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 87 ms", "trace_id": "a1254c3f9156", "line_no": 150}
+{"ts": "2026-12-29T15:54:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "115f68c70411", "line_no": 151}
+{"ts": "2026-12-29T15:55:15Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "58c573ef108d", "line_no": 152}
+{"ts": "2026-12-29T15:56:39Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "9abe33629e36", "line_no": 153}
+{"ts": "2026-12-29T15:57:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "3ca4f7184e8a", "line_no": 154}
+{"ts": "2026-12-29T15:58:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 71 ms", "trace_id": "dc3c2b6226b5", "line_no": 155}
+{"ts": "2026-12-29T15:59:32Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 101 ms", "trace_id": "87ab8f2f31fc", "line_no": 156}
+{"ts": "2026-12-29T16:01:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 42 ms", "trace_id": "03010dee6476", "line_no": 157}
+{"ts": "2026-12-29T16:03:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 12 ms", "trace_id": "f0dba0e4e524", "line_no": 158}
+{"ts": "2026-12-29T16:04:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "2d2dd57eeef8", "line_no": 159}
+{"ts": "2026-12-29T16:05:12Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 55 ms", "trace_id": "d2c9da8a9ab6", "line_no": 160}
+{"ts": "2026-12-29T16:06:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "2fd8aaa72553", "line_no": 161}
+{"ts": "2026-12-29T16:06:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "e9339b85de42", "line_no": 162}
+{"ts": "2026-12-29T16:07:47Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 163}
+{"ts": "2026-12-29T16:09:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "c2886c838a8c", "line_no": 164}
+{"ts": "2026-12-29T16:10:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 87 ms", "trace_id": "73c2f731be72", "line_no": 165}
+{"ts": "2026-12-29T16:11:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "0f4fc4497c64", "line_no": 166}
+{"ts": "2026-12-29T16:13:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "fc392efaff2f", "line_no": 167}
+{"ts": "2026-12-29T16:15:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 52 ms", "trace_id": "47a242b88384", "line_no": 168}
+{"ts": "2026-12-29T16:16:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "eb54a100becd", "line_no": 169}
+{"ts": "2026-12-29T16:16:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "b13e68827a47", "line_no": 170}
+{"ts": "2026-12-29T16:18:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "3d33fa646b22", "line_no": 171}
+{"ts": "2026-12-29T16:20:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 48 ms", "trace_id": "4c7c78028b89", "line_no": 172}
+{"ts": "2026-12-29T16:21:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "4dcd6bbfff60", "line_no": 173}
+{"ts": "2026-12-29T16:22:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "b2a86f813510", "line_no": 174}
+{"ts": "2026-12-29T16:23:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 24 ms", "trace_id": "7c0e57faebff", "line_no": 175}
+{"ts": "2026-12-29T16:25:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "1bdbc0d44af3", "line_no": 176}
+{"ts": "2026-12-29T16:27:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 105 ms", "trace_id": "0f13b6378817", "line_no": 177}
+{"ts": "2026-12-29T16:29:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 40 ms", "trace_id": "05b70206346a", "line_no": 178}
+{"ts": "2026-12-29T16:30:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 55 ms", "trace_id": "8e8da5cddba3", "line_no": 179}
+{"ts": "2026-12-29T16:32:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "2329c6cefc05", "line_no": 180}
+{"ts": "2026-12-29T16:33:32Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 78 ms", "trace_id": "3bcf9a715460", "line_no": 181}
+{"ts": "2026-12-29T16:35:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "c73d8459f049", "line_no": 182}
+{"ts": "2026-12-29T16:36:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 40 ms", "trace_id": "7f6e70d5274d", "line_no": 183}
+{"ts": "2026-12-29T16:38:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 19 ms", "trace_id": "17fbc6a2498f", "line_no": 184}
+{"ts": "2026-12-29T16:38:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 14 ms", "trace_id": "e1cf0bd00570", "line_no": 185}
+{"ts": "2026-12-29T16:40:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 100 ms", "trace_id": "370692d47d12", "line_no": 186}
+{"ts": "2026-12-29T16:42:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 61 ms", "trace_id": "9edfdda05d77", "line_no": 187}
+{"ts": "2026-12-29T16:45:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 42 ms", "trace_id": "0bbfe3668b21", "line_no": 188}
+{"ts": "2026-12-29T16:47:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 100 ms", "trace_id": "3a043849b126", "line_no": 189}
+{"ts": "2026-12-29T16:49:21Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "a10fe3bf1495", "line_no": 190}
+{"ts": "2026-12-29T16:50:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "208fafeff992", "line_no": 191}
+{"ts": "2026-12-29T16:51:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 46 ms", "trace_id": "af8ff8d7fbcb", "line_no": 192}
+{"ts": "2026-12-29T16:53:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "d4670ba81bd6", "line_no": 193}
+{"ts": "2026-12-29T16:55:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "f7f1a6776f2f", "line_no": 194}
+{"ts": "2026-12-29T16:57:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "26828cff9e1b", "line_no": 195}
+{"ts": "2026-12-29T16:58:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "d04eb1c8df59", "line_no": 196}
+{"ts": "2026-12-29T16:59:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 85 ms", "trace_id": "203fab77e35c", "line_no": 197}
+{"ts": "2026-12-29T17:00:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 92 ms", "trace_id": "d3c3b4d6ca81", "line_no": 198}
+{"ts": "2026-12-29T17:02:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 22 ms", "trace_id": "a43798920a9a", "line_no": 199}
+{"ts": "2026-12-29T17:04:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "318940586818", "line_no": 200}
+{"ts": "2026-12-29T17:06:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 50 ms", "trace_id": "5031c4dbfe7a", "line_no": 201}
+{"ts": "2026-12-29T17:07:15Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "f796b9ea17b4", "line_no": 202}
+{"ts": "2026-12-29T17:07:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "d58ef409accd", "line_no": 203}
+{"ts": "2026-12-29T17:08:12Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "GC pause of 160 ms", "trace_id": null, "line_no": 204}
+{"ts": "2026-12-29T17:09:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "a44971856b9a", "line_no": 205}
+{"ts": "2026-12-29T17:10:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 62 ms", "trace_id": "a45f2066e7fe", "line_no": 206}
+{"ts": "2026-12-29T17:11:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 67 ms", "trace_id": "e57e2cf55996", "line_no": 207}
+{"ts": "2026-12-29T17:12:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 21 ms", "trace_id": "62e06ada4bc4", "line_no": 208}
+{"ts": "2026-12-29T17:14:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "193e188f333f", "line_no": 209}
+{"ts": "2026-12-29T17:15:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "1edd8a714cd7", "line_no": 210}
+{"ts": "2026-12-29T17:17:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 83 ms", "trace_id": "289a920e0d2f", "line_no": 211}
+{"ts": "2026-12-29T17:18:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 55 ms", "trace_id": "fe961ecc8849", "line_no": 212}
+{"ts": "2026-12-29T17:20:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 54 ms", "trace_id": "f3fb9ba3f4c7", "line_no": 213}
+{"ts": "2026-12-29T17:22:36Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 52 ms", "trace_id": "082610e50e4d", "line_no": 214}
+{"ts": "2026-12-29T17:23:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "2616af54d80b", "line_no": 215}
+{"ts": "2026-12-29T17:26:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 79 ms", "trace_id": "580eb719a9d7", "line_no": 216}
+{"ts": "2026-12-29T17:27:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 45 ms", "trace_id": "455aef94fdd9", "line_no": 217}
+{"ts": "2026-12-29T17:29:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "7eda1ea55901", "line_no": 218}
+{"ts": "2026-12-29T17:31:09Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "d148851db3af", "line_no": 219}
+{"ts": "2026-12-29T17:33:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "8260d7594739", "line_no": 220}
+{"ts": "2026-12-29T17:35:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 63 ms", "trace_id": "8e4e702820e9", "line_no": 221}
+{"ts": "2026-12-29T17:36:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "8cc7bfd5ae02", "line_no": 222}
+{"ts": "2026-12-29T17:38:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 102 ms", "trace_id": "d4db6479f4ba", "line_no": 223}
+{"ts": "2026-12-29T17:40:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "00002b538349", "line_no": 224}
+{"ts": "2026-12-29T17:42:05Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 38 ms", "trace_id": "c0d061b74507", "line_no": 225}
+{"ts": "2026-12-29T17:42:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "a72e7ebd428a", "line_no": 226}
+{"ts": "2026-12-29T17:44:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "f01ea5788918", "line_no": 227}
+{"ts": "2026-12-29T17:45:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "8f6eb8dedb53", "line_no": 228}
+{"ts": "2026-12-29T17:46:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 44 ms", "trace_id": "89cc94c12cb4", "line_no": 229}
+{"ts": "2026-12-29T17:48:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 101 ms", "trace_id": "1c30d952ea41", "line_no": 230}
+{"ts": "2026-12-29T17:50:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 108 ms", "trace_id": "295aba627da4", "line_no": 231}
+{"ts": "2026-12-29T17:51:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 13 ms", "trace_id": "37de87f85454", "line_no": 232}
+{"ts": "2026-12-29T17:52:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "5228ba69e112", "line_no": 233}
+{"ts": "2026-12-29T17:54:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "c713bb0857f7", "line_no": 234}
+{"ts": "2026-12-29T17:56:15Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "3a7ed2d95770", "line_no": 235}
+{"ts": "2026-12-29T17:57:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 84 ms", "trace_id": "64be225f248d", "line_no": 236}
+{"ts": "2026-12-29T17:59:05Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 97 ms", "trace_id": "2206ec10b88e", "line_no": 237}
+{"ts": "2026-12-29T18:00:00Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "TLS certificate for auth.internal expires in 6 hours (notAfter 2026-12-30T00:00:00Z)", "trace_id": null, "line_no": 238}
+{"ts": "2026-12-29T18:00:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "5c92ab8beb6c", "line_no": 239}
+{"ts": "2026-12-29T18:01:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 67 ms", "trace_id": "fa308c18a1aa", "line_no": 240}
+{"ts": "2026-12-29T18:03:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "170dfd6ce39a", "line_no": 241}
+{"ts": "2026-12-29T18:05:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "11e2986835dc", "line_no": 242}
+{"ts": "2026-12-29T18:06:36Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "GC pause of 300 ms", "trace_id": null, "line_no": 243}
+{"ts": "2026-12-29T18:06:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "ce3ed9148040", "line_no": 244}
+{"ts": "2026-12-29T18:08:31Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 104 ms", "trace_id": "d7a9869f3747", "line_no": 245}
+{"ts": "2026-12-29T18:10:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 38 ms", "trace_id": "0faa3a514505", "line_no": 246}
+{"ts": "2026-12-29T18:11:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "0e9b52202f44", "line_no": 247}
+{"ts": "2026-12-29T18:12:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 64 ms", "trace_id": "3b83f2f157c3", "line_no": 248}
+{"ts": "2026-12-29T18:13:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "fb297518d7be", "line_no": 249}
+{"ts": "2026-12-29T18:15:12Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "7d726174d69b", "line_no": 250}
+{"ts": "2026-12-29T18:17:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 91 ms", "trace_id": "47ef079920f0", "line_no": 251}
+{"ts": "2026-12-29T18:19:28Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 106 ms", "trace_id": "a39524b75af1", "line_no": 252}
+{"ts": "2026-12-29T18:21:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 35 ms", "trace_id": "baa4977df190", "line_no": 253}
+{"ts": "2026-12-29T18:23:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "afbd23ba65c4", "line_no": 254}
+{"ts": "2026-12-29T18:25:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "8bd5386665fb", "line_no": 255}
+{"ts": "2026-12-29T18:27:01Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "5d50bd42f479", "line_no": 256}
+{"ts": "2026-12-29T18:28:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "81cb86ae43e8", "line_no": 257}
+{"ts": "2026-12-29T18:29:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 24 ms", "trace_id": "808af6e3ef99", "line_no": 258}
+{"ts": "2026-12-29T18:30:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "30f2474b0dc8", "line_no": 259}
+{"ts": "2026-12-29T18:32:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 12 ms", "trace_id": "5e3f392e1f37", "line_no": 260}
+{"ts": "2026-12-29T18:33:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 99 ms", "trace_id": "5cd5fb030e0c", "line_no": 261}
+{"ts": "2026-12-29T18:34:33Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 59 ms", "trace_id": "83ca081ec846", "line_no": 262}
+{"ts": "2026-12-29T18:36:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 61 ms", "trace_id": "b3b180a2a239", "line_no": 263}
+{"ts": "2026-12-29T18:37:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "c9f8b5783f27", "line_no": 264}
+{"ts": "2026-12-29T18:37:38Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "Slow call to config-service took 1346 ms", "trace_id": null, "line_no": 265}
+{"ts": "2026-12-29T18:38:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 108 ms", "trace_id": "8de62b9c1aba", "line_no": 266}
+{"ts": "2026-12-29T18:39:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 43 ms", "trace_id": "d1353857363e", "line_no": 267}
+{"ts": "2026-12-29T18:40:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 94 ms", "trace_id": "ed9b5f661b57", "line_no": 268}
+{"ts": "2026-12-29T18:40:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 91 ms", "trace_id": "1833409d36aa", "line_no": 269}
+{"ts": "2026-12-29T18:42:03Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 79 ms", "trace_id": "385be8881db5", "line_no": 270}
+{"ts": "2026-12-29T18:43:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "8fc5fe69da6e", "line_no": 271}
+{"ts": "2026-12-29T18:45:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "17347de908e5", "line_no": 272}
+{"ts": "2026-12-29T18:47:24Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "dd09bcfa5881", "line_no": 273}
+{"ts": "2026-12-29T18:48:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "948a4edcd598", "line_no": 274}
+{"ts": "2026-12-29T18:49:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 110 ms", "trace_id": "480c9c98e9e6", "line_no": 275}
+{"ts": "2026-12-29T18:50:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "82276ba1fcf5", "line_no": 276}
+{"ts": "2026-12-29T18:51:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 63 ms", "trace_id": "9507e690cd5b", "line_no": 277}
+{"ts": "2026-12-29T18:52:32Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "96bb7fe21e7f", "line_no": 278}
+{"ts": "2026-12-29T18:53:42Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 77 ms", "trace_id": "9e29f696f4fe", "line_no": 279}
+{"ts": "2026-12-29T18:55:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "2f19b3c6f0c2", "line_no": 280}
+{"ts": "2026-12-29T18:56:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "d54c44e1df67", "line_no": 281}
+{"ts": "2026-12-29T18:57:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 50 ms", "trace_id": "66ca32d95c8a", "line_no": 282}
+{"ts": "2026-12-29T18:58:14Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "54ba87b77c50", "line_no": 283}
+{"ts": "2026-12-29T18:59:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "eb745e7f6a0f", "line_no": 284}
+{"ts": "2026-12-29T19:01:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "99a875d07068", "line_no": 285}
+{"ts": "2026-12-29T19:03:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "9dc81bf2b38a", "line_no": 286}
+{"ts": "2026-12-29T19:04:03Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 48 ms", "trace_id": "fe951db00312", "line_no": 287}
+{"ts": "2026-12-29T19:04:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 97 ms", "trace_id": "1387e490f487", "line_no": 288}
+{"ts": "2026-12-29T19:06:49Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 40 ms", "trace_id": "b5306663ff1c", "line_no": 289}
+{"ts": "2026-12-29T19:07:28Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Metrics flushed: 195 series", "trace_id": null, "line_no": 290}
+{"ts": "2026-12-29T19:08:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 51 ms", "trace_id": "e3bde1761877", "line_no": 291}
+{"ts": "2026-12-29T19:09:30Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 68 ms", "trace_id": "ac5e5703af1a", "line_no": 292}
+{"ts": "2026-12-29T19:10:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "08e941465d42", "line_no": 293}
+{"ts": "2026-12-29T19:12:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "0682e3cd1c6d", "line_no": 294}
+{"ts": "2026-12-29T19:14:12Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "2bfb8469b0b7", "line_no": 295}
+{"ts": "2026-12-29T19:15:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "25c5b5d89b4c", "line_no": 296}
+{"ts": "2026-12-29T19:17:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "119f37eaf4a3", "line_no": 297}
+{"ts": "2026-12-29T19:18:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "c04b6f584d36", "line_no": 298}
+{"ts": "2026-12-29T19:20:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 75 ms", "trace_id": "6a53c9f06e6d", "line_no": 299}
+{"ts": "2026-12-29T19:23:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 44 ms", "trace_id": "db9b302c32b8", "line_no": 300}
+{"ts": "2026-12-29T19:25:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 17 ms", "trace_id": "912ff6d9b37a", "line_no": 301}
+{"ts": "2026-12-29T19:27:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 13 ms", "trace_id": "aed68b93f5f0", "line_no": 302}
+{"ts": "2026-12-29T19:29:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 78 ms", "trace_id": "d9cde89ad88e", "line_no": 303}
+{"ts": "2026-12-29T19:30:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "b83df759a6b2", "line_no": 304}
+{"ts": "2026-12-29T19:32:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "16f706c8747b", "line_no": 305}
+{"ts": "2026-12-29T19:33:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "cb35adefd17c", "line_no": 306}
+{"ts": "2026-12-29T19:34:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "c120b30ba4da", "line_no": 307}
+{"ts": "2026-12-29T19:36:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 70 ms", "trace_id": "3b1113618327", "line_no": 308}
+{"ts": "2026-12-29T19:37:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "7fc3df1b7076", "line_no": 309}
+{"ts": "2026-12-29T19:38:36Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 21 ms", "trace_id": "efa891f05a81", "line_no": 310}
+{"ts": "2026-12-29T19:39:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "a1b592f82a1b", "line_no": 311}
+{"ts": "2026-12-29T19:41:01Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "ef58def05af6", "line_no": 312}
+{"ts": "2026-12-29T19:42:41Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "72ca79222d69", "line_no": 313}
+{"ts": "2026-12-29T19:43:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 58 ms", "trace_id": "efeda1973405", "line_no": 314}
+{"ts": "2026-12-29T19:45:39Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 14 ms", "trace_id": "9913cd8b9e68", "line_no": 315}
+{"ts": "2026-12-29T19:47:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "760f1c918bd2", "line_no": 316}
+{"ts": "2026-12-29T19:48:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "11365316eac2", "line_no": 317}
+{"ts": "2026-12-29T19:49:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 110 ms", "trace_id": "acbb32044b76", "line_no": 318}
+{"ts": "2026-12-29T19:51:30Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 98 ms", "trace_id": "43d347c67246", "line_no": 319}
+{"ts": "2026-12-29T19:52:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "a75a1a31bfdc", "line_no": 320}
+{"ts": "2026-12-29T19:53:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "6d0230d73fbe", "line_no": 321}
+{"ts": "2026-12-29T19:54:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Metrics flushed: 181 series", "trace_id": null, "line_no": 322}
+{"ts": "2026-12-29T19:55:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 89 ms", "trace_id": "618b9d01cd7c", "line_no": 323}
+{"ts": "2026-12-29T19:57:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "b51b789d451d", "line_no": 324}
+{"ts": "2026-12-29T19:58:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "ff10ab03efbb", "line_no": 325}
+{"ts": "2026-12-29T20:00:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "d298d69df803", "line_no": 326}
+{"ts": "2026-12-29T20:00:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 43 ms", "trace_id": "8a6117eabb45", "line_no": 327}
+{"ts": "2026-12-29T20:02:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 89 ms", "trace_id": "eb5bcb2c2b0f", "line_no": 328}
+{"ts": "2026-12-29T20:03:03Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 60 ms", "trace_id": "c0eee536cbbf", "line_no": 329}
+{"ts": "2026-12-29T20:05:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "88fe3453eeb5", "line_no": 330}
+{"ts": "2026-12-29T20:05:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 21 ms", "trace_id": "43b8dc3e7d56", "line_no": 331}
+{"ts": "2026-12-29T20:07:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 42 ms", "trace_id": "8a72bbf60d69", "line_no": 332}
+{"ts": "2026-12-29T20:09:41Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 55 ms", "trace_id": "a6f3db9abdcc", "line_no": 333}
+{"ts": "2026-12-29T20:10:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "7e4cb77097f1", "line_no": 334}
+{"ts": "2026-12-29T20:12:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "4823c1de595a", "line_no": 335}
+{"ts": "2026-12-29T20:13:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 93 ms", "trace_id": "625d176bf4ce", "line_no": 336}
+{"ts": "2026-12-29T20:15:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 77 ms", "trace_id": "43c49cb78b0d", "line_no": 337}
+{"ts": "2026-12-29T20:17:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 13 ms", "trace_id": "b1e93f8eaa4a", "line_no": 338}
+{"ts": "2026-12-29T20:19:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "e48cc3ea5501", "line_no": 339}
+{"ts": "2026-12-29T20:21:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 75 ms", "trace_id": "199a9d279d87", "line_no": 340}
+{"ts": "2026-12-29T20:23:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "371d1497aac0", "line_no": 341}
+{"ts": "2026-12-29T20:24:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "f53e400ac536", "line_no": 342}
+{"ts": "2026-12-29T20:27:12Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 24 ms", "trace_id": "6a5ff662f2d5", "line_no": 343}
+{"ts": "2026-12-29T20:28:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 54 ms", "trace_id": "6cd625b551c2", "line_no": 344}
+{"ts": "2026-12-29T20:30:09Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 54 ms", "trace_id": "737ade60e7f4", "line_no": 345}
+{"ts": "2026-12-29T20:30:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Metrics flushed: 185 series", "trace_id": null, "line_no": 346}
+{"ts": "2026-12-29T20:31:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "b17d0aaf2308", "line_no": 347}
+{"ts": "2026-12-29T20:32:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 92 ms", "trace_id": "4dce95e5113f", "line_no": 348}
+{"ts": "2026-12-29T20:34:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 75 ms", "trace_id": "2c20f39e9ffe", "line_no": 349}
+{"ts": "2026-12-29T20:36:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "483a7b43a3d0", "line_no": 350}
+{"ts": "2026-12-29T20:38:28Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 40 ms", "trace_id": "43792d515b64", "line_no": 351}
+{"ts": "2026-12-29T20:39:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 52 ms", "trace_id": "027e99e5d2f9", "line_no": 352}
+{"ts": "2026-12-29T20:40:29Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "766af0f03701", "line_no": 353}
+{"ts": "2026-12-29T20:42:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 95 ms", "trace_id": "005df78d6aef", "line_no": 354}
+{"ts": "2026-12-29T20:44:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 40 ms", "trace_id": "2acccc2f23b1", "line_no": 355}
+{"ts": "2026-12-29T20:45:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "0e684e2a402a", "line_no": 356}
+{"ts": "2026-12-29T20:46:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "1d14a10ffc7d", "line_no": 357}
+{"ts": "2026-12-29T20:48:05Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "7464d38040dc", "line_no": 358}
+{"ts": "2026-12-29T20:49:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 91 ms", "trace_id": "b77450317612", "line_no": 359}
+{"ts": "2026-12-29T20:51:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 83 ms", "trace_id": "44f61adc99db", "line_no": 360}
+{"ts": "2026-12-29T20:52:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "2375a628c0e1", "line_no": 361}
+{"ts": "2026-12-29T20:53:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 13 ms", "trace_id": "8314adcc20cd", "line_no": 362}
+{"ts": "2026-12-29T20:55:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 14 ms", "trace_id": "c5094fad3766", "line_no": 363}
+{"ts": "2026-12-29T20:56:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 26 ms", "trace_id": "b7ef34ce682a", "line_no": 364}
+{"ts": "2026-12-29T20:58:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "9bbc96c3f7fd", "line_no": 365}
+{"ts": "2026-12-29T21:00:58Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 19 ms", "trace_id": "9e7a9f069e9c", "line_no": 366}
+{"ts": "2026-12-29T21:03:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 35 ms", "trace_id": "ac389941ca7c", "line_no": 367}
+{"ts": "2026-12-29T21:05:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 60 ms", "trace_id": "82fe73abf3d3", "line_no": 368}
+{"ts": "2026-12-29T21:06:45Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 49 ms", "trace_id": "f0ec4c118cd6", "line_no": 369}
+{"ts": "2026-12-29T21:09:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "ccc3edb7399b", "line_no": 370}
+{"ts": "2026-12-29T21:10:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 52 ms", "trace_id": "a655513a59c2", "line_no": 371}
+{"ts": "2026-12-29T21:12:43Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 22 ms", "trace_id": "a6c4a520288b", "line_no": 372}
+{"ts": "2026-12-29T21:15:01Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 39 ms", "trace_id": "3eec9f193c77", "line_no": 373}
+{"ts": "2026-12-29T21:17:03Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "d7026b7e0709", "line_no": 374}
+{"ts": "2026-12-29T21:19:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "c430afcf32e7", "line_no": 375}
+{"ts": "2026-12-29T21:20:35Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "fe86ae624020", "line_no": 376}
+{"ts": "2026-12-29T21:22:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "d20af8e2fe02", "line_no": 377}
+{"ts": "2026-12-29T21:24:14Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 378}
+{"ts": "2026-12-29T21:25:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "123c3264e721", "line_no": 379}
+{"ts": "2026-12-29T21:25:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 87 ms", "trace_id": "6bad751cdec4", "line_no": 380}
+{"ts": "2026-12-29T21:26:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "7b2bac5a3f41", "line_no": 381}
+{"ts": "2026-12-29T21:28:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 68 ms", "trace_id": "9fbef20ada03", "line_no": 382}
+{"ts": "2026-12-29T21:29:42Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 43 ms", "trace_id": "cfe60193ca65", "line_no": 383}
+{"ts": "2026-12-29T21:31:06Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "2ae7f3e25b30", "line_no": 384}
+{"ts": "2026-12-29T21:33:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 95 ms", "trace_id": "62b20d49b23e", "line_no": 385}
+{"ts": "2026-12-29T21:34:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 83 ms", "trace_id": "85dd7b52b352", "line_no": 386}
+{"ts": "2026-12-29T21:35:15Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 22 ms", "trace_id": "30b51766fa80", "line_no": 387}
+{"ts": "2026-12-29T21:37:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "b519bea2d2e3", "line_no": 388}
+{"ts": "2026-12-29T21:39:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 22 ms", "trace_id": "ca6be2d69aad", "line_no": 389}
+{"ts": "2026-12-29T21:40:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 101 ms", "trace_id": "58b454575f24", "line_no": 390}
+{"ts": "2026-12-29T21:41:57Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "9d0eb85971b2", "line_no": 391}
+{"ts": "2026-12-29T21:43:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "e0bbcd52c2ee", "line_no": 392}
+{"ts": "2026-12-29T21:45:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 47 ms", "trace_id": "b2881a5e8655", "line_no": 393}
+{"ts": "2026-12-29T21:48:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 105 ms", "trace_id": "1f20f271d778", "line_no": 394}
+{"ts": "2026-12-29T21:50:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "679a066b9469", "line_no": 395}
+{"ts": "2026-12-29T21:51:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "701a7c4a3e3d", "line_no": 396}
+{"ts": "2026-12-29T21:53:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "4883d0749ae4", "line_no": 397}
+{"ts": "2026-12-29T21:54:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "63bd06a584c6", "line_no": 398}
+{"ts": "2026-12-29T21:56:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "6b1fdfda544f", "line_no": 399}
+{"ts": "2026-12-29T21:58:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "32416dac6888", "line_no": 400}
+{"ts": "2026-12-29T21:59:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 74 ms", "trace_id": "acbb58bcf0c4", "line_no": 401}
+{"ts": "2026-12-29T21:59:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Health check OK", "trace_id": null, "line_no": 402}
+{"ts": "2026-12-29T22:01:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "afac6c424ad8", "line_no": 403}
+{"ts": "2026-12-29T22:03:28Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "e52066d639d0", "line_no": 404}
+{"ts": "2026-12-29T22:04:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 64 ms", "trace_id": "e61abc28aaf5", "line_no": 405}
+{"ts": "2026-12-29T22:05:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "11d0ac51f7ab", "line_no": 406}
+{"ts": "2026-12-29T22:06:22Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 96 ms", "trace_id": "0533d27ad8d9", "line_no": 407}
+{"ts": "2026-12-29T22:08:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "5c485a3deca0", "line_no": 408}
+{"ts": "2026-12-29T22:08:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "a28c154a181e", "line_no": 409}
+{"ts": "2026-12-29T22:09:53Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "cd3ceaf57d7d", "line_no": 410}
+{"ts": "2026-12-29T22:10:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 102 ms", "trace_id": "2886bcfb1078", "line_no": 411}
+{"ts": "2026-12-29T22:12:41Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 88 ms", "trace_id": "ffe72fc1e58e", "line_no": 412}
+{"ts": "2026-12-29T22:13:54Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 65 ms", "trace_id": "57981a37490b", "line_no": 413}
+{"ts": "2026-12-29T22:15:49Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "7a555bb15906", "line_no": 414}
+{"ts": "2026-12-29T22:16:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 32 ms", "trace_id": "4d32e5d91c89", "line_no": 415}
+{"ts": "2026-12-29T22:18:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 55 ms", "trace_id": "d619c33e461d", "line_no": 416}
+{"ts": "2026-12-29T22:20:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 40 ms", "trace_id": "61340cd1f433", "line_no": 417}
+{"ts": "2026-12-29T22:22:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 71 ms", "trace_id": "c2dc9d3a8104", "line_no": 418}
+{"ts": "2026-12-29T22:23:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 71 ms", "trace_id": "4714fe49a3ee", "line_no": 419}
+{"ts": "2026-12-29T22:25:36Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 35 ms", "trace_id": "a90cf33139d9", "line_no": 420}
+{"ts": "2026-12-29T22:26:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 15 ms", "trace_id": "db128805223e", "line_no": 421}
+{"ts": "2026-12-29T22:28:44Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "e9778ae0a4fd", "line_no": 422}
+{"ts": "2026-12-29T22:30:26Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 29 ms", "trace_id": "425716c7a241", "line_no": 423}
+{"ts": "2026-12-29T22:32:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 12 ms", "trace_id": "657ddea3ff76", "line_no": 424}
+{"ts": "2026-12-29T22:33:40Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 69 ms", "trace_id": "0f8b5820f35d", "line_no": 425}
+{"ts": "2026-12-29T22:35:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "e8e3ea9e6599", "line_no": 426}
+{"ts": "2026-12-29T22:35:46Z", "service": "auth-service", "version": "1.8.2", "level": "WARN", "message": "Slow call to config-service took 823 ms", "trace_id": null, "line_no": 427}
+{"ts": "2026-12-29T22:36:29Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 41 ms", "trace_id": "f72b4a9d2fcc", "line_no": 428}
+{"ts": "2026-12-29T22:38:09Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "7d24bce00a3f", "line_no": 429}
+{"ts": "2026-12-29T22:38:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "8b51ace82090", "line_no": 430}
+{"ts": "2026-12-29T22:41:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 63 ms", "trace_id": "c6b3752f4401", "line_no": 431}
+{"ts": "2026-12-29T22:42:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 74 ms", "trace_id": "45b6feb2c2b4", "line_no": 432}
+{"ts": "2026-12-29T22:43:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 83 ms", "trace_id": "2f45a5ffcee7", "line_no": 433}
+{"ts": "2026-12-29T22:44:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 85 ms", "trace_id": "c030dd8af39d", "line_no": 434}
+{"ts": "2026-12-29T22:45:55Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 99 ms", "trace_id": "15884da5d25e", "line_no": 435}
+{"ts": "2026-12-29T22:47:31Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "8d4900dfe6b6", "line_no": 436}
+{"ts": "2026-12-29T22:48:30Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "34093d4eb1e8", "line_no": 437}
+{"ts": "2026-12-29T22:49:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 105 ms", "trace_id": "3ccf1d98b3c3", "line_no": 438}
+{"ts": "2026-12-29T22:50:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 95 ms", "trace_id": "6aa031b26c42", "line_no": 439}
+{"ts": "2026-12-29T22:52:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 57 ms", "trace_id": "525aec0c00bc", "line_no": 440}
+{"ts": "2026-12-29T22:54:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 73 ms", "trace_id": "42dd50a70e36", "line_no": 441}
+{"ts": "2026-12-29T22:54:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 94 ms", "trace_id": "26b1488073c9", "line_no": 442}
+{"ts": "2026-12-29T22:56:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 66 ms", "trace_id": "d1b694029661", "line_no": 443}
+{"ts": "2026-12-29T22:58:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 28 ms", "trace_id": "5f5b5c828da2", "line_no": 444}
+{"ts": "2026-12-29T22:59:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 25 ms", "trace_id": "9c52a61410e9", "line_no": 445}
+{"ts": "2026-12-29T23:00:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 35 ms", "trace_id": "45b0dea5a42f", "line_no": 446}
+{"ts": "2026-12-29T23:01:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 76 ms", "trace_id": "b2718a83e23b", "line_no": 447}
+{"ts": "2026-12-29T23:03:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 40 ms", "trace_id": "228c0d2fc97a", "line_no": 448}
+{"ts": "2026-12-29T23:05:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 13 ms", "trace_id": "549fff1ea896", "line_no": 449}
+{"ts": "2026-12-29T23:07:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "7794eeee14a7", "line_no": 450}
+{"ts": "2026-12-29T23:08:34Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 11 ms", "trace_id": "7a9c1a841167", "line_no": 451}
+{"ts": "2026-12-29T23:10:51Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "bc0bdd866269", "line_no": 452}
+{"ts": "2026-12-29T23:12:25Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 75 ms", "trace_id": "9005b8e036b1", "line_no": 453}
+{"ts": "2026-12-29T23:14:07Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 19 ms", "trace_id": "d257a9e3cfc1", "line_no": 454}
+{"ts": "2026-12-29T23:14:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 61 ms", "trace_id": "99daf190d3fc", "line_no": 455}
+{"ts": "2026-12-29T23:15:48Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 63 ms", "trace_id": "8d7092832a71", "line_no": 456}
+{"ts": "2026-12-29T23:16:38Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 34 ms", "trace_id": "d835982ac827", "line_no": 457}
+{"ts": "2026-12-29T23:18:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "6cb537c354ad", "line_no": 458}
+{"ts": "2026-12-29T23:19:56Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "9103b0969f8a", "line_no": 459}
+{"ts": "2026-12-29T23:22:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "f8c522f06a2c", "line_no": 460}
+{"ts": "2026-12-29T23:23:02Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 27 ms", "trace_id": "e2f206b2057b", "line_no": 461}
+{"ts": "2026-12-29T23:24:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 73 ms", "trace_id": "88ba29f9f50f", "line_no": 462}
+{"ts": "2026-12-29T23:25:59Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 16 ms", "trace_id": "36c0849cb5d6", "line_no": 463}
+{"ts": "2026-12-29T23:27:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 72 ms", "trace_id": "92af47de23da", "line_no": 464}
+{"ts": "2026-12-29T23:29:04Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 44 ms", "trace_id": "4a7ee34b3329", "line_no": 465}
+{"ts": "2026-12-29T23:30:12Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 85 ms", "trace_id": "d1436c4110e1", "line_no": 466}
+{"ts": "2026-12-29T23:31:28Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 38 ms", "trace_id": "3d88277c97f3", "line_no": 467}
+{"ts": "2026-12-29T23:32:18Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 85 ms", "trace_id": "04d2386ac583", "line_no": 468}
+{"ts": "2026-12-29T23:34:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 22 ms", "trace_id": "0b0f3eacb478", "line_no": 469}
+{"ts": "2026-12-29T23:34:52Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "5cf3957f1587", "line_no": 470}
+{"ts": "2026-12-29T23:36:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 66 ms", "trace_id": "12fad0127b4a", "line_no": 471}
+{"ts": "2026-12-29T23:36:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "Metrics flushed: 233 series", "trace_id": null, "line_no": 472}
+{"ts": "2026-12-29T23:37:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 84 ms", "trace_id": "1e1673d4973f", "line_no": 473}
+{"ts": "2026-12-29T23:38:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 37 ms", "trace_id": "c5e62980ec15", "line_no": 474}
+{"ts": "2026-12-29T23:39:17Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 62 ms", "trace_id": "f0b84af0b204", "line_no": 475}
+{"ts": "2026-12-29T23:40:46Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "8059f9dfd121", "line_no": 476}
+{"ts": "2026-12-29T23:42:15Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 45 ms", "trace_id": "1049bdced6c0", "line_no": 477}
+{"ts": "2026-12-29T23:43:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 23 ms", "trace_id": "5f9d8363d881", "line_no": 478}
+{"ts": "2026-12-29T23:45:36Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 70 ms", "trace_id": "d511b6ed7a90", "line_no": 479}
+{"ts": "2026-12-29T23:47:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 14 ms", "trace_id": "e3d33bd5db12", "line_no": 480}
+{"ts": "2026-12-29T23:49:16Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 20 ms", "trace_id": "f90c2deb0381", "line_no": 481}
+{"ts": "2026-12-29T23:51:10Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 44 ms", "trace_id": "8ea73b969d7f", "line_no": 482}
+{"ts": "2026-12-29T23:52:01Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 21 ms", "trace_id": "057b63e21494", "line_no": 483}
+{"ts": "2026-12-29T23:53:27Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 30 ms", "trace_id": "35eca6745be9", "line_no": 484}
+{"ts": "2026-12-29T23:54:42Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 109 ms", "trace_id": "48ac93f88df8", "line_no": 485}
+{"ts": "2026-12-29T23:56:42Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 62 ms", "trace_id": "b1565467d00b", "line_no": 486}
+{"ts": "2026-12-29T23:58:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "1ded7b2c6e01", "line_no": 487}
+{"ts": "2026-12-30T00:00:04Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "1841a2f81f8f", "line_no": 488}
+{"ts": "2026-12-30T00:00:09Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "9656901e3fe7", "line_no": 489}
+{"ts": "2026-12-30T00:00:15Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5925f31db827", "line_no": 490}
+{"ts": "2026-12-30T00:00:20Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "2cf7dc980906", "line_no": 491}
+{"ts": "2026-12-30T00:00:25Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "73d0de96744c", "line_no": 492}
+{"ts": "2026-12-30T00:00:32Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "1bb384a07544", "line_no": 493}
+{"ts": "2026-12-30T00:00:40Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f36bdffd8b43", "line_no": 494}
+{"ts": "2026-12-30T00:00:51Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "6d621060bd87", "line_no": 495}
+{"ts": "2026-12-30T00:00:59Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "57e23c0d1c09", "line_no": 496}
+{"ts": "2026-12-30T00:01:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b09a6e793312", "line_no": 497}
+{"ts": "2026-12-30T00:01:16Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "ba946a21e8e2", "line_no": 498}
+{"ts": "2026-12-30T00:01:24Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "1acb25d7b418", "line_no": 499}
+{"ts": "2026-12-30T00:01:35Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "6201a01cea93", "line_no": 500}
+{"ts": "2026-12-30T00:01:40Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "08ab96fa5c36", "line_no": 501}
+{"ts": "2026-12-30T00:01:47Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "d0656c411ee9", "line_no": 502}
+{"ts": "2026-12-30T00:01:55Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "097bd8dd7a69", "line_no": 503}
+{"ts": "2026-12-30T00:02:04Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "53e3c6e04cc9", "line_no": 504}
+{"ts": "2026-12-30T00:02:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "adb260206d31", "line_no": 505}
+{"ts": "2026-12-30T00:02:18Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "eec5f70c08d0", "line_no": 506}
+{"ts": "2026-12-30T00:02:29Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5d804ecf4a96", "line_no": 507}
+{"ts": "2026-12-30T00:02:33Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 108 ms", "trace_id": "b44362ff4bb8", "line_no": 508}
+{"ts": "2026-12-30T00:02:36Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "aec16bf49cd5", "line_no": 509}
+{"ts": "2026-12-30T00:02:46Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "e55e9ddda2d8", "line_no": 510}
+{"ts": "2026-12-30T00:02:53Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "63680efd1ce4", "line_no": 511}
+{"ts": "2026-12-30T00:03:00Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "74cc23f12cf8", "line_no": 512}
+{"ts": "2026-12-30T00:03:07Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "8d2b64e6440f", "line_no": 513}
+{"ts": "2026-12-30T00:03:14Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "820312a3ee3f", "line_no": 514}
+{"ts": "2026-12-30T00:03:20Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "449681f6b053", "line_no": 515}
+{"ts": "2026-12-30T00:03:30Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "ef7bb2adefc3", "line_no": 516}
+{"ts": "2026-12-30T00:03:39Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "e460f49f247f", "line_no": 517}
+{"ts": "2026-12-30T00:03:45Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 98 ms", "trace_id": "1bceae66f0f8", "line_no": 518}
+{"ts": "2026-12-30T00:03:45Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "03ff6079b02c", "line_no": 519}
+{"ts": "2026-12-30T00:03:53Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5fc6673b9d56", "line_no": 520}
+{"ts": "2026-12-30T00:04:00Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "7ce7e7f53b14", "line_no": 521}
+{"ts": "2026-12-30T00:04:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "7e0503261f44", "line_no": 522}
+{"ts": "2026-12-30T00:04:17Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "96eb5a45b920", "line_no": 523}
+{"ts": "2026-12-30T00:04:22Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "d7d3e714a7a0", "line_no": 524}
+{"ts": "2026-12-30T00:04:31Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "2db8869abab9", "line_no": 525}
+{"ts": "2026-12-30T00:04:37Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "664de3f18357", "line_no": 526}
+{"ts": "2026-12-30T00:04:46Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "c929b9df8ae3", "line_no": 527}
+{"ts": "2026-12-30T00:04:53Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a6aa3df61c06", "line_no": 528}
+{"ts": "2026-12-30T00:05:00Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b89789270e02", "line_no": 529}
+{"ts": "2026-12-30T00:05:08Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "071b5baa9513", "line_no": 530}
+{"ts": "2026-12-30T00:05:13Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "38dbfafec901", "line_no": 531}
+{"ts": "2026-12-30T00:05:17Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "bc65b9ec5556", "line_no": 532}
+{"ts": "2026-12-30T00:05:22Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "4795d34751ca", "line_no": 533}
+{"ts": "2026-12-30T00:05:32Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "d8ee5d9a5c49", "line_no": 534}
+{"ts": "2026-12-30T00:05:42Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "6744825b861f", "line_no": 535}
+{"ts": "2026-12-30T00:05:49Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "ebea55d16d7a", "line_no": 536}
+{"ts": "2026-12-30T00:06:00Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "2bc72a3a0bb9", "line_no": 537}
+{"ts": "2026-12-30T00:06:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b538642fdf53", "line_no": 538}
+{"ts": "2026-12-30T00:06:19Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "d0dbb18eb277", "line_no": 539}
+{"ts": "2026-12-30T00:06:21Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 10 ms", "trace_id": "fa29f6daf4e1", "line_no": 540}
+{"ts": "2026-12-30T00:06:28Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "28dc67cf345c", "line_no": 541}
+{"ts": "2026-12-30T00:06:35Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5f7cec65af18", "line_no": 542}
+{"ts": "2026-12-30T00:06:45Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "30d8ebb069a3", "line_no": 543}
+{"ts": "2026-12-30T00:06:54Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5940d02b307f", "line_no": 544}
+{"ts": "2026-12-30T00:07:05Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "82014d959a1a", "line_no": 545}
+{"ts": "2026-12-30T00:07:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "0d2cb641c46b", "line_no": 546}
+{"ts": "2026-12-30T00:07:11Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 82 ms", "trace_id": "6ca22ffbeaa8", "line_no": 547}
+{"ts": "2026-12-30T00:07:17Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a7c0f2892720", "line_no": 548}
+{"ts": "2026-12-30T00:07:27Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "48e49a9eeef5", "line_no": 549}
+{"ts": "2026-12-30T00:07:32Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "551b0f526cf7", "line_no": 550}
+{"ts": "2026-12-30T00:07:40Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "2adf5bcdcda6", "line_no": 551}
+{"ts": "2026-12-30T00:07:48Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "59abb710e972", "line_no": 552}
+{"ts": "2026-12-30T00:07:57Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "0d26afc58ff2", "line_no": 553}
+{"ts": "2026-12-30T00:08:03Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "3dadd7f15ff9", "line_no": 554}
+{"ts": "2026-12-30T00:08:11Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "7424073d96be", "line_no": 555}
+{"ts": "2026-12-30T00:08:17Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "578d77db9fc0", "line_no": 556}
+{"ts": "2026-12-30T00:08:24Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5ce351ef99dd", "line_no": 557}
+{"ts": "2026-12-30T00:08:31Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a54d2fb9ca76", "line_no": 558}
+{"ts": "2026-12-30T00:08:40Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "aa8f00141eae", "line_no": 559}
+{"ts": "2026-12-30T00:08:47Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f32f4e95fe96", "line_no": 560}
+{"ts": "2026-12-30T00:08:50Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 33 ms", "trace_id": "2c27b2b7930c", "line_no": 561}
+{"ts": "2026-12-30T00:08:53Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "e96a19412252", "line_no": 562}
+{"ts": "2026-12-30T00:08:59Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "263a508e0608", "line_no": 563}
+{"ts": "2026-12-30T00:09:08Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "cc86a4cbfa9a", "line_no": 564}
+{"ts": "2026-12-30T00:09:18Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b092b96312cf", "line_no": 565}
+{"ts": "2026-12-30T00:09:26Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "82a5d3ced33d", "line_no": 566}
+{"ts": "2026-12-30T00:09:32Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5f48f7e66960", "line_no": 567}
+{"ts": "2026-12-30T00:09:42Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "9d695a62e65f", "line_no": 568}
+{"ts": "2026-12-30T00:09:51Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "67fe77787ec2", "line_no": 569}
+{"ts": "2026-12-30T00:09:57Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b902353c8e95", "line_no": 570}
+{"ts": "2026-12-30T00:10:07Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "584bb2287107", "line_no": 571}
+{"ts": "2026-12-30T00:10:13Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f41cc9712648", "line_no": 572}
+{"ts": "2026-12-30T00:10:22Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a70e6fd2eaaa", "line_no": 573}
+{"ts": "2026-12-30T00:10:32Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "76be6eb12c00", "line_no": 574}
+{"ts": "2026-12-30T00:10:43Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "4226f9899251", "line_no": 575}
+{"ts": "2026-12-30T00:10:52Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "c3f995b17bce", "line_no": 576}
+{"ts": "2026-12-30T00:10:57Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "bf45cf250b02", "line_no": 577}
+{"ts": "2026-12-30T00:11:05Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f6bde5bba5d4", "line_no": 578}
+{"ts": "2026-12-30T00:11:08Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 88 ms", "trace_id": "93596618500c", "line_no": 579}
+{"ts": "2026-12-30T00:11:12Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "3cee0246c865", "line_no": 580}
+{"ts": "2026-12-30T00:11:21Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "fdd9f1561b96", "line_no": 581}
+{"ts": "2026-12-30T00:11:28Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "04181bd40878", "line_no": 582}
+{"ts": "2026-12-30T00:11:33Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "3d0c459dd85f", "line_no": 583}
+{"ts": "2026-12-30T00:11:43Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "303b49fd6228", "line_no": 584}
+{"ts": "2026-12-30T00:11:54Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "ef74c5c859ce", "line_no": 585}
+{"ts": "2026-12-30T00:12:01Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "e303adc72c35", "line_no": 586}
+{"ts": "2026-12-30T00:12:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "57ef5eba01ff", "line_no": 587}
+{"ts": "2026-12-30T00:12:19Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "42d14f3fc840", "line_no": 588}
+{"ts": "2026-12-30T00:12:27Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "34ee530907a9", "line_no": 589}
+{"ts": "2026-12-30T00:12:36Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5ac0f82271c4", "line_no": 590}
+{"ts": "2026-12-30T00:12:42Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "de745d5d0612", "line_no": 591}
+{"ts": "2026-12-30T00:12:48Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "51ea306fffb6", "line_no": 592}
+{"ts": "2026-12-30T00:12:57Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "be9bf4c87992", "line_no": 593}
+{"ts": "2026-12-30T00:13:06Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "79892f3e8500", "line_no": 594}
+{"ts": "2026-12-30T00:13:14Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "cb8bacc33423", "line_no": 595}
+{"ts": "2026-12-30T00:13:21Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "066d71d04633", "line_no": 596}
+{"ts": "2026-12-30T00:13:23Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 81 ms", "trace_id": "e2d113b9c9aa", "line_no": 597}
+{"ts": "2026-12-30T00:13:27Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b26a84514010", "line_no": 598}
+{"ts": "2026-12-30T00:13:36Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "82e732d7d6d8", "line_no": 599}
+{"ts": "2026-12-30T00:13:43Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "9dca961d3ce6", "line_no": 600}
+{"ts": "2026-12-30T00:13:53Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "78034f9ce90c", "line_no": 601}
+{"ts": "2026-12-30T00:14:01Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "bb1889414e2f", "line_no": 602}
+{"ts": "2026-12-30T00:14:10Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a7e213a3e571", "line_no": 603}
+{"ts": "2026-12-30T00:14:21Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "1d13d7be67a4", "line_no": 604}
+{"ts": "2026-12-30T00:14:31Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "dd0b491a1760", "line_no": 605}
+{"ts": "2026-12-30T00:14:36Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 91 ms", "trace_id": "eb256754ebc1", "line_no": 606}
+{"ts": "2026-12-30T00:14:40Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f04d4360cdc3", "line_no": 607}
+{"ts": "2026-12-30T00:14:47Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "448c468ceb46", "line_no": 608}
+{"ts": "2026-12-30T00:14:55Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "035a994339e7", "line_no": 609}
+{"ts": "2026-12-30T00:15:00Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "d6838593cde1", "line_no": 610}
+{"ts": "2026-12-30T00:15:07Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "93badb8071a7", "line_no": 611}
+{"ts": "2026-12-30T00:15:14Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "7e75f690b1f7", "line_no": 612}
+{"ts": "2026-12-30T00:15:22Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "dd032d9467d4", "line_no": 613}
+{"ts": "2026-12-30T00:15:33Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "51363c0e1166", "line_no": 614}
+{"ts": "2026-12-30T00:15:43Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "01c5f286c4d4", "line_no": 615}
+{"ts": "2026-12-30T00:15:50Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "c7bcf76029df", "line_no": 616}
+{"ts": "2026-12-30T00:15:56Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b807af767341", "line_no": 617}
+{"ts": "2026-12-30T00:16:00Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 94 ms", "trace_id": "6fc8325671e7", "line_no": 618}
+{"ts": "2026-12-30T00:16:06Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "c678015e6947", "line_no": 619}
+{"ts": "2026-12-30T00:16:12Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "0d958ba99a75", "line_no": 620}
+{"ts": "2026-12-30T00:16:22Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "227880e07b15", "line_no": 621}
+{"ts": "2026-12-30T00:16:31Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a73f5b8a8fc3", "line_no": 622}
+{"ts": "2026-12-30T00:16:40Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "795ed0274bce", "line_no": 623}
+{"ts": "2026-12-30T00:16:46Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a94985f44c75", "line_no": 624}
+{"ts": "2026-12-30T00:16:55Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "3993d2c55ff6", "line_no": 625}
+{"ts": "2026-12-30T00:17:01Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "5750d9e66991", "line_no": 626}
+{"ts": "2026-12-30T00:17:08Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "0c6470eb0f32", "line_no": 627}
+{"ts": "2026-12-30T00:17:14Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "4da9139917bb", "line_no": 628}
+{"ts": "2026-12-30T00:17:25Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "fd8fbffacf8b", "line_no": 629}
+{"ts": "2026-12-30T00:17:31Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /login 200 in 90 ms", "trace_id": "9e094a272bb5", "line_no": 630}
+{"ts": "2026-12-30T00:17:34Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "0cb82fb61f22", "line_no": 631}
+{"ts": "2026-12-30T00:17:45Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "96c9f02f8e9c", "line_no": 632}
+{"ts": "2026-12-30T00:17:56Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "702cdca31472", "line_no": 633}
+{"ts": "2026-12-30T00:18:01Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "d495c6f5e1e3", "line_no": 634}
+{"ts": "2026-12-30T00:18:11Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f359861a6268", "line_no": 635}
+{"ts": "2026-12-30T00:18:22Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "3acc7005ddbd", "line_no": 636}
+{"ts": "2026-12-30T00:18:32Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "b5b5fd9389bf", "line_no": 637}
+{"ts": "2026-12-30T00:18:37Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "ca8e7f7045c1", "line_no": 638}
+{"ts": "2026-12-30T00:18:37Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 36 ms", "trace_id": "8fd9c0b7ff82", "line_no": 639}
+{"ts": "2026-12-30T00:18:47Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "0e507f5d72b3", "line_no": 640}
+{"ts": "2026-12-30T00:18:54Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "6f0cd799f556", "line_no": 641}
+{"ts": "2026-12-30T00:19:04Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "066a12734451", "line_no": 642}
+{"ts": "2026-12-30T00:19:14Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "18981c7b1447", "line_no": 643}
+{"ts": "2026-12-30T00:19:19Z", "service": "auth-service", "version": "1.8.2", "level": "INFO", "message": "POST /token/refresh 200 in 31 ms", "trace_id": "e353c1136251", "line_no": 644}
+{"ts": "2026-12-30T00:19:20Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "f22c3c97e12c", "line_no": 645}
+{"ts": "2026-12-30T00:19:28Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "8961d6686d0d", "line_no": 646}
+{"ts": "2026-12-30T00:19:39Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "ee0b8e7057c6", "line_no": 647}
+{"ts": "2026-12-30T00:19:49Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "301571ca09d6", "line_no": 648}
+{"ts": "2026-12-30T00:19:54Z", "service": "auth-service", "version": "1.8.2", "level": "ERROR", "message": "TLS handshake failed: certificate has expired (notAfter 2026-12-30T00:00:00Z)", "trace_id": "a269e2740017", "line_no": 649}
