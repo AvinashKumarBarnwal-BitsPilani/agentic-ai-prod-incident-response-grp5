@@ -1,0 +1,12 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-02
+root_cause: "The 5.1.0 migration dropped an index on the transactions table, so SELECTs do a full table scan"
+root_cause_keywords: ["index", "transactions"]
+incident_type: database
+expected_branch: database
+key_evidence: ["db_specialist:payments-service:"]
+expected_fix: { action: manual_runbook }   # recreate the index; a code rollback would not restore it
+# M3: code deploy dep-0051 (5.0.3 -> 5.1.0) at 2026-12-30T02:40:00Z including the migration;
+#     slow SELECTs on transactions without an index (finding_type missing_index).
+# M2: runbook for recreating a missing index.

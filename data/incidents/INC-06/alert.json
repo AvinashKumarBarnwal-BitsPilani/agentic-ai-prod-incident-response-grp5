@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-06",
+  "incident_id": "INC-06",
+  "service": "search-service",
+  "version": "2.9.1",
+  "severity": "SEV2",
+  "title": "search-service 4xx rate > 10%",
+  "description": "Search requests are being rejected with 4xx responses for a large share of users.",
+  "metric": "error_rate",
+  "threshold": 10,
+  "observed": 37.0,
+  "fired_at": "2026-12-30T09:45:00Z",
+  "labels": {
+    "env": "production"
+  }
+}

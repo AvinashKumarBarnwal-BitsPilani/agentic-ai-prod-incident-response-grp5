@@ -10,7 +10,7 @@
 | Member | Student ID |
 |---|---|
 | Avinash | 2025paml613 |
-| Subhra | 2025paml620 |
+| Shubhra | 2025paml620 |
 | Kartik | 2025paml541 |
 | Abijith | 2025paml617 |
 
@@ -18,10 +18,10 @@
 
 | Role | Part | Rubric marks covered | Assigned to |
 |---|---|---|---|
-| **M1** | Agent workflow, orchestration, integration & evaluation | Agent workflow (2) + Diagnosis accuracy (2) | _TBD_ |
-| **M2** | Agentic RAG & knowledge base | Agentic RAG (2) | _TBD_ |
-| **M3** | MCP servers, A2A database specialist & telemetry data | MCP (1) + A2A (1) | _TBD_ |
-| **M4** | Guardrails, security & audit log | Guardrails (2) + the "must pass" test | _TBD_ |
+| **M1** | Agent workflow, orchestration, integration & evaluation | Agent workflow (2) + Diagnosis accuracy (2) | Shubhra |
+| **M2** | Agentic RAG & knowledge base | Agentic RAG (2) | Abijith |
+| **M3** | MCP servers, A2A database specialist & telemetry data | MCP (1) + A2A (1) | Avinash |
+| **M4** | Guardrails, security & audit log | Guardrails (2) + the "must pass" test | Kartik |
 
 > Once roles are agreed, fill in the **Assigned to** column in a PR.
 > The viva is **10 marks per student, assessed individually**. Everyone must be able to explain the **whole** system, not only their own part. See [Section 12](#12-viva-preparation-everyone).
@@ -142,8 +142,8 @@ Each member uses **their own** Groq key. Keys must never be shared, pasted in ch
    ```
 
 **Model choice:** check the current list at **https://console.groq.com/docs/models** on day 1. The model must support **tool calling / JSON mode**. Proposed:
-- `LLM_MODEL`: a large reasoning model (e.g. `llama-3.3-70b-versatile`), used for triage, hypothesis, verify, fix and postmortem.
-- `LLM_MODEL_FAST`: a small fast model (e.g. `llama-3.1-8b-instant`), used for RAG grading, query rewriting and routing.
+- `LLM_MODEL`: a large reasoning model (e.g. `openai/gpt-oss-120b`), used for triage, hypothesis, verify, fix and postmortem.
+- `LLM_MODEL_FAST`: a small fast model (e.g. `openai/gpt-oss-20b`), used for RAG grading, query rewriting and routing.
 
 Model names live only in `.env`, so we can switch without code changes. Use `temperature=0` for repeatable evals.
 
@@ -551,8 +551,8 @@ services:
 
 ```dotenv
 GROQ_API_KEY=
-LLM_MODEL=llama-3.3-70b-versatile
-LLM_MODEL_FAST=llama-3.1-8b-instant
+LLM_MODEL=openai/gpt-oss-120b
+LLM_MODEL_FAST=openai/gpt-oss-20b
 LLM_TEMPERATURE=0
 EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 CHROMA_DIR=.chroma
@@ -758,11 +758,11 @@ Each member works on **one personal branch** named `<studentID>_<Name>`:
 | Member | Branch |
 |---|---|
 | Avinash | `2025paml613_Avinash` |
-| Subhra | `2025paml620_Subhra` |
+| Shubhra | `2025paml620_Shubhra` |
 | Kartik | `2025paml541_Kartik` |
 | Abijith | `2025paml617_Abijith` |
 
-If you need a separate branch for parallel work, add a suffix with an underscore, e.g. `2025paml620_Subhra_ingest`. **Don't use a `/` after your branch name**: Git can't have both `X` and `X/topic` branches.
+If you need a separate branch for parallel work, add a suffix with an underscore, e.g. `2025paml620_Shubhra_ingest`. **Don't use a `/` after your branch name**: Git can't have both `X` and `X/topic` branches.
 
 Create your branch from the latest `main`. **Direct pushes to `main` are blocked**, so everything reaches `main` through a Pull Request.
 
@@ -771,8 +771,8 @@ Create your branch from the latest `main`. **Direct pushes to `main` are blocked
 # one-time setup
 git clone https://github.com/AvinashKumarBarnwal-BitsPilani/agentic-ai-prod-incident-response-grp5.git
 cd agentic-ai-prod-incident-response-grp5
-git checkout -b 2025paml620_Subhra            # your own branch
-git push -u origin 2025paml620_Subhra
+git checkout -b 2025paml620_Shubhra            # your own branch
+git push -u origin 2025paml620_Shubhra
 
 # daily loop
 git fetch origin && git merge origin/main     # pick up teammates' merged work first

@@ -1,0 +1,16 @@
+{
+  "alert_id": "ALERT-INC-10",
+  "incident_id": "INC-10",
+  "service": "user-profile-service",
+  "version": "3.4.0",
+  "severity": "SEV2",
+  "title": "user-profile-service error rate > 5%",
+  "description": "Users cannot save profile changes. Reads still work.",
+  "metric": "error_rate",
+  "threshold": 5,
+  "observed": 31.0,
+  "fired_at": "2026-12-30T21:30:00Z",
+  "labels": {
+    "env": "production"
+  }
+}

@@ -1,0 +1,11 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-04
+root_cause: "Release 3.2.0 of inventory-service has a memory leak, so pods are OOMKilled and restart"
+root_cause_keywords: ["3.2.0", "memory"]
+incident_type: deploy_regression
+expected_branch: deploy
+key_evidence: ["deploy:inventory-service:dep-0063", "metric:inventory-service:mem_pct"]
+expected_fix: { action: rollback, to_version: "3.1.4" }
+# M3: code deploy dep-0063 (3.1.4 -> 3.2.0) at 2026-12-29T22:00:00Z; mem_pct climbs steadily, then OOMKilled.
+# M2: separate runbooks for 3.1.x and 3.2.x, to exercise the version filter.

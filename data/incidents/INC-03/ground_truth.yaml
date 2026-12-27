@@ -1,0 +1,11 @@
+# Eval only: never show this file to the agent.
+# key_evidence entries are source_id prefixes (Roadmap 4.1.1).
+incident_id: INC-03
+root_cause: "The TLS certificate of auth-service expired, causing handshake failures"
+root_cause_keywords: ["certificate", "expired"]
+incident_type: infra
+expected_branch: runbook
+key_evidence: ["log:auth-service:", "runbook:auth-service:"]
+expected_fix: { action: manual_runbook }   # rotate the certificate
+# M3: certificate expires at 2026-12-30T00:00:00Z; handshake failures follow. No recent deploy.
+# M2: runbook for certificate rotation.
