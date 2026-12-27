@@ -33,6 +33,7 @@ NOISE = {"error_rate": 0.15, "latency_p99_ms": 0.06, "req_per_sec": 0.04, "cpu_p
 ABSOLUTE_NOISE = {"error_rate"}       # noise in percentage points, the others are relative
 PERCENT = {"error_rate", "cpu_pct", "mem_pct", "disk_pct"}
 INTEGER = {"latency_p99_ms", "req_per_sec", "db_conn_in_use", "restarts"}
+CAP = {"db_conn_in_use": 100}         # the connection pool size (scripts/generate_db.py POOL_MAX)
 
 
 def ts(text: str) -> datetime:
@@ -173,7 +174,7 @@ SCENARIOS = [
                  ("dep-0024", "4.3.0", "code", "2026-12-09T10:00:00Z", "Split order and invoice tables"),
                  ("dep-0035", "4.3.1", "code", "2026-12-20T09:45:00Z", "Retry failed invoice emails")],
         baseline={"error_rate": 0.4, "db_conn_in_use": 45, "latency_p99_ms": 300, "req_per_sec": 340},
-        anomalies={"db_conn_in_use": Step("2026-12-30T12:00:00Z", 100),
+        anomalies={"db_conn_in_use": Step("2026-12-30T12:00:00Z", 100),      # saturated: exactly the pool size
                    "error_rate": Step("2026-12-30T12:01:00Z", 23.5),
                    "latency_p99_ms": Step("2026-12-30T12:01:00Z", 30000)},
         background=[("INFO", "POST /orders 201 in {n} ms", (60, 180)),
@@ -346,12 +347,16 @@ def generate_metrics(scenario: Scenario, start: datetime, end: datetime, rng: ra
         row = {"ts": iso(moment)}
         for name in METRICS:
             value = ideal(scenario, name, moment)
+            if name in CAP and value >= CAP[name]:
+                row[name] = CAP[name]         # saturated, e.g. a full pool reads exactly 100/100
+                continue
             if name in ABSOLUTE_NOISE:
                 value += rng.gauss(0, NOISE[name])
             else:
                 value *= 1 + rng.gauss(0, NOISE[name])
             if name in PERCENT:
                 value = min(100.0, value)
+            value = min(CAP.get(name, value), value)
             value = max(0.0, value)
             row[name] = round(value) if name in INTEGER else round(value, 1)
         rows.append(row)

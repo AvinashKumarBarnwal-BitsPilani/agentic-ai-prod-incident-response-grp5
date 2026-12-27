@@ -1,0 +1,1 @@
+{"ts": "2026-12-22T09:55:00Z", "service": "checkout-service", "migration": "0039_gift_cards", "statements": ["ALTER TABLE carts ADD COLUMN gift_card TEXT"]}

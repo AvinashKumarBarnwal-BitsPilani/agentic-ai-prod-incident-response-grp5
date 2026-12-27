@@ -75,6 +75,8 @@ def test_metrics_are_complete_numbers(incident):
             assert value >= 0
             if name.endswith("_pct") or name == "error_rate":
                 assert value <= 100
+            if name == "db_conn_in_use":
+                assert value <= 100                        # cannot exceed the pool size
 
 
 def test_alert_metric_matches_observed_value(incident):

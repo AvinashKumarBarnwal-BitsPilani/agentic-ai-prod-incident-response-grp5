@@ -1,0 +1,152 @@
+{"ts": "2026-12-29T18:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3316, "mean_ms": 1.9, "max_ms": 4.9, "rows": 3316}
+{"ts": "2026-12-29T18:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3178, "mean_ms": 2.9, "max_ms": 6.8, "rows": 3178}
+{"ts": "2026-12-29T18:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3359, "mean_ms": 2.1, "max_ms": 3.8, "rows": 3359}
+{"ts": "2026-12-29T18:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3484, "mean_ms": 2.9, "max_ms": 7.1, "rows": 3484}
+{"ts": "2026-12-29T18:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3307, "mean_ms": 1.9, "max_ms": 3.8, "rows": 3307}
+{"ts": "2026-12-29T18:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2675, "mean_ms": 3.3, "max_ms": 8.3, "rows": 2675}
+{"ts": "2026-12-29T18:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3433, "mean_ms": 2.0, "max_ms": 4.8, "rows": 3433}
+{"ts": "2026-12-29T18:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3299, "mean_ms": 3.6, "max_ms": 9.2, "rows": 3299}
+{"ts": "2026-12-29T18:25:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3522, "mean_ms": 2.3, "max_ms": 4.9, "rows": 3522}
+{"ts": "2026-12-29T18:25:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2941, "mean_ms": 3.1, "max_ms": 7.3, "rows": 2941}
+{"ts": "2026-12-29T18:30:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3287, "mean_ms": 2.2, "max_ms": 4.7, "rows": 3287}
+{"ts": "2026-12-29T18:30:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3153, "mean_ms": 2.9, "max_ms": 5.0, "rows": 3153}
+{"ts": "2026-12-29T18:35:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3455, "mean_ms": 1.7, "max_ms": 2.7, "rows": 3455}
+{"ts": "2026-12-29T18:35:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3333, "mean_ms": 3.0, "max_ms": 7.0, "rows": 3333}
+{"ts": "2026-12-29T18:40:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3375, "mean_ms": 2.1, "max_ms": 4.3, "rows": 3375}
+{"ts": "2026-12-29T18:40:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3175, "mean_ms": 2.9, "max_ms": 5.7, "rows": 3175}
+{"ts": "2026-12-29T18:45:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3301, "mean_ms": 2.1, "max_ms": 5.4, "rows": 3301}
+{"ts": "2026-12-29T18:45:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3015, "mean_ms": 2.8, "max_ms": 7.1, "rows": 3015}
+{"ts": "2026-12-29T18:50:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3332, "mean_ms": 1.9, "max_ms": 3.0, "rows": 3332}
+{"ts": "2026-12-29T18:50:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2922, "mean_ms": 3.1, "max_ms": 6.6, "rows": 2922}
+{"ts": "2026-12-29T18:55:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3356, "mean_ms": 1.8, "max_ms": 4.1, "rows": 3356}
+{"ts": "2026-12-29T18:55:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3131, "mean_ms": 3.0, "max_ms": 7.2, "rows": 3131}
+{"ts": "2026-12-29T19:00:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3382, "mean_ms": 1.9, "max_ms": 4.7, "rows": 3382}
+{"ts": "2026-12-29T19:00:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3105, "mean_ms": 2.7, "max_ms": 4.7, "rows": 3105}
+{"ts": "2026-12-29T19:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3321, "mean_ms": 2.0, "max_ms": 5.2, "rows": 3321}
+{"ts": "2026-12-29T19:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2939, "mean_ms": 3.1, "max_ms": 6.4, "rows": 2939}
+{"ts": "2026-12-29T19:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3525, "mean_ms": 1.7, "max_ms": 3.3, "rows": 3525}
+{"ts": "2026-12-29T19:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2770, "mean_ms": 3.3, "max_ms": 5.7, "rows": 2770}
+{"ts": "2026-12-29T19:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3587, "mean_ms": 2.0, "max_ms": 4.6, "rows": 3587}
+{"ts": "2026-12-29T19:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2920, "mean_ms": 3.1, "max_ms": 7.1, "rows": 2920}
+{"ts": "2026-12-29T19:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3384, "mean_ms": 1.9, "max_ms": 3.3, "rows": 3384}
+{"ts": "2026-12-29T19:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3258, "mean_ms": 3.1, "max_ms": 7.5, "rows": 3258}
+{"ts": "2026-12-29T19:25:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3437, "mean_ms": 2.3, "max_ms": 3.7, "rows": 3437}
+{"ts": "2026-12-29T19:25:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2994, "mean_ms": 3.2, "max_ms": 7.2, "rows": 2994}
+{"ts": "2026-12-29T19:30:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3263, "mean_ms": 1.9, "max_ms": 3.7, "rows": 3263}
+{"ts": "2026-12-29T19:30:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3439, "mean_ms": 3.1, "max_ms": 6.3, "rows": 3439}
+{"ts": "2026-12-29T19:35:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3345, "mean_ms": 2.0, "max_ms": 3.6, "rows": 3345}
+{"ts": "2026-12-29T19:35:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3286, "mean_ms": 2.4, "max_ms": 5.9, "rows": 3286}
+{"ts": "2026-12-29T19:40:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3245, "mean_ms": 1.9, "max_ms": 3.9, "rows": 3245}
+{"ts": "2026-12-29T19:40:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3121, "mean_ms": 3.0, "max_ms": 7.0, "rows": 3121}
+{"ts": "2026-12-29T19:45:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3526, "mean_ms": 1.9, "max_ms": 3.8, "rows": 3526}
+{"ts": "2026-12-29T19:45:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2908, "mean_ms": 3.1, "max_ms": 7.3, "rows": 2908}
+{"ts": "2026-12-29T19:50:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3140, "mean_ms": 1.9, "max_ms": 3.5, "rows": 3140}
+{"ts": "2026-12-29T19:50:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2957, "mean_ms": 2.5, "max_ms": 4.1, "rows": 2957}
+{"ts": "2026-12-29T19:55:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3770, "mean_ms": 2.1, "max_ms": 4.5, "rows": 3770}
+{"ts": "2026-12-29T19:55:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2827, "mean_ms": 3.2, "max_ms": 5.7, "rows": 2827}
+{"ts": "2026-12-29T20:00:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3350, "mean_ms": 1.9, "max_ms": 4.0, "rows": 3350}
+{"ts": "2026-12-29T20:00:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3114, "mean_ms": 3.0, "max_ms": 7.0, "rows": 3114}
+{"ts": "2026-12-29T20:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3360, "mean_ms": 2.1, "max_ms": 4.1, "rows": 3360}
+{"ts": "2026-12-29T20:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2983, "mean_ms": 3.1, "max_ms": 7.5, "rows": 2983}
+{"ts": "2026-12-29T20:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3868, "mean_ms": 2.1, "max_ms": 4.8, "rows": 3868}
+{"ts": "2026-12-29T20:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3434, "mean_ms": 3.0, "max_ms": 5.9, "rows": 3434}
+{"ts": "2026-12-29T20:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3239, "mean_ms": 2.2, "max_ms": 4.4, "rows": 3239}
+{"ts": "2026-12-29T20:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3440, "mean_ms": 2.8, "max_ms": 6.0, "rows": 3440}
+{"ts": "2026-12-29T20:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3454, "mean_ms": 1.9, "max_ms": 3.1, "rows": 3454}
+{"ts": "2026-12-29T20:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3308, "mean_ms": 3.0, "max_ms": 7.8, "rows": 3308}
+{"ts": "2026-12-29T20:25:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3547, "mean_ms": 2.1, "max_ms": 4.7, "rows": 3547}
+{"ts": "2026-12-29T20:25:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3139, "mean_ms": 3.3, "max_ms": 6.2, "rows": 3139}
+{"ts": "2026-12-29T20:30:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3435, "mean_ms": 2.1, "max_ms": 5.4, "rows": 3435}
+{"ts": "2026-12-29T20:30:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3018, "mean_ms": 3.2, "max_ms": 7.8, "rows": 3018}
+{"ts": "2026-12-29T20:35:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3432, "mean_ms": 1.9, "max_ms": 4.5, "rows": 3432}
+{"ts": "2026-12-29T20:35:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3272, "mean_ms": 3.2, "max_ms": 6.8, "rows": 3272}
+{"ts": "2026-12-29T20:40:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3546, "mean_ms": 2.1, "max_ms": 4.1, "rows": 3546}
+{"ts": "2026-12-29T20:40:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3288, "mean_ms": 2.7, "max_ms": 5.9, "rows": 3288}
+{"ts": "2026-12-29T20:45:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3557, "mean_ms": 1.7, "max_ms": 4.0, "rows": 3557}
+{"ts": "2026-12-29T20:45:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2899, "mean_ms": 2.9, "max_ms": 6.7, "rows": 2899}
+{"ts": "2026-12-29T20:50:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3438, "mean_ms": 1.8, "max_ms": 3.1, "rows": 3438}
+{"ts": "2026-12-29T20:50:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3070, "mean_ms": 3.2, "max_ms": 7.5, "rows": 3070}
+{"ts": "2026-12-29T20:55:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3071, "mean_ms": 1.9, "max_ms": 4.1, "rows": 3071}
+{"ts": "2026-12-29T20:55:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3146, "mean_ms": 2.8, "max_ms": 5.4, "rows": 3146}
+{"ts": "2026-12-29T21:00:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3150, "mean_ms": 1.9, "max_ms": 4.7, "rows": 3150}
+{"ts": "2026-12-29T21:00:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3319, "mean_ms": 3.1, "max_ms": 6.7, "rows": 3319}
+{"ts": "2026-12-29T21:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3804, "mean_ms": 2.1, "max_ms": 3.7, "rows": 3804}
+{"ts": "2026-12-29T21:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3292, "mean_ms": 2.9, "max_ms": 5.3, "rows": 3292}
+{"ts": "2026-12-29T21:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3407, "mean_ms": 2.0, "max_ms": 4.1, "rows": 3407}
+{"ts": "2026-12-29T21:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2920, "mean_ms": 3.3, "max_ms": 7.0, "rows": 2920}
+{"ts": "2026-12-29T21:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3309, "mean_ms": 1.7, "max_ms": 4.3, "rows": 3309}
+{"ts": "2026-12-29T21:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2933, "mean_ms": 3.0, "max_ms": 4.9, "rows": 2933}
+{"ts": "2026-12-29T21:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3449, "mean_ms": 2.3, "max_ms": 5.8, "rows": 3449}
+{"ts": "2026-12-29T21:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3170, "mean_ms": 3.2, "max_ms": 5.7, "rows": 3170}
+{"ts": "2026-12-29T21:25:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3448, "mean_ms": 2.1, "max_ms": 3.3, "rows": 3448}
+{"ts": "2026-12-29T21:25:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3138, "mean_ms": 2.9, "max_ms": 6.1, "rows": 3138}
+{"ts": "2026-12-29T21:30:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 2974, "mean_ms": 1.9, "max_ms": 4.0, "rows": 2974}
+{"ts": "2026-12-29T21:30:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2897, "mean_ms": 3.2, "max_ms": 7.1, "rows": 2897}
+{"ts": "2026-12-29T21:35:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3659, "mean_ms": 2.0, "max_ms": 3.5, "rows": 3659}
+{"ts": "2026-12-29T21:35:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3130, "mean_ms": 3.3, "max_ms": 7.4, "rows": 3130}
+{"ts": "2026-12-29T21:40:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3474, "mean_ms": 2.2, "max_ms": 5.0, "rows": 3474}
+{"ts": "2026-12-29T21:40:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2943, "mean_ms": 3.1, "max_ms": 8.1, "rows": 2943}
+{"ts": "2026-12-29T21:45:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3445, "mean_ms": 1.8, "max_ms": 3.2, "rows": 3445}
+{"ts": "2026-12-29T21:45:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3242, "mean_ms": 3.1, "max_ms": 6.9, "rows": 3242}
+{"ts": "2026-12-29T21:50:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3096, "mean_ms": 1.8, "max_ms": 4.0, "rows": 3096}
+{"ts": "2026-12-29T21:50:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2999, "mean_ms": 3.0, "max_ms": 6.1, "rows": 2999}
+{"ts": "2026-12-29T21:55:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3560, "mean_ms": 2.0, "max_ms": 4.1, "rows": 3560}
+{"ts": "2026-12-29T21:55:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2945, "mean_ms": 3.1, "max_ms": 5.6, "rows": 2945}
+{"ts": "2026-12-29T22:00:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3340, "mean_ms": 1.8, "max_ms": 3.6, "rows": 3340}
+{"ts": "2026-12-29T22:00:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3163, "mean_ms": 3.2, "max_ms": 5.4, "rows": 3163}
+{"ts": "2026-12-29T22:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3861, "mean_ms": 1.8, "max_ms": 4.5, "rows": 3861}
+{"ts": "2026-12-29T22:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3021, "mean_ms": 3.1, "max_ms": 6.1, "rows": 3021}
+{"ts": "2026-12-29T22:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3426, "mean_ms": 2.2, "max_ms": 4.1, "rows": 3426}
+{"ts": "2026-12-29T22:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2945, "mean_ms": 3.1, "max_ms": 6.4, "rows": 2945}
+{"ts": "2026-12-29T22:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3404, "mean_ms": 2.1, "max_ms": 3.6, "rows": 3404}
+{"ts": "2026-12-29T22:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2876, "mean_ms": 2.9, "max_ms": 5.4, "rows": 2876}
+{"ts": "2026-12-29T22:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3050, "mean_ms": 2.0, "max_ms": 3.3, "rows": 3050}
+{"ts": "2026-12-29T22:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2932, "mean_ms": 2.9, "max_ms": 6.5, "rows": 2932}
+{"ts": "2026-12-29T22:25:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3654, "mean_ms": 1.7, "max_ms": 3.1, "rows": 3654}
+{"ts": "2026-12-29T22:25:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3253, "mean_ms": 3.0, "max_ms": 6.5, "rows": 3253}
+{"ts": "2026-12-29T22:30:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3640, "mean_ms": 1.7, "max_ms": 3.7, "rows": 3640}
+{"ts": "2026-12-29T22:30:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3291, "mean_ms": 3.2, "max_ms": 6.2, "rows": 3291}
+{"ts": "2026-12-29T22:35:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3188, "mean_ms": 2.0, "max_ms": 3.7, "rows": 3188}
+{"ts": "2026-12-29T22:35:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2953, "mean_ms": 3.1, "max_ms": 7.5, "rows": 2953}
+{"ts": "2026-12-29T22:40:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3612, "mean_ms": 1.8, "max_ms": 3.9, "rows": 3612}
+{"ts": "2026-12-29T22:40:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3015, "mean_ms": 2.5, "max_ms": 5.5, "rows": 3015}
+{"ts": "2026-12-29T22:45:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3623, "mean_ms": 2.0, "max_ms": 3.3, "rows": 3623}
+{"ts": "2026-12-29T22:45:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3122, "mean_ms": 3.3, "max_ms": 7.0, "rows": 3122}
+{"ts": "2026-12-29T22:50:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3764, "mean_ms": 2.0, "max_ms": 4.8, "rows": 3764}
+{"ts": "2026-12-29T22:50:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3294, "mean_ms": 2.9, "max_ms": 4.9, "rows": 3294}
+{"ts": "2026-12-29T22:55:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3523, "mean_ms": 2.1, "max_ms": 4.7, "rows": 3523}
+{"ts": "2026-12-29T22:55:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3390, "mean_ms": 2.7, "max_ms": 5.1, "rows": 3390}
+{"ts": "2026-12-29T23:00:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3268, "mean_ms": 2.1, "max_ms": 3.4, "rows": 3268}
+{"ts": "2026-12-29T23:00:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3189, "mean_ms": 2.8, "max_ms": 5.8, "rows": 3189}
+{"ts": "2026-12-29T23:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3575, "mean_ms": 2.0, "max_ms": 3.9, "rows": 3575}
+{"ts": "2026-12-29T23:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3283, "mean_ms": 2.9, "max_ms": 6.6, "rows": 3283}
+{"ts": "2026-12-29T23:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3422, "mean_ms": 2.0, "max_ms": 5.0, "rows": 3422}
+{"ts": "2026-12-29T23:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3169, "mean_ms": 3.1, "max_ms": 7.4, "rows": 3169}
+{"ts": "2026-12-29T23:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3442, "mean_ms": 2.1, "max_ms": 4.0, "rows": 3442}
+{"ts": "2026-12-29T23:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3065, "mean_ms": 3.1, "max_ms": 5.3, "rows": 3065}
+{"ts": "2026-12-29T23:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3603, "mean_ms": 2.4, "max_ms": 4.7, "rows": 3603}
+{"ts": "2026-12-29T23:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2968, "mean_ms": 3.0, "max_ms": 5.7, "rows": 2968}
+{"ts": "2026-12-29T23:25:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3407, "mean_ms": 2.1, "max_ms": 5.3, "rows": 3407}
+{"ts": "2026-12-29T23:25:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3019, "mean_ms": 3.0, "max_ms": 6.3, "rows": 3019}
+{"ts": "2026-12-29T23:30:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3584, "mean_ms": 1.7, "max_ms": 3.9, "rows": 3584}
+{"ts": "2026-12-29T23:30:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3149, "mean_ms": 2.9, "max_ms": 7.0, "rows": 3149}
+{"ts": "2026-12-29T23:35:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3401, "mean_ms": 1.9, "max_ms": 3.1, "rows": 3401}
+{"ts": "2026-12-29T23:35:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3215, "mean_ms": 3.0, "max_ms": 6.3, "rows": 3215}
+{"ts": "2026-12-29T23:40:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3286, "mean_ms": 2.3, "max_ms": 4.1, "rows": 3286}
+{"ts": "2026-12-29T23:40:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2756, "mean_ms": 3.2, "max_ms": 5.2, "rows": 2756}
+{"ts": "2026-12-29T23:45:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3297, "mean_ms": 1.9, "max_ms": 3.2, "rows": 3297}
+{"ts": "2026-12-29T23:45:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2834, "mean_ms": 3.1, "max_ms": 7.1, "rows": 2834}
+{"ts": "2026-12-29T23:50:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3077, "mean_ms": 2.0, "max_ms": 4.5, "rows": 3077}
+{"ts": "2026-12-29T23:50:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3246, "mean_ms": 3.3, "max_ms": 8.2, "rows": 3246}
+{"ts": "2026-12-29T23:55:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3429, "mean_ms": 2.1, "max_ms": 4.8, "rows": 3429}
+{"ts": "2026-12-29T23:55:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3004, "mean_ms": 3.1, "max_ms": 5.2, "rows": 3004}
+{"ts": "2026-12-30T00:00:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3369, "mean_ms": 2.0, "max_ms": 3.8, "rows": 3369}
+{"ts": "2026-12-30T00:00:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2920, "mean_ms": 3.3, "max_ms": 5.8, "rows": 2920}
+{"ts": "2026-12-30T00:05:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3261, "mean_ms": 2.1, "max_ms": 4.1, "rows": 3261}
+{"ts": "2026-12-30T00:05:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 2811, "mean_ms": 3.2, "max_ms": 5.8, "rows": 2811}
+{"ts": "2026-12-30T00:10:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3212, "mean_ms": 1.9, "max_ms": 3.2, "rows": 3212}
+{"ts": "2026-12-30T00:10:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3247, "mean_ms": 3.1, "max_ms": 6.9, "rows": 3247}
+{"ts": "2026-12-30T00:15:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3317, "mean_ms": 2.2, "max_ms": 4.6, "rows": 3317}
+{"ts": "2026-12-30T00:15:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3016, "mean_ms": 2.8, "max_ms": 6.9, "rows": 3016}
+{"ts": "2026-12-30T00:20:00Z", "service": "auth-service", "query_id": "q-01", "query": "SELECT * FROM users WHERE email = ?", "calls": 3397, "mean_ms": 2.1, "max_ms": 4.0, "rows": 3397}
+{"ts": "2026-12-30T00:20:00Z", "service": "auth-service", "query_id": "q-02", "query": "INSERT INTO sessions (id, user_id, expires_at) VALUES (?, ?, ?)", "calls": 3100, "mean_ms": 3.2, "max_ms": 5.5, "rows": 3100}

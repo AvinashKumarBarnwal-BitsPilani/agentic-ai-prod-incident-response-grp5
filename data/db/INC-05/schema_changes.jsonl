@@ -1,0 +1,1 @@
+{"ts": "2026-12-09T09:55:00Z", "service": "orders-service", "migration": "0024_split_invoices", "statements": ["CREATE TABLE invoices (...)"]}
