@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0040",
+    "service": "reporting-service",
+    "version": "2.2.0",
+    "previous_version": "2.1.8",
+    "kind": "code",
+    "deployed_at": "2026-12-22T14:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Nightly archive job"
+  },
+  {
+    "deploy_id": "dep-0031",
+    "service": "reporting-service",
+    "version": "2.1.8",
+    "previous_version": "2.1.7",
+    "kind": "code",
+    "deployed_at": "2026-12-13T13:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Report scheduling UI"
+  },
+  {
+    "deploy_id": "dep-0019",
+    "service": "reporting-service",
+    "version": "2.1.7",
+    "previous_version": "2.1.6",
+    "kind": "code",
+    "deployed_at": "2026-12-06T13:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "PDF export"
+  }
+]

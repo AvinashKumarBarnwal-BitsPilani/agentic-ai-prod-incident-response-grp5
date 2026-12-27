@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0035",
+    "service": "orders-service",
+    "version": "4.3.1",
+    "previous_version": "4.3.0",
+    "kind": "code",
+    "deployed_at": "2026-12-20T09:45:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Retry failed invoice emails"
+  },
+  {
+    "deploy_id": "dep-0024",
+    "service": "orders-service",
+    "version": "4.3.0",
+    "previous_version": "4.2.9",
+    "kind": "code",
+    "deployed_at": "2026-12-09T10:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Split order and invoice tables"
+  },
+  {
+    "deploy_id": "dep-0014",
+    "service": "orders-service",
+    "version": "4.2.9",
+    "previous_version": "4.2.8",
+    "kind": "code",
+    "deployed_at": "2026-12-01T10:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Order export to CSV"
+  }
+]

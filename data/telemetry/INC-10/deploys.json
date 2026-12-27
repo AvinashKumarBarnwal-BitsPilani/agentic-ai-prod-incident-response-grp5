@@ -1,0 +1,32 @@
+[
+  {
+    "deploy_id": "dep-0041",
+    "service": "user-profile-service",
+    "version": "3.4.0",
+    "previous_version": "3.3.6",
+    "kind": "code",
+    "deployed_at": "2026-12-23T10:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "GDPR export"
+  },
+  {
+    "deploy_id": "dep-0022",
+    "service": "user-profile-service",
+    "version": "3.3.6",
+    "previous_version": "3.3.5",
+    "kind": "code",
+    "deployed_at": "2026-12-15T09:15:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Profile search by email"
+  },
+  {
+    "deploy_id": "dep-0020",
+    "service": "user-profile-service",
+    "version": "3.3.5",
+    "previous_version": "3.3.4",
+    "kind": "code",
+    "deployed_at": "2026-12-07T09:00:00Z",
+    "deployed_by": "ci-bot",
+    "change_summary": "Avatar upload limits"
+  }
+]
