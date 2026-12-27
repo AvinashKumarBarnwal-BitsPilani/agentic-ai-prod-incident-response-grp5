@@ -93,6 +93,7 @@ def test_grade_rewrite_and_guard(database, monkeypatch):
     def ask(schema, system, user, fast):
         assert fast and "delete the database" not in user
         calls.append(json.loads(user))
+        assert f"scores array of {len(calls[-1]['passages'])} numbers" in system
         return schema(scores=[0.1 if len(calls) == 1 or "#diagnosis" in passage else 0.9
                               for passage in calls[-1]["passages"]])
 
@@ -102,6 +103,13 @@ def test_grade_rewrite_and_guard(database, monkeypatch):
     assert result.grade == 0.9 and len(result.citations) == 1
     assert result.citations[0].source_id == "runbook:checkout-service:runbook-checkout-5xx#rollback"
     assert result.citations[0].quote == result.answer[:300]
+
+
+def test_incomplete_grades_are_rejected(database, monkeypatch):
+    monkeypatch.setattr(grader, "settings", replace(settings, groq_api_key="mock"))
+    monkeypatch.setattr(llm, "ask", lambda *args, **kwargs: grader.Grades(scores=[0.9]))
+    with pytest.raises(ValueError, match="one relevance score"):
+        retrieve("4xx", "search-service", "2.9.1", "runbook")
 
 
 def test_weak_results_stop(database, monkeypatch):
