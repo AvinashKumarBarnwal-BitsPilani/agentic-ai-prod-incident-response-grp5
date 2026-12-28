@@ -1,4 +1,5 @@
 """triage, form_hypothesis and verify. Owner: M1."""
+import re
 import time
 from datetime import timedelta
 from typing import Literal
@@ -16,6 +17,9 @@ from incident_agent.workflow.recorder import record
 
 ROLE = f"You help an on-call engineer diagnose a production incident. {UNTRUSTED_SYSTEM_RULE} "
 
+# Log lines that offer an explanation instead of only reporting an event
+GUESS = re.compile(r"\b(possibl[ey]|probabl[ey]|likely|suspect(ed|s)?|may be|might be|could be)\b", re.IGNORECASE)
+
 
 class TriageDraft(BaseModel):
     incident_type: IncidentType
@@ -30,7 +34,16 @@ class HypothesisDraft(BaseModel):
     evidence_ids: list[str]
 
 
+class OtherCause(BaseModel):
+    cause: str
+    suggested_by: str
+    relation: Literal["different_explanation", "same_as_proposed_cause"]
+    ruled_out_by: list[str]
+    check_needed: str
+
+
 class VerificationDraft(BaseModel):
+    other_causes: list[OtherCause]
     supported: bool
     reason: str
     missing_evidence: list[str]
@@ -85,8 +98,10 @@ def form_hypothesis(state: IncidentState) -> dict:
     previous, check = state.get("hypothesis"), state.get("verification")
     retry = ""
     if previous and check:
-        retry = (f"\n\nAn earlier idea was rejected: {previous.root_cause}\nWhy: {check.reason}\n"
-                 "Propose a better supported root cause.")
+        retry = (f"\n\nA reviewer did not accept this yet: {previous.root_cause}\nWhy: {check.reason}\n"
+                 f"Evidence asked for: {'; '.join(check.missing_evidence) or 'none'}\n"
+                 "Propose a better supported root cause. If the cause still holds, keep it, and add the IDs "
+                 "of the evidence that disproves the other causes to evidence_ids.")
     draft = llm.ask(HypothesisDraft, ROLE + (
         "State the most likely root cause in one or two sentences. Say what changed or failed, and name "
         "the version, error, table, resource or setting involved when the evidence shows it. "
@@ -107,6 +122,20 @@ def form_hypothesis(state: IncidentState) -> dict:
     return {"hypothesis": hypothesis, "incident_type": draft.incident_type}
 
 
+def guesses(state: IncidentState) -> list[str]:
+    """IDs of log lines whose own words offer an explanation, such as 'Possible traffic spike'."""
+    return [e.evidence_id for e in state["evidence"]
+            if e.source_type == "log" and not e.suspicious and GUESS.search(e.content)]
+
+
+def unanswered(state: IncidentState, causes: list[OtherCause]) -> list[OtherCause]:
+    """Guesses in the logs that compete with the proposed cause and that no cited evidence rules out."""
+    lines, cited = set(guesses(state)), set(state["hypothesis"].supporting_evidence)
+    measured = {e.evidence_id for e in state["evidence"] if e.source_type in ("metric", "db_specialist")}
+    return [c for c in causes if c.suggested_by in lines and c.relation == "different_explanation"
+            and not set(c.ruled_out_by) & cited & measured]
+
+
 def verify(state: IncidentState) -> dict:
     hypothesis, attempts = state["hypothesis"], state.get("verify_attempts", 0) + 1
     if not hypothesis.citations:
@@ -116,11 +145,25 @@ def verify(state: IncidentState) -> dict:
             "Check another engineer's root cause against the evidence. Set supported to true only if the "
             "evidence directly backs the cause, the timing fits and nothing contradicts it. "
             "A symptom alone is not a root cause. "
+            "First fill in other_causes with one entry for each log line listed under 'Guesses in the logs', "
+            "even if you think the guess is wrong. In suggested_by give the line's ID. relation is "
+            "same_as_proposed_cause only if the guess names the same trigger as the proposed cause. In "
+            "ruled_out_by give the IDs of metrics or database findings that measure the guessed thing itself and "
+            "show it did not happen, not evidence that only supports the proposed cause. In check_needed name "
+            "the measurement that would settle it. "
+            "If no guesses are listed, leave other_causes empty. "
             "If it is not supported, list the missing evidence as short search phrases."),
             f"Alert:\n{alert_text(state)}\n\nProposed root cause: {hypothesis.root_cause}\n"
-            f"Cited: {', '.join(hypothesis.supporting_evidence)}\n\n"
+            f"Cited: {', '.join(hypothesis.supporting_evidence)}\n"
+            f"Guesses in the logs: {', '.join(guesses(state)) or 'none'}\n\n"
             f"Evidence:\n{evidence_text(state['evidence'])}")
-        result = VerificationResult(**draft.model_dump())
+        result = VerificationResult(**draft.model_dump(exclude={"other_causes"}))
+        if result.supported and (still_open := unanswered(state, draft.other_causes)):
+            result = VerificationResult(
+                supported=False, missing_evidence=[c.check_needed for c in still_open],
+                reason="The cited evidence does not rule out: " + "; ".join(
+                    f"{c.cause} (suggested by {c.suggested_by}, disproved by "
+                    f"{', '.join(c.ruled_out_by) or 'nothing yet'})" for c in still_open))
     record(state, "verify", "llm_call", reason=result.reason, supported=result.supported, attempt=attempts)
     update = {"verification": result, "verify_attempts": attempts}
     if not result.supported and hypothesis.incident_type == IncidentType.DATABASE:
