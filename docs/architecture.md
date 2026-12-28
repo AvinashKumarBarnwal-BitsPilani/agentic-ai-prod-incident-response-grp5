@@ -115,6 +115,8 @@ If a rejected hypothesis points to the database, the next attempt switches to th
 
 **Bounded retry loop.** `verify` adds 1 to `verify_attempts` each time it runs. If the hypothesis is not supported, the workflow gathers more evidence and tries again. After the third failed check it stops with the status `not_confident` and reports the evidence it has. The limit is a counter in code, so the LLM cannot extend it. The loop also ends early once the run has used its time budget (`RUN_TIMEOUT_S`).
 
+**Guesses in the logs.** Some log lines offer an explanation, such as "Possible traffic spike" in INC-08. Code finds these lines by their wording ("possible", "probably", "suspected" and similar). `verify` asks the LLM whether each guess competes with the proposed cause and which measurements disprove it. If the hypothesis does not cite one of those measurements, code sends it back round the loop, even if the LLM supports the cause.
+
 **Human approval.** The graph pauses with a LangGraph `interrupt()` and resumes when a person approves or rejects the fix. The approver's name is recorded and checked against the service's approvers in `ownership.yaml`. A rejection skips `execute`.
 
 ### How a run can end
