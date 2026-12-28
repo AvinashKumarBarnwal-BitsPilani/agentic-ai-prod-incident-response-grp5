@@ -30,6 +30,15 @@ def test_wrong_answers():
     assert not score({}, TRUTH, 5)["correct"]
 
 
+def test_any_one_alternative_keyword_is_enough():
+    truth = {**TRUTH, "root_cause_keywords": [["query", "statement", "INSERT"], "lock"]}
+    job = "Batch job archive_reports ran INSERT INTO report_archive SELECT * FROM report_runs, holding locks"
+    assert score(state(cause=job), truth, 5)["correct"]
+    symptom = score(state(cause="Lock contention in reporting-service"), truth, 5)
+    assert not symptom["correct"] and symptom["missing_keywords"] == ["query / statement / INSERT"]
+    assert not score(state(cause="A slow query"), truth, 5)["correct"]
+
+
 def test_summary_reports_a_missed_target(monkeypatch):
     monkeypatch.setattr("eval.run_eval.stubs", ())
     text = summary([{**score({}, TRUTH, 200), "error": "boom"}])

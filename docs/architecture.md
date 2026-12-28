@@ -213,7 +213,7 @@ Prompts tell the LLM to treat evidence as data, but safety does not depend on th
 | Correct root cause with valid citations | At least 8 of 10 |
 | Time per incident | Under 180 seconds |
 
-A cause counts as correct when the agent confirmed it, it matches `ground_truth.yaml`, and all its citations are valid. Matching uses keywords, or an LLM judge with `--judge`. The report shows both counts. Results are written to `eval/results/`.
+A cause counts as correct when the agent confirmed it, it matches `ground_truth.yaml`, and all its citations are valid. Matching uses keywords, where a nested list means any one of its words is enough, or an LLM judge with `--judge`. The report shows both counts. Results are written to `eval/results/`.
 
 ## 9. Build status
 
