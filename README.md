@@ -62,6 +62,7 @@ src/incident_agent/
   a2a/            DB specialist agent
   guardrails/
   audit/
+  ui/             browser UI (Gradio)
 eval/             evaluation harness & results
 tests/            unit + security tests
 docs/             architecture, demo, viva notes
@@ -164,6 +165,18 @@ python -m pytest tests/unit/test_mcp_client.py tests/unit/test_db_specialist.py 
 ```
 
 To regenerate the seeded data after changing a scenario, run `python scripts/generate_telemetry.py` and then `python scripts/generate_db.py`.
+
+## Browser UI
+
+**Avinash (2025paml613)** added a browser front end to the same workflow. Pick an incident, watch each step as it runs, and approve or reject the fix with a button. Then read the report, evidence, postmortem, audit log and evaluation results. A full test run from start to end, with screenshots, is in [docs/ui.md](docs/ui.md).
+
+With `USE_STUBS=guardrails,audit` set as in [Run M3](#run-m3), and the DB Specialist Agent running:
+
+```sh
+python -m incident_agent.ui                         # then open http://127.0.0.1:7860
+python -m incident_agent.ui --approval-timeout 30   # reject the fix if nobody answers in 30 s (default 600)
+python -m pytest tests/unit/test_ui_session.py tests/unit/test_ui_views.py tests/unit/test_ui_app.py -q   # no API key needed
+```
 
 ## Contributing
 

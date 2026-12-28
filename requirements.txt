@@ -16,5 +16,7 @@ mcp
 a2a-sdk
 httpx
 uvicorn
+# UI (browser front end: python -m incident_agent.ui)
+gradio>=6
 # Tests
 pytest
