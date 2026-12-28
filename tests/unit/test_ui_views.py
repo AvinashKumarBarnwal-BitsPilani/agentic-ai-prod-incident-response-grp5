@@ -201,6 +201,17 @@ def test_why_a_run_did_not_resolve():
         == "Mallory is not a listed approver"
     assert views.why({"status": "rejected", "approval": Approval(approved=False, approved_by="Priya Sharma")}) \
         == "Rejected by Priya Sharma"
+    assert views.why({"status": "rejected", "approval": Approval(approved=False, approved_by=None,
+                                                                 comment="No answer within 600 seconds")}) \
+        == "No answer within 600 seconds"
+    assert views.describe({"event": "approval", "decision": "block", "actor": "unknown"}) == "Rejected (no one answered)"
+    assert views.describe({"event": "a2a_call", "decision": "allow", "reason": "Allowed"}) \
+        == "Asked the DB Specialist Agent (A2A)"
+    assert views.describe({"event": "a2a_call", "decision": "n/a", "reason": "DB specialist failed: ConnectError"}) \
+        == "DB Specialist Agent did not answer; carried on without it"
+
+    assert views.describe({"event": "approval", "decision": "block", "actor": "Priya Sharma"}) \
+        == "Rejected by Priya Sharma"
     assert views.why({"status": "blocked", "approval": Approval(approved=True, approved_by="Priya Sharma"),
                       "execution": ExecutionResult(action="rollback", status="blocked",
                                                    detail="2.4.0 is not a known version")}) \
@@ -210,3 +221,11 @@ def test_why_a_run_did_not_resolve():
     assert views.why({"status": "blocked", "final_report": "The alert was blocked by the input check: unknown "
                                                            "service\nmore"}) \
         == "The alert was blocked by the input check: unknown service"
+
+def test_summary_notes_a_db_specialist_that_did_not_answer():
+    state = {"status": "resolved", "run_id": "r1"}
+    asked = {"event": "a2a_call", "decision": "allow", "reason": "Allowed"}
+    failed = {"event": "a2a_call", "decision": "n/a", "reason": "DB specialist failed: AgentCardResolutionError"}
+    assert "Note" not in views.result_summary(state, entries=[asked])
+    assert "Note" not in views.result_summary(state)
+    assert "**Note:** the DB Specialist Agent did not answer" in views.result_summary(state, entries=[asked, failed])

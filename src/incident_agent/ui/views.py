@@ -122,6 +122,8 @@ def describe(entry: dict) -> str:
             return "Rollback requested"
         return f"Called {tool}" if tool else "Tool call"
     if event == "a2a_call":
+        if _a2a_failed(entry):                         # the run carries on without its findings
+            return "DB Specialist Agent did not answer; carried on without it"
         return "Asked the DB Specialist Agent (A2A)"
     if event == "retrieval":
         if decision == "sanitized":
@@ -134,7 +136,10 @@ def describe(entry: dict) -> str:
                 "draft_postmortem": "LLM drafted the postmortem"}.get(entry.get("node"), "LLM call")
     if event == "approval":
         verb = "Approved" if decision == "allow" else "Rejected"
-        return f"{verb} by {entry.get('actor') or 'unknown'}"
+        actor = entry.get("actor")
+        if not actor or actor == "unknown":
+            return f"{verb} (no one answered)" if verb == "Rejected" else verb
+        return f"{verb} by {actor}"
     if event == "execution":
         return "Fix carried out" if decision == "allow" else ("Handed over to a person" if decision == "n/a"
                                                              else "Fix not carried out")
@@ -205,9 +210,12 @@ def why(state: dict | None) -> str:
     if status == "not_confident":
         return _get(state.get("verification"), "reason", "") or ""
     if approval is not None and not _get(approval, "approved"):
-        who = _get(approval, "approved_by") or "an unnamed person"
+        name = _get(approval, "approved_by")
+        who = name or "an unnamed person"
         comment = _get(approval, "comment")
         if status == "rejected":
+            if not name and comment:       # nobody answered in time: the comment says so
+                return comment
             return f"Rejected by {who}" + (f": {comment}" if comment else "")
         return comment or f"The approval by {who} was not accepted"
     if execution is not None and _get(execution, "status") in ("blocked", "failed"):
@@ -217,7 +225,18 @@ def why(state: dict | None) -> str:
     return ""
 
 
-def result_summary(state: dict | None, error: str | None = None) -> str:
+def _a2a_failed(entry: dict) -> bool:
+    return entry.get("event") == "a2a_call" and "failed" in (entry.get("reason") or "")
+
+
+def notes(entries: list[dict] | None) -> list[str]:
+    """Things that went wrong on the way but did not stop the run, from the audit log."""
+    if any(_a2a_failed(e) for e in entries or []):
+        return ["the DB Specialist Agent did not answer, so the diagnosis used logs, metrics and runbooks only"]
+    return []
+
+
+def result_summary(state: dict | None, error: str | None = None, entries: list[dict] | None = None) -> str:
     if error:
         return f"### ❌ The run failed\n\n`{_cell(error)}`\n\nThe timeline shows how far it got."
     if not state:
@@ -227,6 +246,7 @@ def result_summary(state: dict | None, error: str | None = None) -> str:
     reason = why(state)
     if reason:
         lines.append(f"**Why:** {_cell(reason)}")
+    lines += [f"**Note:** {_cell(note)}" for note in notes(entries)]
     execution = state.get("execution")
     if execution:
         lines.append(f"**Execution:** {_get(execution, 'status')}. {_cell(_get(execution, 'detail'))}")

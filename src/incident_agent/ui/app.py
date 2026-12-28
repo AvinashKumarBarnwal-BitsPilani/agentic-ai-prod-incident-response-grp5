@@ -112,7 +112,7 @@ class Controller:
             return (message, progress, timeline, panel, card, names, *[gr.skip()] * 8)
         state = update.state
         return (message, progress, timeline, gr.update(visible=False), card, names,
-                views.result_summary(state, update.error), views.report(state), views.evidence_rows(state),
+                views.result_summary(state, update.error, entries), views.report(state), views.evidence_rows(state),
                 views.postmortem(state), views.audit_rows(entries),
                 f"Audit log file: `{views.audit_path(state, self.audit_dir)}`" if state else "",
                 gr.update(interactive=True), gr.update(active=False))
@@ -150,7 +150,7 @@ class Controller:
             message = self._message(finished)
         status = (state or {}).get("status")
         done = finished and started
-        results = [views.result_summary(state, error), views.report(state), views.evidence_rows(state),
+        results = [views.result_summary(state, error, entries), views.report(state), views.evidence_rows(state),
                    views.postmortem(state), views.audit_rows(entries),
                    f"Audit log file: `{views.audit_path(state, self.audit_dir)}`" if state else ""] \
             if done else ["", "", [], "", [], ""]

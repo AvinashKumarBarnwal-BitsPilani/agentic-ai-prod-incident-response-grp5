@@ -54,9 +54,9 @@ def fake_workflow(audit_dir, fail=None):
     return run, seen
 
 
-def controller(tmp_path, fail=None):
+def controller(tmp_path, fail=None, approval_timeout_s=600):
     run, seen = fake_workflow(tmp_path, fail)
-    return Controller(RunSession(run, tmp_path)), seen
+    return Controller(RunSession(run, tmp_path, approval_timeout_s)), seen
 
 
 def tick_until(c, check, timeout=5):
@@ -154,6 +154,17 @@ def test_reject_flow(tmp_path):
     done = tick_until(c, finished)
     assert seen["answer"]["approved"] is False
     assert "Rejected" in done[SUMMARY] and "**Why:** Rejected by Priya Sharma: not now" in done[SUMMARY]
+
+
+def test_no_answer_in_time_rejects_and_hides_the_panel(tmp_path):
+    c, seen = controller(tmp_path, approval_timeout_s=0.3)
+    c.run(ALERT)
+    tick_until(c, waiting)
+    done = tick_until(c, finished)
+    assert seen["answer"] == {"approved": False, "approved_by": None, "comment": "No answer within 0.3 seconds"}
+    assert "Rejected" in done[SUMMARY] and "**Why:** No answer within 0.3 seconds" in done[SUMMARY]
+    assert c.snapshot()[PANEL]["visible"] is False
+    assert c.approve("Priya Sharma", "")[0].startswith("Nothing is waiting")    # a late click is refused
 
 
 def test_only_one_run_at_a_time(tmp_path):
