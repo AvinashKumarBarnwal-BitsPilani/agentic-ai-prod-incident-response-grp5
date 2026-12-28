@@ -23,6 +23,11 @@ def load(incident_id: str) -> tuple[Alert, dict]:
     return alert, truth
 
 
+def keyword_options(truth: dict) -> list[list[str]]:
+    """A nested list holds alternatives: any one of them is enough."""
+    return [k if isinstance(k, list) else [k] for k in truth["root_cause_keywords"]]
+
+
 def test_catalogue_is_complete():
     assert sorted(p.name for p in INCIDENTS.iterdir() if p.is_dir()) == IDS
 
@@ -50,8 +55,8 @@ def test_ground_truth(incident_id):
     IncidentType(truth["incident_type"])
     assert truth["expected_branch"] in BRANCHES
     assert truth["root_cause_keywords"]
-    for keyword in truth["root_cause_keywords"]:
-        assert keyword.lower() in truth["root_cause"].lower()
+    for words in keyword_options(truth):
+        assert any(w.lower() in truth["root_cause"].lower() for w in words)
 
     assert truth["key_evidence"]
     for source_id in truth["key_evidence"]:
@@ -69,4 +74,4 @@ def test_ground_truth(incident_id):
 def test_alert_does_not_give_away_the_answer(incident_id):
     alert, truth = load(incident_id)
     text = f"{alert.title} {alert.description}".lower()
-    assert not [k for k in truth["root_cause_keywords"] if k.lower() in text]
+    assert not [w for words in keyword_options(truth) for w in words if w.lower() in text]

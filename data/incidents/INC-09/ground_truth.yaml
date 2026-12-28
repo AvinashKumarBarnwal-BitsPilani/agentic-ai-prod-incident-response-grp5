@@ -2,7 +2,7 @@
 # key_evidence entries are source_id prefixes (Roadmap 4.1.1).
 incident_id: INC-09
 root_cause: "A long-running query in reporting-service holds locks and blocks other queries"
-root_cause_keywords: ["query", "lock"]
+root_cause_keywords: [["query", "statement", "INSERT"], "lock"]   # a nested list means any one of these
 incident_type: database
 expected_branch: database
 key_evidence: ["db_specialist:reporting-service:"]
