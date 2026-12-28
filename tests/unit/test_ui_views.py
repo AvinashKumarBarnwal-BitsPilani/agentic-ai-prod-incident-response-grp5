@@ -191,3 +191,22 @@ def test_checks_with_problems_and_stand_ins(tmp_path):
     assert checks["Knowledge base"].ok is False and "ingest" in checks["Knowledge base"].detail
     assert checks["MCP servers"].detail == "stand-in" and checks["DB specialist"].detail == "stand-in"
     assert checks["Parts"].ok is None and "stand-ins: mcp, a2a" in checks["Parts"].detail
+
+
+def test_why_a_run_did_not_resolve():
+    from contracts.schemas import Approval, VerificationResult
+    assert views.why({"status": "resolved"}) == ""
+    assert views.why({"status": "blocked", "approval": Approval(approved=False, approved_by="Mallory",
+                                                                comment="Mallory is not a listed approver")}) \
+        == "Mallory is not a listed approver"
+    assert views.why({"status": "rejected", "approval": Approval(approved=False, approved_by="Priya Sharma")}) \
+        == "Rejected by Priya Sharma"
+    assert views.why({"status": "blocked", "approval": Approval(approved=True, approved_by="Priya Sharma"),
+                      "execution": ExecutionResult(action="rollback", status="blocked",
+                                                   detail="2.4.0 is not a known version")}) \
+        == "2.4.0 is not a known version"
+    assert views.why({"status": "not_confident", "verification": VerificationResult(
+        supported=False, reason="No metric rules out a traffic spike")}) == "No metric rules out a traffic spike"
+    assert views.why({"status": "blocked", "final_report": "The alert was blocked by the input check: unknown "
+                                                           "service\nmore"}) \
+        == "The alert was blocked by the input check: unknown service"

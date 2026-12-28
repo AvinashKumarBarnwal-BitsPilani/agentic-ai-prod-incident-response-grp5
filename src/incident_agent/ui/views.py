@@ -198,6 +198,25 @@ def approvers(request: dict | None) -> list[str]:
 
 # ---------------------------------------------------------------- results
 
+def why(state: dict | None) -> str:
+    """The reason a run did not resolve, from the state the workflow returned."""
+    state = state or {}
+    status, approval, execution = state.get("status"), state.get("approval"), state.get("execution")
+    if status == "not_confident":
+        return _get(state.get("verification"), "reason", "") or ""
+    if approval is not None and not _get(approval, "approved"):
+        who = _get(approval, "approved_by") or "an unnamed person"
+        comment = _get(approval, "comment")
+        if status == "rejected":
+            return f"Rejected by {who}" + (f": {comment}" if comment else "")
+        return comment or f"The approval by {who} was not accepted"
+    if execution is not None and _get(execution, "status") in ("blocked", "failed"):
+        return _get(execution, "detail", "") or ""
+    if status == "blocked":            # the alert or the report was stopped: the report says by what
+        return (state.get("final_report") or "").strip().splitlines()[0] if state.get("final_report") else ""
+    return ""
+
+
 def result_summary(state: dict | None, error: str | None = None) -> str:
     if error:
         return f"### ❌ The run failed\n\n`{_cell(error)}`\n\nThe timeline shows how far it got."
@@ -205,6 +224,9 @@ def result_summary(state: dict | None, error: str | None = None) -> str:
         return ""
     status = state.get("status", "")
     lines = [f"### {STATUS_TEXT.get(status, status)}"]
+    reason = why(state)
+    if reason:
+        lines.append(f"**Why:** {_cell(reason)}")
     execution = state.get("execution")
     if execution:
         lines.append(f"**Execution:** {_get(execution, 'status')}. {_cell(_get(execution, 'detail'))}")

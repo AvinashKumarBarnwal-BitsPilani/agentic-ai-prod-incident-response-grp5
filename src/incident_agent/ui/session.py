@@ -68,6 +68,10 @@ class RunSession:
     # ---------------------------------------------------------------- control
 
     @property
+    def audit_dir(self) -> Path:
+        return self._audit_dir
+
+    @property
     def running(self) -> bool:
         return self._thread is not None and self._thread.is_alive()
 

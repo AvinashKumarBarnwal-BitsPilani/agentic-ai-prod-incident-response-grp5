@@ -8,8 +8,10 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=7860)
     args = parser.parse_args()
 
-    from incident_agent.ui.app import build_app     # Gradio is slow to import; keep --help fast
-    build_app().launch(server_name=args.host, server_port=args.port)
+    import gradio as gr                              # slow to import; keep --help fast
+
+    from incident_agent.ui.app import CSS, build_app
+    build_app().launch(server_name=args.host, server_port=args.port, theme=gr.themes.Soft(), css=CSS)
 
 
 if __name__ == "__main__":
