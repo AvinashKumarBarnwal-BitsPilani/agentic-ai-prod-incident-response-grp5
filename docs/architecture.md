@@ -235,7 +235,7 @@ A cause counts as correct when the agent confirmed it, it matches `ground_truth.
 | Workflow and CLI | M1 | Done on stand-ins. Integration with the real parts is due 30 Dec |
 | Agentic RAG and knowledge base | M2 | Not started, due 29 Dec |
 | MCP servers, A2A agent and telemetry | M3 | Done, 27 Dec. Real MCP + A2A eval: 9 of 10. See [mcp_a2a.md](mcp_a2a.md) |
-| Guardrails and audit log | M4 | Not started, due 30 Dec |
+| Guardrails and audit log | M4 | Built 30 Dec, see [guardrails.md](guardrails.md) |
 | Evaluation | M1 | Harness done. The real run needs the parts above, due 31 Dec |
 
 ## Related documents

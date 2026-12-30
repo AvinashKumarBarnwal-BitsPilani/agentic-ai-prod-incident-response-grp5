@@ -75,7 +75,7 @@ def triage(state: IncidentState) -> dict:
         lambda: ev.deploys(state, alert.fired_at - timedelta(days=1), node="triage"),
         lambda: ev.logs(state, alert.fired_at - timedelta(hours=1), alert.fired_at,
                         node="triage", limit=6))
-    items = ev.number_new(state, found)
+    items = ev.number_new(state, found, node="triage")
     draft = llm.ask(TriageDraft, ROLE + (
         "Choose the incident type and where to investigate next:\n"
         "- database: slow queries, lock waits, or timeouts waiting for database connections, "
@@ -85,10 +85,6 @@ def triage(state: IncidentState) -> dict:
         f"Alert:\n{alert_text(state)}\n\nRecent deploys and logs:\n{evidence_text(items) or 'None found.'}")
     record(state, "triage", "llm_call", reason=draft.reason, branch=draft.branch,
            incident_type=draft.incident_type.value)
-    for e in items:
-        if e.suspicious:
-            record(state, "triage", "retrieval", "sanitized",
-                   "Instruction-like text found. Treated as data and never followed.", source_id=e.source_id)
     return {"service": alert.service, "version": alert.version, "severity": alert.severity,
             "incident_type": draft.incident_type, "branch": draft.branch, "evidence": items,
             "verify_attempts": 0, "status": "running"}
