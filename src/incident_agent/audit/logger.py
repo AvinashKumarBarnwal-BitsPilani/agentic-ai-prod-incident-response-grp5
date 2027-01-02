@@ -1,6 +1,6 @@
 """Append-only audit log: one JSON line per AuditEntry in <AUDIT_DIR>/<run_id>.jsonl. Owner: M4.
 
-Every line is masked with mask_secrets() before it is written. Lines are hash-chained:
+Every value is masked with mask_secrets() before it is written. Lines are hash-chained:
 each carries the SHA-256 of the previous line, so an edited or deleted line breaks the chain
 (verify() finds it).
 """
@@ -12,7 +12,7 @@ from pathlib import Path
 
 from contracts.audit import AuditEntry
 from incident_agent.config import settings
-from incident_agent.guardrails.secrets import mask_secrets
+from incident_agent.guardrails.secrets import MASK, mask_secrets
 
 GENESIS = "0" * 64
 _lock = threading.Lock()
@@ -38,15 +38,32 @@ def _digest(prev: str, body: str) -> str:
     return hashlib.sha256((prev + body).encode("utf-8")).hexdigest()
 
 
+def _masked(value):
+    """Mask each value on its own, so that masking can never break the JSON around it."""
+    if isinstance(value, str):
+        return mask_secrets(value)
+    if isinstance(value, list):
+        return [_masked(v) for v in value]
+    if isinstance(value, dict):
+        return {mask_secrets(k): MASK if _is_secret(k, v) else _masked(v) for k, v in value.items()}
+    return value
+
+
+def _is_secret(key: str, value) -> bool:
+    """A plain value under a credential name, such as {"password": "abc"}."""
+    return (value not in (None, "") and not isinstance(value, (dict, list))
+            and mask_secrets(f"{key}=x") == f"{key}={MASK}")
+
+
 def log(entry: AuditEntry) -> None:
     """Append one masked, hash-chained line. Never rewrites earlier lines."""
     path = path_for(entry.run_id)
-    body = mask_secrets(entry.model_dump_json())
+    body = _masked(entry.model_dump(mode="json"))
     with _lock:
         path.parent.mkdir(parents=True, exist_ok=True)
         key = str(path.resolve())
         prev = _last_hash.get(key) or _tail_hash(path)
-        record = {**json.loads(body), "prev_hash": prev}
+        record = {**body, "prev_hash": prev}
         record["hash"] = _digest(prev, json.dumps(record, sort_keys=True))
         with open(path, "a", encoding="utf-8") as file:
             file.write(json.dumps(record, sort_keys=True) + "\n")

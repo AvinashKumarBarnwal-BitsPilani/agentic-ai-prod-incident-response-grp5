@@ -46,3 +46,20 @@ def test_chain_continues_after_a_restart(folder):
     logger._last_hash.clear()          # a new process reads the last hash from the file
     logger.log(entry(1))
     assert logger.verify("run-1")[0]
+
+
+@pytest.mark.parametrize("detail", [
+    {"query": 'password="abc-123"'}, {"password": "abc-123"}, {"args": {"db_password": "abc-123"}},
+    {"body": '{"token": "abc-123"}'}, {"items": ["token=abc-123"]}])
+def test_secrets_in_any_shape_are_masked(folder, detail):
+    logger.log(entry(0, **detail))
+    line = (folder / "run-1.jsonl").read_text()
+    assert "abc-123" not in line and "****" in line
+    assert logger.verify("run-1")[0]
+
+
+@pytest.mark.parametrize("text", ["token=", "password: ", "secret='", "-----BEGIN PRIVATE KEY-----"])
+def test_text_that_ends_in_a_key_name_does_not_break_the_log(folder, text):
+    logger.log(entry(0, first=text, second="kept"))
+    saved = json.loads((folder / "run-1.jsonl").read_text())["detail"]
+    assert saved == {"first": text, "second": "kept"}

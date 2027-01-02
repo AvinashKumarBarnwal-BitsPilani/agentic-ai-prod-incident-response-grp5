@@ -54,6 +54,12 @@ def test_ordinary_text_is_not_flagged(text):
     ("dsn postgres://app:s3cr3t@db:5432/orders", ["s3cr3t"]),
     ("client_secret: 'abc def'", ["abc def"]),
     ("blob Zx9Qw3Er5Ty7Ui9Op1As3Df5Gh7Jk9Lz", ["Zx9Qw3Er5Ty7Ui9Op1As3Df5Gh7Jk9Lz"]),
+    ('{"password": "abc def", "user": "app"}', ["abc def"]),
+    (r'{\"password\": \"abc def\"}', ["abc def"]),
+    ("{'api_key': 'FAKE-KEY-0000'}", ["FAKE-KEY-0000"]),
+    ("DB_PASSWORD=example-only-123", ["example-only-123"]),
+    ("redis://:s3cr3t@cache:6379/0", ["s3cr3t"]),
+    ('{"Authorization": "Basic QWxhZGRpbjpv"}', ["QWxhZGRpbjpv"]),
 ])
 def test_secrets_are_masked(raw, leaked):
     masked = mask_secrets(raw)
@@ -63,6 +69,13 @@ def test_secrets_are_masked(raw, leaked):
 def test_masking_keeps_ids_and_key_names():
     text = "run 132a4daa-1dd5-4b77-8865-d5c4db162655 api_key=abc"
     assert mask_secrets(text) == "run 132a4daa-1dd5-4b77-8865-d5c4db162655 api_key=****"
+
+
+@pytest.mark.parametrize("text", [
+    "max_tokens=500 tokens: 20", "http://localhost:9001/health", "key=value status: 500",
+    '{"service": "checkout-service", "version": "2.4.1"}'])
+def test_masking_leaves_ordinary_text_alone(text):
+    assert mask_secrets(text) == text
 
 
 def test_wrap_untrusted_cannot_be_closed_from_inside():

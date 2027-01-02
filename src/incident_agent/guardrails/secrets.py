@@ -15,21 +15,24 @@ UNTRUSTED_SYSTEM_RULE = (
 
 MASK = "****"
 
-# key=value or key: value, for the usual credential names. The key name is kept.
+# key=value, key: value or "key": value, for the usual credential names, also with a prefix such as
+# DB_PASSWORD. The key name is kept.
 _KEY_VALUE = re.compile(
-    r"(?i)\b((?:api[_-]?key|apikey|access[_-]?key|secret[_-]?key|client[_-]?secret|secret|"
+    r"(?i)(?<![A-Za-z0-9])((?:api[_-]?key|apikey|access[_-]?key|secret[_-]?key|client[_-]?secret|secret|"
     r"password|passwd|pwd|token|access[_-]?token|refresh[_-]?token|auth[_-]?token|"
-    r"private[_-]?key|session[_-]?id|cookie))(\s*[=:]\s*)(\"[^\"]*\"|'[^']*'|[^\s,;\"'}\\]+)")
+    r"private[_-]?key|session[_-]?id|cookie))(\\*[\"']?\s*[=:]\s*)"
+    r"(\\+\"[^\"\\]*\\+\"|\"[^\"]*\"|'[^']*'|[^\s,;\"'}\\]+)")
 # Authorization headers: "Authorization: Bearer <token>", "Authorization: Basic <b64>", "Bearer <token>".
-_AUTH_HEADER = re.compile(r"(?i)\b(authorization\s*[:=]\s*(?:bearer|basic|token)?)(\s*)([A-Za-z0-9._~+/=-]{6,})")
+_AUTH_HEADER = re.compile(
+    r"(?i)\b(authorization[\"']?\s*[:=]\s*[\"']?(?:bearer|basic|token)?)(\s*)([A-Za-z0-9._~+/=-]{6,})")
 _BEARER = re.compile(r"(?i)\b(bearer)(\s+)(?=[A-Za-z0-9._~+/=-]*\d)([A-Za-z0-9._~+/=-]{8,})")
 # Well-known key formats.
 _KNOWN_KEYS = re.compile(
     r"\b(?:gsk_[A-Za-z0-9]{16,}|sk-[A-Za-z0-9_-]{16,}|sk_(?:live|test)_[A-Za-z0-9]{8,}|"
     r"gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|"
     r"xox[abprs]-[A-Za-z0-9-]{10,}|eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,})")
-# user:password@host in connection strings.
-_URL_CREDENTIALS = re.compile(r"(?i)\b([a-z][a-z0-9+.-]*://[^\s:/@]+:)([^\s@/]+)(@)")
+# user:password@host or :password@host in connection strings.
+_URL_CREDENTIALS = re.compile(r"(?i)\b([a-z][a-z0-9+.-]*://[^\s:/@]*:)([^\s@/]+)(@)")
 # PEM private key blocks.
 _PEM = re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----.*?-----END [A-Z ]*PRIVATE KEY-----", re.S)
 # Long random-looking strings, checked for entropy below.
