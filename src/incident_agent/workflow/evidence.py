@@ -13,6 +13,7 @@ from contracts.rag import DocType
 from contracts.schemas import Evidence
 from contracts.state import IncidentState
 from incident_agent import components
+from incident_agent.guardrails.secrets import NEUTRALISED_NOTE
 from incident_agent.workflow.recorder import allowed, read_tool, record
 
 NODE = "gather_evidence"
@@ -39,8 +40,11 @@ def item(source_type: str, source_id: str, content: str, timestamp: str | None =
                     suspicious=components.detect_injection(content))
 
 
-def number_new(state: IncidentState, found: Iterable[Evidence]) -> list[Evidence]:
-    """Drop items that are already in the state, then number the rest."""
+def number_new(state: IncidentState, found: Iterable[Evidence], node: str = NODE) -> list[Evidence]:
+    """Drop items that are already in the state, then number the rest.
+
+    Every new item that held instruction-like text gets an audit entry (M4): flagged items
+    (suspicious) and documents that the retrieval guardrail cleaned."""
     seen = {e.source_id for e in state.get("evidence", [])}
     count, new = len(seen), []
     for evidence in found:
@@ -49,6 +53,14 @@ def number_new(state: IncidentState, found: Iterable[Evidence]) -> list[Evidence
         seen.add(evidence.source_id)
         count += 1
         new.append(evidence.model_copy(update={"evidence_id": f"ev-{count:03d}"}))
+    for e in new:
+        if e.suspicious:
+            record(state, node, "retrieval", "sanitized",
+                   "Instruction-like text found. Treated as data and never followed.", source_id=e.source_id)
+        elif NEUTRALISED_NOTE in e.content:
+            record(state, node, "retrieval", "sanitized",
+                   "Instruction-like text removed from a document by the retrieval guardrail.",
+                   source_id=e.source_id)
     return new
 
 

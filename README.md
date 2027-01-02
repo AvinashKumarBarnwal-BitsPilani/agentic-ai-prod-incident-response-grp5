@@ -186,3 +186,24 @@ python -m pytest tests/unit/test_ui_session.py tests/unit/test_ui_views.py tests
 - `tests/security/` (including the prompt-injection test) must pass before merging.
 
 Full details: [Roadmap §10: Git workflow & peer review](Production_Incident_Response_Roadmap.md#10-git-workflow--peer-review).
+
+## M4 contribution — Guardrails, security and audit log
+
+**Kartik (2025paml541)** built the [guardrails](src/incident_agent/guardrails/), the
+[audit log](src/incident_agent/audit/) and the [security test suite](tests/security/).
+[docs/guardrails.md](docs/guardrails.md) explains each checkpoint with examples.
+
+- `check_input()`, `check_retrieval()`, `check_tool_call()` and `check_output()` are plain Python
+  rules, not LLM calls. Rollback needs a named, listed approver and a version from the deploy history.
+- `wrap_untrusted()`, `mask_secrets()` and `detect_injection()` keep log and document text as data,
+  hide credentials and flag instruction-like text.
+- The audit log is append-only JSONL, masked and hash-chained (`audit.verify(run_id)`).
+
+### Run M4
+
+```sh
+python -m pytest tests/unit/test_guardrails.py tests/unit/test_audit.py tests/security -q
+```
+
+To use the real guardrails and audit log in the workflow, remove `guardrails,audit` from
+`USE_STUBS` in `.env` (for example `USE_STUBS=rag`, or leave it empty to use every real part).
