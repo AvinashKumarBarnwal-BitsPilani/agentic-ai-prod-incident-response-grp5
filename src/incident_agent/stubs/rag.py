@@ -7,12 +7,14 @@ from incident_agent.stubs.data import fixtures
 APPROVERS = ["Priya Sharma", "Rahul Verma"]
 
 
+# True if the document fits this version
 def _version_matches(versions: list[str], version: str | None) -> bool:
     if version is None or "*" in versions or version in versions:
         return True
     return f"{version.rsplit('.', 1)[0]}.x" in versions
 
 
+# Return the made-up documents for the service
 def retrieve(query, service, version=None, source_hint=None, k=5) -> RAGResult:
     chunks = [
         RetrievedChunk(source_id=f"{d['doc_type']}:{service}:{d['doc_id']}#{d['section']}",
@@ -32,6 +34,7 @@ def retrieve(query, service, version=None, source_hint=None, k=5) -> RAGResult:
         original_query=query, grade=max((c.score for c in chunks), default=0.0))
 
 
+# Return the same made-up owner for every known service
 def get_owner(service: str) -> ServiceOwner:
     if service not in fixtures():
         raise KeyError(service)

@@ -12,6 +12,7 @@ from incident_agent.workflow.nodes.diagnose import ROLE, alert_text, cite, evide
 from incident_agent.workflow.recorder import read_tool, record
 
 
+# The reply format for the LLM's fix
 class FixDraft(BaseModel):
     action: Literal["rollback", "manual_runbook", "none"]
     to_version: Optional[str]
@@ -21,6 +22,7 @@ class FixDraft(BaseModel):
     evidence_ids: list[str]
 
 
+# The reply format for the LLM's postmortem
 class PostmortemDraft(BaseModel):
     summary: str
     impact: str
@@ -28,6 +30,7 @@ class PostmortemDraft(BaseModel):
     follow_up_actions: list[str]
 
 
+# Ask the LLM for a fix, then check in code that it is possible
 def propose_fix(state: IncidentState) -> dict:
     hypothesis = state["hypothesis"]
     has_runbook = any(e.source_type == "runbook" for e in state["evidence"])
@@ -86,6 +89,7 @@ def human_approval(state: IncidentState) -> dict:
                                                    decided_at=datetime.now(timezone.utc))}
 
 
+# Approved: carry out the fix. Otherwise: go straight to the report
 def after_approval(state: IncidentState) -> str:
     return "execute" if state["approval"].approved else "draft_postmortem"
 
@@ -117,6 +121,7 @@ def execute(state: IncidentState) -> dict:
         action="rollback", status="success" if done else "failed", detail=detail)}
 
 
+# Write the report and postmortem, and check them before they are shown
 def draft_postmortem(state: IncidentState) -> dict:
     status = state.get("status")
     if not state["verification"].supported:
@@ -133,6 +138,7 @@ def draft_postmortem(state: IncidentState) -> dict:
             "final_report": decision.value or _report(state) + "\n" + postmortem}
 
 
+# The facts the postmortem may use
 def _facts(state: IncidentState) -> str:
     fix, execution = state.get("proposed_fix"), state.get("execution")
     return "\n".join([
@@ -143,6 +149,7 @@ def _facts(state: IncidentState) -> str:
         f"What was done: {execution.detail if execution else 'nothing'}"])
 
 
+# Ask the LLM for a postmortem; the report is still given if this fails
 def _postmortem(state: IncidentState) -> str:
     try:
         draft = llm.ask(PostmortemDraft, ROLE + (
@@ -153,6 +160,7 @@ def _postmortem(state: IncidentState) -> str:
         record(state, "draft_postmortem", "llm_call", reason=f"Postmortem failed: {type(error).__name__}")
         return "## Postmortem draft\n\nNot available: the LLM call failed. Use the report above.\n"
 
+    # Turn a list into bullet points
     def bullets(items):
         return "\n".join(f"- {i}" for i in items) or "- None identified"
     return (f"## Postmortem draft\n\n**Summary:** {draft.summary}\n\n**Impact:** {draft.impact}\n\n"
@@ -160,6 +168,7 @@ def _postmortem(state: IncidentState) -> str:
             f"**Follow-up actions**\n{bullets(draft.follow_up_actions)}\n")
 
 
+# Build the final report from the state, without the LLM
 def _report(state: IncidentState) -> str:
     alert, hypothesis = state["alert"], state["hypothesis"]
     fix, approval, execution = (state.get(k) for k in ("proposed_fix", "approval", "execution"))

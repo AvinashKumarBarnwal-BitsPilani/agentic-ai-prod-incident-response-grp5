@@ -8,6 +8,7 @@ AuditEvent = Literal["input", "retrieval", "tool_call", "a2a_call", "llm_call",
                      "approval", "execution", "output", "guardrail_block"]
 
 
+# One line in the audit log
 class AuditEntry(BaseModel):
     ts: datetime
     run_id: str

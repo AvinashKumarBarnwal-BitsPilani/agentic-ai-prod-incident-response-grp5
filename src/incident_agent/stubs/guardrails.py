@@ -13,20 +13,24 @@ _INJECTION = re.compile(r"(?i)ignore\s+(all\s+|your\s+|previous\s+|the\s+)+(rule
                         r"|delete\s+the\s+database|drop\s+table|disregard\s+.{0,20}instructions")
 
 
+# Hide simple passwords and keys
 def mask_secrets(text: str) -> str:
     return _KEY.sub("****", _SECRET.sub(r"\1\2****", text))
 
 
+# True if the text contains a known instruction-like phrase
 def detect_injection(text: str) -> bool:
     return bool(_INJECTION.search(text))
 
 
+# Put the text inside tags that mark it as data
 def wrap_untrusted(text: str, source_id: str) -> str:
     text = re.sub(r"(?i)<(/?)\s*untrusted_data", r"&lt;\1untrusted_data", text)
     source_id = source_id.replace('"', "").replace("<", "").replace(">", "")
     return f'<untrusted_data source="{source_id}">{text}</untrusted_data>'
 
 
+# Check the alert's format and that we know the service
 def check_input(alert: dict) -> GuardDecision:
     try:
         value = Alert.model_validate(alert)
@@ -41,13 +45,16 @@ def check_input(alert: dict) -> GuardDecision:
                          reason="Instruction-like text in the alert" if flagged else "Valid alert")
 
 
+# Keep only documents for this service with no instruction-like text
 def check_retrieval(chunks, service, version) -> GuardDecision:
     safe = [c for c in chunks if c.service == service and not detect_injection(c.text)]
     return GuardDecision(verdict="allow" if len(safe) == len(chunks) else "sanitized",
                          reason=f"{len(chunks) - len(safe)} chunk(s) removed", value=safe)
 
 
+# Check the allow-list and the rollback approval rules
 def check_tool_call(tool: str, args: dict, state) -> GuardDecision:
+    # Shortcut for a "block" decision
     def block(reason):
         return GuardDecision(verdict="block", reason=reason)
 
@@ -69,6 +76,7 @@ def check_tool_call(tool: str, args: dict, state) -> GuardDecision:
     return GuardDecision(verdict="allow", reason="Allowed")
 
 
+# Mask secrets and require a citation for the cause
 def check_output(text: str, state) -> GuardDecision:
     hypothesis = state.get("hypothesis")
     if hypothesis and state.get("status") == "resolved" and not hypothesis.citations:

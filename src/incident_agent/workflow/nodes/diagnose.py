@@ -21,12 +21,14 @@ ROLE = f"You help an on-call engineer diagnose a production incident. {UNTRUSTED
 GUESS = re.compile(r"\b(possibl[ey]|probabl[ey]|likely|suspect(ed|s)?|may be|might be|could be)\b", re.IGNORECASE)
 
 
+# The reply format for triage
 class TriageDraft(BaseModel):
     incident_type: IncidentType
     branch: Literal["deploy", "database", "runbook"]
     reason: str
 
 
+# The reply format for the root cause
 class HypothesisDraft(BaseModel):
     root_cause: str
     incident_type: IncidentType
@@ -34,6 +36,7 @@ class HypothesisDraft(BaseModel):
     evidence_ids: list[str]
 
 
+# Another possible cause, and the evidence that rules it out
 class OtherCause(BaseModel):
     cause: str
     suggested_by: str
@@ -42,6 +45,7 @@ class OtherCause(BaseModel):
     check_needed: str
 
 
+# The reply format for the check
 class VerificationDraft(BaseModel):
     other_causes: list[OtherCause]
     supported: bool
@@ -49,6 +53,7 @@ class VerificationDraft(BaseModel):
     missing_evidence: list[str]
 
 
+# The alert as safe text for a prompt
 def alert_text(state: IncidentState) -> str:
     a = state["alert"]
     text = (f"{a.severity.value} on {a.service} {a.version or ''} at {ev.iso(a.fired_at)}. {a.title}. "
@@ -56,6 +61,7 @@ def alert_text(state: IncidentState) -> str:
     return components.wrap_untrusted(components.mask_secrets(text), f"alert:{a.alert_id}")
 
 
+# The evidence as safe text for a prompt, one item per line
 def evidence_text(items: list[Evidence]) -> str:
     return "\n".join(f"{e.evidence_id}: {components.wrap_untrusted(e.content, e.source_id)}" for e in items)
 
@@ -90,6 +96,7 @@ def triage(state: IncidentState) -> dict:
             "verify_attempts": 0, "status": "running"}
 
 
+# Ask the LLM for the root cause, using its last mistake if this is a retry
 def form_hypothesis(state: IncidentState) -> dict:
     previous, check = state.get("hypothesis"), state.get("verification")
     retry = ""
@@ -132,6 +139,7 @@ def unanswered(state: IncidentState, causes: list[OtherCause]) -> list[OtherCaus
             and not set(c.ruled_out_by) & cited & measured]
 
 
+# Check the root cause against the evidence; code adds its own rule about other causes
 def verify(state: IncidentState) -> dict:
     hypothesis, attempts = state["hypothesis"], state.get("verify_attempts", 0) + 1
     if not hypothesis.citations:

@@ -4,6 +4,7 @@ from contracts.schemas import Citation
 from incident_agent.stubs.data import fixtures
 
 
+# Return the ready-made database finding for a service
 def investigate(request: DBInvestigationRequest, timeout_s: int = 60) -> DBFindings:
     found = fixtures().get(request.service, {}).get("db")
     base = {"incident_id": request.incident_id, "service": request.service}

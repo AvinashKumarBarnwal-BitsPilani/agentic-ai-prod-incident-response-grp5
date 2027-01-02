@@ -6,12 +6,14 @@ from typing import Literal, Optional
 from pydantic import BaseModel, Field
 
 
+# How serious the incident is; SEV1 is the worst
 class Severity(str, Enum):
     SEV1 = "SEV1"
     SEV2 = "SEV2"
     SEV3 = "SEV3"
 
 
+# The kind of problem behind the incident
 class IncidentType(str, Enum):
     DEPLOY_REGRESSION = "deploy_regression"
     DATABASE = "database"
@@ -25,6 +27,7 @@ SourceType = Literal["log", "metric", "deploy", "runbook",
                      "postmortem", "ownership", "db_specialist"]
 
 
+# The production alert that starts a run
 class Alert(BaseModel):
     alert_id: str                      # "ALERT-INC-01"
     incident_id: str                   # "INC-01"
@@ -40,6 +43,7 @@ class Alert(BaseModel):
     labels: dict[str, str] = {}
 
 
+# One piece of collected information, with its source
 class Evidence(BaseModel):
     evidence_id: str                   # "ev-003"
     source_type: SourceType
@@ -50,11 +54,13 @@ class Evidence(BaseModel):
     suspicious: bool = False           # set by guardrails when instruction-like text is found
 
 
+# A source and a short quote from it
 class Citation(BaseModel):
     source_id: str
     quote: str = Field(max_length=300)
 
 
+# The likely root cause and the evidence for it
 class Hypothesis(BaseModel):
     root_cause: str
     incident_type: IncidentType
@@ -63,12 +69,14 @@ class Hypothesis(BaseModel):
     citations: list[Citation]
 
 
+# Whether the evidence supports the root cause
 class VerificationResult(BaseModel):
     supported: bool
     reason: str
     missing_evidence: list[str] = []
 
 
+# The suggested fix, waiting for approval
 class ProposedFix(BaseModel):
     action: Literal["rollback", "manual_runbook", "none"]
     params: dict = {}                  # rollback -> {"service": ..., "to_version": ...}
@@ -78,6 +86,7 @@ class ProposedFix(BaseModel):
     citations: list[Citation]
 
 
+# A person's decision on the fix
 class Approval(BaseModel):
     approved: bool
     approved_by: Optional[str] = None  # must be a listed approver for the service
@@ -85,6 +94,7 @@ class Approval(BaseModel):
     comment: Optional[str] = None
 
 
+# What happened when the fix was carried out
 class ExecutionResult(BaseModel):
     action: str
     status: Literal["success", "failed", "blocked", "skipped"]

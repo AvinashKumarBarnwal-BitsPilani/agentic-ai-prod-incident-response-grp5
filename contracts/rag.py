@@ -10,6 +10,7 @@ REWRITE_THRESHOLD = 0.5
 MAX_REWRITES = 2
 
 
+# One section of a knowledge base document, with its relevance score
 class RetrievedChunk(BaseModel):
     source_id: str
     doc_id: str
@@ -21,6 +22,7 @@ class RetrievedChunk(BaseModel):
     score: float
 
 
+# The result of a document search, with citations
 class RAGResult(BaseModel):
     status: Literal["found", "not_found"]
     answer: Optional[str]
@@ -32,6 +34,7 @@ class RAGResult(BaseModel):
     grade: float
 
 
+# Who owns a service and who can approve a fix for it
 class ServiceOwner(BaseModel):
     service: str
     team: str

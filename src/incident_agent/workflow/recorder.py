@@ -6,6 +6,7 @@ from contracts.state import IncidentState
 from incident_agent import components
 
 
+# Write one entry to the audit log
 def record(state: IncidentState, node: str, event: str, decision: str = "n/a", reason: str = "",
            actor: str = "agent", **detail) -> None:
     components.log(AuditEntry(ts=datetime.now(timezone.utc), run_id=state["run_id"],

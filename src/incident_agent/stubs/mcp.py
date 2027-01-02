@@ -10,6 +10,7 @@ NORMAL = {"latency_p99_ms": 200, "error_rate": 0.5, "req_per_sec": 300, "cpu_pct
           "mem_pct": 45, "disk_pct": 50, "db_conn_in_use": 20, "restarts": 0}
 
 
+# Made-up logs that match the filters
 def _logs(service, start, end, level=None, query=None, limit=200):
     lines = [{"ts": ts, "service": service, "level": lvl, "message": msg, "line_no": n}
              for n, (ts, lvl, msg) in enumerate(fixtures().get(service, {}).get("logs", []), 1)
@@ -18,6 +19,7 @@ def _logs(service, start, end, level=None, query=None, limit=200):
     return {"service": service, "count": len(lines), "lines": lines}
 
 
+# Made-up metric values, normal before the incident and changed after it
 def _metrics(service, metric, start, end, step_s=60):
     spec = fixtures().get(service, {}).get("metrics", {}).get(metric)
     points, ts = [], parse(start)
@@ -34,6 +36,7 @@ def _metrics(service, metric, start, end, step_s=60):
     return {"service": service, "metric": metric, "unit": UNITS[metric], "points": points}
 
 
+# Made-up deploys, newest first
 def _deploys(service, since):
     found = [{"service": service, "deployed_by": "ci-bot", **d}
              for d in fixtures().get(service, {}).get("deploys", [])
@@ -44,12 +47,14 @@ def _deploys(service, since):
 READ = {"search_logs": _logs, "get_metrics": _metrics, "list_deploys": _deploys}
 
 
+# Call one of the three read tools
 def call_read_tool(name: str, args: dict) -> dict:
     if name not in READ:
         raise PermissionError(f"{name} is not a read tool")
     return READ[name](**args)
 
 
+# Pretend to roll back, if the guardrail allows it
 def call_write_tool(name: str, args: dict, state) -> dict:
     decision = components.check_tool_call(name, args, state)
     if name != "rollback" or decision.verdict != "allow":

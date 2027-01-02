@@ -11,6 +11,7 @@ NODE_NAMES = ("triage", "gather_evidence", "form_hypothesis", "verify",
               "propose_fix", "human_approval", "execute", "draft_postmortem")
 
 
+# The data that every workflow step reads and updates
 class IncidentState(TypedDict, total=False):
     run_id: str
     incident_id: str

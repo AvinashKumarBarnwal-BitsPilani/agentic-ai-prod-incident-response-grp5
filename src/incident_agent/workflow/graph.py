@@ -24,6 +24,7 @@ STATE_TYPES = [("contracts.schemas", name) for name in (
     "ProposedFix", "Severity", "VerificationResult") if hasattr(schemas, name)]
 
 
+# Connect the eight steps, the verify loop and the approval choice
 def build_graph():
     graph = StateGraph(IncidentState)
     for name in NODE_NAMES:

@@ -6,6 +6,7 @@ from incident_agent import components
 from incident_agent.config import settings
 
 
+# Add one masked line to the run's log file
 def log(entry: AuditEntry) -> None:
     folder = Path(settings.audit_dir)
     folder.mkdir(parents=True, exist_ok=True)

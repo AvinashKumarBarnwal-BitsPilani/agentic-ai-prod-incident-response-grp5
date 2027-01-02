@@ -8,6 +8,7 @@ from contracts.schemas import Citation
 A2A_SKILL_ID = "investigate_slow_queries"
 
 
+# The task we send to the DB specialist
 class DBInvestigationRequest(BaseModel):
     incident_id: str
     service: str
@@ -16,6 +17,7 @@ class DBInvestigationRequest(BaseModel):
     end: str
 
 
+# One query that may be causing the problem
 class SuspectQuery(BaseModel):
     query_id: str
     sql: str
@@ -24,6 +26,7 @@ class SuspectQuery(BaseModel):
     plan_summary: str
 
 
+# The DB specialist's answer, with evidence
 class DBFindings(BaseModel):
     incident_id: str
     service: str

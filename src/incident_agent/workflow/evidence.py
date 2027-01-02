@@ -24,14 +24,17 @@ MAX_CONTENT = 700        # characters per item, to keep prompts small
 LEVEL_ORDER = {"ERROR": 0, "WARN": 1, "INFO": 2, "DEBUG": 3}
 
 
+# Turn a datetime into UTC text
 def iso(ts: datetime) -> str:
     return ts.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+# Turn a time text into a datetime
 def parse(ts: str) -> datetime:
     return datetime.fromisoformat(ts.replace("Z", "+00:00"))
 
 
+# Make one evidence item: mask secrets, shorten it and flag suspicious text
 def item(source_type: str, source_id: str, content: str, timestamp: str | None = None,
          trusted: bool = False) -> Evidence:
     content = components.mask_secrets(content)
@@ -105,6 +108,7 @@ def metric(state: IncidentState, name: str, start: datetime, end: datetime,
     return [item("metric", f"metric:{state['service']}:{name}@{iso(start)}..{iso(end)}", text)]
 
 
+# Get recent deploys as evidence
 def deploys(state: IncidentState, since: datetime, node: str = NODE) -> list[Evidence]:
     result = read_tool(state, node, "list_deploys", {"service": state["service"], "since": iso(since)})
     return [item("deploy", f"deploy:{state['service']}:{d['deploy_id']}",
@@ -115,6 +119,7 @@ def deploys(state: IncidentState, since: datetime, node: str = NODE) -> list[Evi
 
 # --- documents (RAG) ---
 
+# Search runbooks and postmortems; a failed search does not stop the run
 def documents(state: IncidentState, query: str, hint: DocType | None = None) -> list[Evidence]:
     try:
         result = components.retrieve(query, state["service"], state.get("version"), source_hint=hint)
@@ -129,6 +134,7 @@ def documents(state: IncidentState, query: str, hint: DocType | None = None) -> 
 
 # --- database specialist (A2A) ---
 
+# Ask the DB specialist and turn its answer into evidence
 def database_findings(state: IncidentState) -> list[Evidence]:
     alert = state["alert"]
     request = DBInvestigationRequest(

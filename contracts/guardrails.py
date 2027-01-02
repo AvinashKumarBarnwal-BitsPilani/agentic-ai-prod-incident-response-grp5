@@ -9,6 +9,7 @@ READ_TOOLS = frozenset({"search_logs", "get_metrics", "list_deploys"})
 WRITE_TOOLS = frozenset({"rollback"})
 
 
+# A guardrail's answer: allow, block or sanitized, and why
 class GuardDecision(BaseModel):
     verdict: Literal["allow", "block", "sanitized"]
     reason: str

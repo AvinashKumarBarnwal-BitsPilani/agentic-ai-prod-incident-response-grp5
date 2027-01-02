@@ -59,6 +59,7 @@ def runbook_checks(state: IncidentState) -> dict:
     return {"evidence": ev.number_new(state, found)}
 
 
+# Collect the common evidence first, then what the branch needs
 def build_gather_graph():
     graph = StateGraph(IncidentState)
     graph.add_node("baseline", baseline)
@@ -74,6 +75,7 @@ def build_gather_graph():
 gather_graph = build_gather_graph()
 
 
+# Run the evidence steps and return only the new items
 def gather_evidence(state: IncidentState) -> dict:
     # The subgraph returns old and new evidence. Return only the new items, because the
     # main graph appends whatever this node returns.

@@ -7,6 +7,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
+# All settings, read from .env or set to a default
 @dataclass(frozen=True)
 class Settings:
     groq_api_key: str = os.getenv("GROQ_API_KEY", "")

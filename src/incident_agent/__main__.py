@@ -13,6 +13,7 @@ from pathlib import Path
 INCIDENTS = Path("data/incidents")
 
 
+# Show the proposed fix and ask the user to approve it
 def ask_in_terminal(request: dict) -> dict:
     print(f"\n--- Approval needed: {request['incident_id']} ({request['service']}) ---")
     print(f"Root cause: {request['root_cause']}")
@@ -30,6 +31,7 @@ def ask_in_terminal(request: dict) -> dict:
     return {"approved": approved, "approved_by": name or None}
 
 
+# Run the chosen incidents one by one and print their reports
 def run(incident_ids: list[str], auto_approve_as: str | None) -> int:
     from incident_agent.components import stubs
     from incident_agent.config import settings
@@ -59,6 +61,7 @@ def run(incident_ids: list[str], auto_approve_as: str | None) -> int:
     return 1 if failed else 0
 
 
+# Read the command line and start the right command
 def main() -> int:
     parser = argparse.ArgumentParser(prog="incident_agent")
     sub = parser.add_subparsers(dest="command", required=True)

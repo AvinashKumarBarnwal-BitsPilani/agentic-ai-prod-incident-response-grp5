@@ -29,15 +29,18 @@ INCIDENTS = ROOT / "data" / "incidents"
 TARGET = 0.8
 
 
+# Lower-case the text and turn punctuation into spaces, so wording is easier to compare
 def normalise(text: str) -> str:
     return re.sub(r"[\W_]+", " ", text.lower())
 
 
+# The LLM judge's verdict on one answer
 class Judgement(BaseModel):
     same_cause: bool
     reason: str
 
 
+# Ask the LLM whether the answer names the same cause as the expected one
 def judge(expected: str, answer: str) -> Judgement:
     return llm.ask(Judgement, (
         "You grade incident diagnoses. Set same_cause to true only if the answer names the same underlying "
@@ -96,6 +99,7 @@ def score(state: dict, truth: dict, seconds: float, verdict: Judgement | None = 
     }
 
 
+# Run one incident, time it and score it
 def evaluate(incident_id: str, approver: str, use_judge: bool = False) -> dict:
     folder = INCIDENTS / incident_id
     alert = json.loads((folder / "alert.json").read_text(encoding="utf-8"))
@@ -114,7 +118,9 @@ def evaluate(incident_id: str, approver: str, use_judge: bool = False) -> dict:
     return {**score(state, truth, seconds, verdict), "error": error}
 
 
+# Build the Markdown results page
 def summary(results: list[dict]) -> str:
+    # Show a true or false value as yes or no
     def mark(value):
         return "yes" if value else "**no**"
 
@@ -151,6 +157,7 @@ def summary(results: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
+# Read the options, run the incidents and save the results
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--incidents", nargs="+", metavar="INC-XX",
