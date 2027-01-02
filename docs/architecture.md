@@ -2,7 +2,7 @@
 
 **Owner:** M1 (Shubhra)
 
-> **Status, 25 Dec 2026:** the workflow is built and runs end to end. The parts from M2, M3 and M4 are still stand-ins with made-up data. [Section 9](#9-build-status) tracks what is done.
+> **Status, 2 Jan 2027:** all four parts are built and run together. With every part real, the evaluation scored 10 of 10. [Section 9](#9-build-status) tracks what is done.
 
 The system takes a production alert, gathers evidence, finds the likely root cause, proposes a fix with citations, waits for a named person to approve it, carries it out and drafts a postmortem.
 
@@ -229,15 +229,15 @@ A cause counts as correct when the agent confirmed it, it matches `ground_truth.
 
 | Part | Owner | Status |
 |---|---|---|
-| Shared contracts | M1 | Drafted, awaiting team agreement |
-| Incident catalogue, INC-01 to INC-10 | M1 | Done, awaiting team review |
+| Shared contracts | M1 | Done, used by all four parts |
+| Incident catalogue, INC-01 to INC-10 | M1 | Done |
 | LLM access with retries | M1 | Done |
-| Workflow and CLI | M1 | Done on stand-ins. Integration with the real parts is due 30 Dec |
-| Agentic RAG and knowledge base | M2 | Not started, due 29 Dec |
+| Workflow and CLI | M1 | Done. Runs with every real part |
+| Agentic RAG and knowledge base | M2 | Done, 27 Dec. See [rag.md](rag.md) |
 | MCP servers, A2A agent and telemetry | M3 | Done, 27 Dec. Real MCP + A2A eval: 9 of 10. See [mcp_a2a.md](mcp_a2a.md) |
-| Guardrails and audit log | M4 | Built 30 Dec, see [guardrails.md](guardrails.md) |
-| Evaluation | M1 | Harness done. The real run needs the parts above, due 31 Dec |
+| Guardrails and audit log | M4 | Done. Merged 2 Jan, see [guardrails.md](guardrails.md) |
+| Evaluation | M1 | Done, 2 Jan. Every part real: 10 of 10 correct, slowest 13 s. See [summary.md](../eval/results/summary.md) |
 
 ## Related documents
 
-[Roadmap](../Production_Incident_Response_Roadmap.md) · [Agentic RAG](rag.md) · [MCP and A2A](mcp_a2a.md) · [Guardrails](guardrails.md)
+[Roadmap](../Production_Incident_Response_Roadmap.md) · [Agentic RAG](rag.md) · [MCP and A2A](mcp_a2a.md) · [Guardrails](guardrails.md) · [Demo script](demo.md) · [Viva notes](viva_notes.md)

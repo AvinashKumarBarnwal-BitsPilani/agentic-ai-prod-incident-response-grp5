@@ -2,7 +2,7 @@
 
 An agentic AI system that **diagnoses a production alert, gathers evidence, proposes a fix with citations, waits for a named human to approve it, executes the fix and drafts a postmortem**. It is built to remove the manual context-gathering that slows on-call engineers down at night.
 
-> **Status:** 🚧 In development. Target completion **2 Jan 2027** (deadline 3 Jan 2027).
+> **Status:** all four parts are built and work together. Latest evaluation, 2 Jan 2027, with every part real: **10 of 10 incidents correct, slowest 13 s** ([results](eval/results/summary.md)).
 > See the full plan, work split and timeline in **[Production_Incident_Response_Roadmap.md](Production_Incident_Response_Roadmap.md)**.
 
 ## Goal
@@ -49,7 +49,7 @@ flowchart LR
 **Tech stack:** Python 3.11+, LangGraph, Groq API (`langchain-groq`), sentence-transformers + ChromaDB, Pydantic v2, MCP Python SDK, A2A Python SDK, SQLite, pytest.
 **Shared interfaces** every role builds against: [Roadmap §4](Production_Incident_Response_Roadmap.md#4-shared-interfaces-contracts-all-four-must-agree-by-sat-26-dec).
 
-## Repository layout (planned)
+## Repository layout
 
 ```
 contracts/        shared state & schemas
@@ -70,7 +70,6 @@ docs/             architecture, demo, viva notes
 
 ## Getting started
 
-> The workflow defaults to stand-ins. Follow [Run M2](#run-m2) to use the local knowledge base during incident diagnosis.
 > Get a free Groq API key first: see [Roadmap §3.1](Production_Incident_Response_Roadmap.md#31-groq-api-key-setup-every-member).
 
 ```bash
@@ -82,15 +81,74 @@ pip install -e . --no-deps                          # makes `python -m incident_
 cp .env.example .env                                # add your own GROQ_API_KEY, never commit .env
 ```
 
+In `.env`, `USE_STUBS` lists the parts that use a stand-in with made-up data. **Keep it empty (`USE_STUBS=`) to use every real part.** If the line is missing, every part uses a stand-in. The M2, M3 and UI sections below show longer lists from when the parts were tested one at a time. You don't need those now.
+
+Build the knowledge base once, then start the DB Specialist Agent in a second terminal and keep it running:
+
+```bash
+python -m incident_agent ingest                     # the first run may download the embedding model
+python -m incident_agent.a2a.db_specialist          # second terminal, http://localhost:9001
+```
+
 Run these from the project folder:
 
 ```bash
 python -m incident_agent run --incident INC-01      # asks you to approve the fix
-python eval/run_eval.py                             # runs and scores all 10 incidents
-pytest                                              # no API key needed
+python -m incident_agent run --all --auto-approve-as "Priya Sharma"   # all 10, approved automatically
+python eval/run_eval.py --judge                     # runs and scores all 10 incidents
+pytest                                              # all tests, no API key needed
+pytest tests/security -q                            # the must-pass security tests only
 ```
 
-To approve a fix, answer `y` and enter the name of a listed approver, such as `Priya Sharma`.
+To approve a fix, answer `y` and enter the name of a listed approver, such as `Priya Sharma`. For the browser version, see [Browser UI](#browser-ui). For a guided tour, see the [demo script](docs/demo.md).
+
+## M1 contribution — Workflow, integration and evaluation
+
+**Shubhra (2025paml620)** built the [workflow](src/incident_agent/workflow/) that runs an incident from alert to postmortem, the [shared contracts](contracts/), the [10 incident definitions](data/incidents/) and the [evaluation](eval/run_eval.py), and connected the other three parts. [docs/architecture.md](docs/architecture.md) explains the design.
+
+- **Eight steps** in a LangGraph state machine: triage, gather evidence, form a hypothesis, verify, propose a fix, human approval, execute and draft a postmortem. The order is set in [graph.py](src/incident_agent/workflow/graph.py).
+- **Branch:** triage picks `deploy`, `database` or `runbook`, and each one collects different extra evidence.
+- **Bounded loop:** if the evidence does not support the cause, the agent looks again. Code allows at most 3 checks and no new round after 180 seconds. Then it reports that it is not confident.
+- **Ruling out other causes:** if a log line suggests another explanation, the agent must cite a measurement that rules it out. INC-08 shows this.
+- **Approval:** the run pauses until a person answers. Only a listed approver can approve, and a rejected fix is never carried out.
+- **Integration:** [components.py](src/incident_agent/components.py) connects RAG, MCP, A2A, the guardrails and the audit log, and lets each one be swapped for a stand-in. If a tool fails, the gap is recorded and the run continues.
+
+| File | Purpose |
+|---|---|
+| [`workflow/graph.py`](src/incident_agent/workflow/graph.py) | Connects the steps and runs one incident |
+| [`workflow/nodes/diagnose.py`](src/incident_agent/workflow/nodes/diagnose.py) | Triage, hypothesis and verify |
+| [`workflow/nodes/gather.py`](src/incident_agent/workflow/nodes/gather.py) | Collects evidence for each branch |
+| [`workflow/nodes/act.py`](src/incident_agent/workflow/nodes/act.py) | Fix, approval, execution and postmortem |
+| [`workflow/evidence.py`](src/incident_agent/workflow/evidence.py) | Turns tool results into numbered evidence with sources |
+| [`llm.py`](src/incident_agent/llm.py) | Calls Groq, with retries and a fixed reply format |
+| [`eval/run_eval.py`](eval/run_eval.py) | Runs and scores the 10 incidents |
+
+### Run M1
+
+After [setup](#getting-started), with the DB Specialist Agent running:
+
+```sh
+python -m incident_agent run --incident INC-01      # bad deploy: rollback after approval
+python -m incident_agent run --incident INC-08      # usually needs a second check
+python eval/run_eval.py --incidents INC-01 INC-08 --judge --out eval/results/trial
+python -m pytest tests/unit/test_workflow.py tests/unit/test_eval.py -q    # no API key needed
+```
+
+Without `--out`, the evaluation replaces the saved results in `eval/results/`.
+
+### Evaluation results
+
+An incident counts as correct only if the agent confirmed the cause, the cause matches the expected one, and every citation is in the evidence it collected.
+
+| Measure (2 Jan 2027, every part real) | Result | Target |
+|---|---|---|
+| Correct cause with valid citations, decided by an LLM judge | 10 of 10 | At least 8 of 10 |
+| All expected keywords in the cause, a stricter count | 8 of 10 | |
+| Slowest incident | 13 s | Under 180 s |
+
+Results can vary a little between runs: a trial run the same day scored 9 of 10, because the judge rejected the wording for INC-09. The incidents use simulated data.
+
+More: [demo script](docs/demo.md) · [viva notes](docs/viva_notes.md) · [sample audit log](docs/samples/audit-INC-01.jsonl)
 
 ## M2 contribution — Agentic RAG and knowledge base
 
